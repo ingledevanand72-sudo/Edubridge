@@ -1,0 +1,3475 @@
+{
+  "classes": [
+    {
+      "id": "class-8",
+      "classNum": 8,
+      "title": "Class 8 Complete Notes",
+      "badge": "NCERT & State Board",
+      "accent": "#e0f2fe",
+      "accentText": "#0369a1",
+      "subjects": [
+        "Mathematics",
+        "Physics",
+        "Biology",
+        "Social Science"
+      ],
+      "notesPdf": "notes/class-8-notes.pdf",
+      "notesPages": 11,
+      "notesSize": "93.3 KB",
+      "revisionPage": 11,
+      "formulaPdf": "formulas/class-8-formulas.pdf",
+      "formulaPages": 3,
+      "formulaSize": "39.0 KB",
+      "modules": [
+        {
+          "id": "c8-m1",
+          "num": 1,
+          "codeRange": "1.1–1.8",
+          "title": "Rational Numbers",
+          "subject": "Mathematics",
+          "page": 1,
+          "subtopics": [
+            {
+              "code": "1.1",
+              "title": "Definition of Rational Numbers",
+              "definition": "A rational number is any number expressible as a fraction p/q where p and q are integers and denominator q is never zero.",
+              "bullets": [
+                "Includes natural numbers, whole numbers, integers, and terminating/repeating decimals.",
+                "Division by zero is undefined so q cannot equal 0."
+              ],
+              "formula": "p / q  (p, q are integers, q ≠ 0)",
+              "example": "5 = 5/1 and -0.75 = -3/4 are rational; used in measurements and finance."
+            },
+            {
+              "code": "1.2",
+              "title": "Standard Form of a Rational Number",
+              "definition": "A rational number is in standard form when its denominator is positive and numerator and denominator have Highest Common Factor (HCF) equal to 1.",
+              "bullets": [
+                "If the denominator has a minus sign, multiply both top and bottom by -1.",
+                "Divide numerator and denominator by their HCF to simplify."
+              ],
+              "formula": "Standard Form = (p ÷ HCF) / (q ÷ HCF) with q > 0",
+              "example": "24 / (-36) becomes -24/36, then divide by 12 to get -2/3."
+            },
+            {
+              "code": "1.3",
+              "title": "Closure Property of Rational Numbers",
+              "definition": "Closure means performing an operation on any two rational numbers always produces another rational number inside the same family.",
+              "bullets": [
+                "Closed under addition, subtraction, and multiplication.",
+                "Not closed under division because dividing by 0 is undefined."
+              ],
+              "formula": "If a, b are rational ⇒ (a + b), (a - b), (a × b) are rational",
+              "example": "1/2 + 3/4 = 5/4 (rational); used in computer fractional arithmetic."
+            },
+            {
+              "code": "1.4",
+              "title": "Commutative and Associative Properties",
+              "definition": "Commutativity allows swapping operand order; associativity allows regrouping three or more operands without changing the result.",
+              "bullets": [
+                "Both properties hold true for addition and multiplication.",
+                "Both properties fail for subtraction and division."
+              ],
+              "formula": "a + b = b + a   |   (a × b) × c = a × (b × c)",
+              "example": "2/3 + 5/7 = 5/7 + 2/3 = 29/21; speeds up mental bill totaling."
+            },
+            {
+              "code": "1.5",
+              "title": "Additive Identity and Additive Inverse",
+              "definition": "Zero is the additive identity because adding 0 leaves any number unchanged; the additive inverse (negative) sums with the number to give 0.",
+              "bullets": [
+                "Additive inverse of p/q is -p/q, and of -p/q is +p/q.",
+                "Useful for cancelling terms on opposite sides of equations."
+              ],
+              "formula": "a + 0 = a   |   (p/q) + (-p/q) = 0",
+              "example": "Additive inverse of -7/19 is +7/19; used in bank credit/debit balancing."
+            },
+            {
+              "code": "1.6",
+              "title": "Multiplicative Identity and Reciprocal",
+              "definition": "One (1) is the multiplicative identity; the reciprocal (multiplicative inverse) of p/q is q/p such that their product equals 1.",
+              "bullets": [
+                "Zero has NO reciprocal because 1/0 is undefined.",
+                "1 and -1 are their own reciprocals."
+              ],
+              "formula": "a × 1 = a   |   (p/q) × (q/p) = 1",
+              "example": "Reciprocal of -5/8 is -8/5; used when dividing fractions."
+            },
+            {
+              "code": "1.7",
+              "title": "Distributive Property over Addition & Subtraction",
+              "definition": "Multiplying a number by a bracketed sum equals multiplying the outside number by each inner term separately and adding.",
+              "bullets": [
+                "Expands brackets or factors out common multipliers in long expressions."
+              ],
+              "formula": "a × (b + c) = (a × b) + (a × c)",
+              "example": "(3/5 × 2/7) + (3/5 × 5/7) = 3/5 × (2/7 + 5/7) = 3/5 × 1 = 3/5."
+            },
+            {
+              "code": "1.8",
+              "title": "Number Line & Density of Rational Numbers",
+              "definition": "Between any two distinct rational numbers there exist infinitely many rational numbers.",
+              "bullets": [
+                "Make both denominators a large common multiple to read off intermediate fractions.",
+                "Mean method (a + b)/2 always finds the exact midpoint."
+              ],
+              "formula": "Midpoint between a and b = (a + b) / 2",
+              "example": "Between 1/4 (4/16) and 1/2 (8/16) lie 5/16, 6/16, 7/16; used in map zoom levels."
+            }
+          ],
+          "formulaSummary": "p/q (q ≠ 0); Additive Inv = -p/q; Reciprocal = q/p",
+          "examTip": "Zero has NO reciprocal; keep minus sign on numerator."
+        },
+        {
+          "id": "c8-m2",
+          "num": 2,
+          "codeRange": "2.1–2.8",
+          "title": "Linear Equations in One Variable",
+          "subject": "Mathematics",
+          "page": 3,
+          "subtopics": [
+            {
+              "code": "2.1",
+              "title": "Algebraic Expressions vs. Linear Equations",
+              "definition": "A linear equation in one variable is an equality statement containing one unknown letter whose highest power is strictly 1.",
+              "bullets": [
+                "Contains an equals sign (=) separating Left-Hand Side (LHS) and Right-Hand Side (RHS).",
+                "Standard form is ax + b = c where a ≠ 0."
+              ],
+              "formula": "a x + b = c   (a ≠ 0)",
+              "example": "3x + 4 = 19 is linear; x² + 1 = 5 is quadratic (not linear)."
+            },
+            {
+              "code": "2.2",
+              "title": "Solution (Root) & Balance Principle",
+              "definition": "The solution or root of an equation is the exact number that makes LHS equal to RHS when substituted for the variable.",
+              "bullets": [
+                "Adding, subtracting, multiplying, or dividing both sides by the same non-zero number preserves equality."
+              ],
+              "formula": "If LHS = RHS, then LHS ± k = RHS ± k",
+              "example": "For x - 7 = 12, add 7 to both sides to get x = 19."
+            },
+            {
+              "code": "2.3",
+              "title": "Transposition Method",
+              "definition": "Transposition moves a term from one side of the equals sign to the other while reversing its arithmetic sign.",
+              "bullets": [
+                "+ becomes -, - becomes +, × becomes ÷, and ÷ becomes × across '='."
+              ],
+              "formula": "a x + b = c  ⇒  x = (c - b) / a",
+              "example": "4x - 9 = 15 ⇒ 4x = 15 + 9 = 24 ⇒ x = 6."
+            },
+            {
+              "code": "2.4",
+              "title": "Variables on Both Sides",
+              "definition": "When the unknown appears on both LHS and RHS, collect all variable terms on one side and all constant numbers on the other.",
+              "bullets": [
+                "Combine like terms carefully before dividing by the final coefficient."
+              ],
+              "formula": "a x + b = c x + d  ⇒  (a - c)x = d - b",
+              "example": "5x - 7 = 2x + 11 ⇒ 3x = 18 ⇒ x = 6; used in break-even cost comparisons."
+            },
+            {
+              "code": "2.5",
+              "title": "Clearing Fractional Coefficients via LCM",
+              "definition": "Equations containing fractions are simplified in one step by multiplying every term on both sides by the LCM of denominators.",
+              "bullets": [
+                "Eliminates denominator mistakes early."
+              ],
+              "formula": "Multiply entire equation by LCM(denominators)",
+              "example": "(x/3) + (x/4) = 7; multiply by 12 ⇒ 4x + 3x = 84 ⇒ x = 12."
+            },
+            {
+              "code": "2.6",
+              "title": "Cross-Multiplication for Rational Equations",
+              "definition": "When one algebraic fraction equals another, cross-multiplication multiplies the numerator of each side by the denominator of the other.",
+              "bullets": [
+                "Expand brackets using the distributive law after cross-multiplying."
+              ],
+              "formula": "(a x + b) / (c x + d) = m / n  ⇒  n(a x + b) = m(c x + d)",
+              "example": "(x + 2)/(2x - 1) = 3/4 ⇒ 4(x + 2) = 3(2x - 1) ⇒ 2x = 11 ⇒ x = 5.5."
+            },
+            {
+              "code": "2.7",
+              "title": "Age and Number Word Problems",
+              "definition": "Real-life statements are converted into equations by assigning x to the base unknown and writing related values in terms of x.",
+              "bullets": [
+                "For two-digit numbers with tens digit t and units digit u, value = 10t + u."
+              ],
+              "formula": "Two-Digit Number Value = 10 × (Tens digit) + (Units digit)",
+              "example": "Sum of two consecutive integers is 45: x + (x + 1) = 45 ⇒ x = 22 and 23."
+            },
+            {
+              "code": "2.8",
+              "title": "Geometry & Perimeter Word Problems",
+              "definition": "Geometric dimensions (length, breadth, triangle angles) are solved by substituting algebraic expressions into standard formulas.",
+              "bullets": [
+                "Verify final dimensions satisfy every condition in the word problem."
+              ],
+              "formula": "Rectangle Perimeter = 2(Length + Breadth)",
+              "example": "Perimeter = 54 m, length = 2x + 3, breadth = x ⇒ 2(3x + 3) = 54 ⇒ 8 m × 19 m."
+            }
+          ],
+          "formulaSummary": "ax + b = c ⇒ x = (c - b)/a",
+          "examTip": "Multiply by LCM first to clear fractions; flip sign on transposition."
+        },
+        {
+          "id": "c8-m3",
+          "num": 3,
+          "codeRange": "3.1–3.8",
+          "title": "Force and Pressure",
+          "subject": "Physics",
+          "page": 5,
+          "subtopics": [
+            {
+              "code": "3.1",
+              "title": "Force as a Push or Pull",
+              "definition": "A force is a push or pull resulting from an interaction between at least two objects, measured in Newtons (N).",
+              "bullets": [
+                "Requires interaction—an isolated object cannot exert force on itself."
+              ],
+              "formula": "SI Unit of Force = Newton (N)",
+              "example": "Kicking a football or pulling a drawer applies force."
+            },
+            {
+              "code": "3.2",
+              "title": "Five Effects of Force",
+              "definition": "An unbalanced force can change an object's state of rest, speed, direction of motion, or physical shape.",
+              "bullets": [
+                "Balanced forces (equal and opposite) produce zero change in motion."
+              ],
+              "formula": "Net Force F_net ≠ 0 ⇒ Change in velocity or shape",
+              "example": "Pressing dough changes shape; braking a bicycle reduces speed."
+            },
+            {
+              "code": "3.3",
+              "title": "Magnitude, Direction & Net Resultant Force",
+              "definition": "Force has both strength (magnitude) and direction; forces in the same direction add while opposing forces subtract.",
+              "bullets": [
+                "If F1 = F2 in opposite directions, net force = 0 N."
+              ],
+              "formula": "Same direction: F1 + F2  |  Opposite direction: |F1 - F2|",
+              "example": "340 N left vs. 290 N right gives 50 N net force toward left."
+            },
+            {
+              "code": "3.4",
+              "title": "Contact Forces: Muscular & Friction",
+              "definition": "Contact forces act only when objects physically touch each other.",
+              "bullets": [
+                "Muscular force uses muscle contraction; frictional force always opposes relative sliding motion."
+              ],
+              "formula": "Friction acts opposite to direction of motion",
+              "example": "Walking on roads, writing with a pen, and car brakes rely on friction."
+            },
+            {
+              "code": "3.5",
+              "title": "Non-Contact Forces: Magnetic, Electrostatic & Gravity",
+              "definition": "Non-contact forces act across empty space without physical touch.",
+              "bullets": [
+                "Gravity always attracts masses; magnetic and electrostatic forces can attract or repel."
+              ],
+              "formula": "Gravitational Weight W = m × g",
+              "example": "Earth pulling falling rain downward; charged comb lifting paper bits."
+            },
+            {
+              "code": "3.6",
+              "title": "Pressure and Contact Area",
+              "definition": "Pressure is the perpendicular force (thrust) acting per unit surface area, measured in Pascals (Pa = N/m²).",
+              "bullets": [
+                "Smaller contact area produces higher pressure for the same force."
+              ],
+              "formula": "Pressure (P) = Force (F) / Area (A)",
+              "example": "60 N bag on 0.01 m² straps gives 6,000 Pa; thin knives cut easily due to tiny edge area."
+            },
+            {
+              "code": "3.7",
+              "title": "Pressure Exerted by Liquids",
+              "definition": "Liquids exert pressure on both the bottom and side walls of containers, increasing steadily with depth.",
+              "bullets": [
+                "At the same horizontal depth, liquid pressure is equal in all directions."
+              ],
+              "formula": "Liquid pressure increases with depth below surface",
+              "example": "Dam walls are built thickest at the base to withstand deep-water pressure."
+            },
+            {
+              "code": "3.8",
+              "title": "Atmospheric Pressure",
+              "definition": "The envelope of air around Earth exerts ~101,325 Pa pressure at sea level on all objects.",
+              "bullets": [
+                "Our internal blood pressure balances external atmospheric pressure so we are not crushed."
+              ],
+              "formula": "1 atm ≈ 101,325 Pa (101.3 kPa)",
+              "example": "Rubber suction hooks stick to walls and drinking straws lift juice using air pressure."
+            }
+          ],
+          "formulaSummary": "P = Force / Area (Pascal = N/m²); Net F = |F1 ± F2|",
+          "examTip": "Divide cm² by 10,000 to convert into m² before finding Pascals."
+        },
+        {
+          "id": "c8-m4",
+          "num": 4,
+          "codeRange": "4.1–4.8",
+          "title": "Cell — Structure and Functions",
+          "subject": "Biology",
+          "page": 7,
+          "subtopics": [
+            {
+              "code": "4.1",
+              "title": "Discovery of the Cell & Cell Theory",
+              "definition": "A cell is the smallest structural and functional unit of life; Robert Hooke first observed cork cells in 1665.",
+              "bullets": [
+                "All living organisms are made of one or more cells."
+              ],
+              "formula": "Cell = Fundamental unit of life",
+              "example": "Observing stained onion peel cells under a school compound microscope."
+            },
+            {
+              "code": "4.2",
+              "title": "Unicellular vs. Multicellular Organisms",
+              "definition": "Unicellular organisms (Amoeba, Paramecium) perform all life functions in one cell; multicellular organisms use specialized tissues.",
+              "bullets": [
+                "Exhibits division of labour among organs."
+              ],
+              "formula": "Cell → Tissue → Organ → Organ System → Organism",
+              "example": "Amoeba captures food via pseudopodia; humans use specialized digestive organs."
+            },
+            {
+              "code": "4.3",
+              "title": "Cell Shape and Size Diversity",
+              "definition": "Cell shape matches its specialized biological job; sizes range from 0.1 micrometre bacteria to ostrich eggs.",
+              "bullets": [
+                "Nerve cells are long and branched; red blood cells are biconcave discs."
+              ],
+              "formula": "1 micrometre (μm) = 10^-6 metres",
+              "example": "Long branched neurons carry electrical messages rapidly across the body."
+            },
+            {
+              "code": "4.4",
+              "title": "Plasma Membrane & Cell Wall",
+              "definition": "The plasma membrane is a selectively permeable boundary; plant cells have an extra rigid cellulose cell wall outside it.",
+              "bullets": [
+                "Cell wall protects plants from wind, moisture shifts, and bursting."
+              ],
+              "formula": "Plant boundary = Outer Cell Wall + Inner Plasma Membrane",
+              "example": "Raisins swell in pure water as water enters through the permeable membrane."
+            },
+            {
+              "code": "4.5",
+              "title": "Cytoplasm & Mitochondria",
+              "definition": "Cytoplasm is the jelly-like fluid between membrane and nucleus housing organelles; mitochondria generate cellular ATP energy.",
+              "bullets": [
+                "Mitochondria are called the powerhouse of both plant and animal cells."
+              ],
+              "formula": "Glucose + Oxygen → Energy (ATP) in Mitochondria",
+              "example": "Active muscle cells contain thousands of mitochondria to fuel movement."
+            },
+            {
+              "code": "4.6",
+              "title": "Plastids, Chloroplasts & Vacuoles",
+              "definition": "Plastids occur only in plant cells; green chloroplasts contain chlorophyll for photosynthesis, while vacuoles store water and sap.",
+              "bullets": [
+                "Plant cells have one large central vacuole; animal cells have small scattered vacuoles."
+              ],
+              "formula": "Chlorophyll + Sunlight → Photosynthesis in Chloroplasts",
+              "example": "Leaves appear green due to abundant chlorophyll in chloroplasts."
+            },
+            {
+              "code": "4.7",
+              "title": "Nucleus, Chromosomes & Genes",
+              "definition": "The nucleus is the spherical control centre containing thread-like chromosomes that carry hereditary genes.",
+              "bullets": [
+                "Genes pass traits like eye colour and height from parents to offspring."
+              ],
+              "formula": "Nucleus → Chromosomes → DNA Genes",
+              "example": "Nucleus regulates cell division and protein synthesis."
+            },
+            {
+              "code": "4.8",
+              "title": "Prokaryotic vs. Eukaryotic Cells",
+              "definition": "Prokaryotic cells lack a nuclear membrane (bacteria); eukaryotic cells possess a well-defined membrane-bound nucleus.",
+              "bullets": [
+                "All plants, animals, and fungi are eukaryotes."
+              ],
+              "formula": "Prokaryote = No nuclear membrane | Eukaryote = True nucleus",
+              "example": "E. coli bacteria are prokaryotes; human cheek cells are eukaryotes."
+            }
+          ],
+          "formulaSummary": "Plant = Cell Wall + Chloroplast + Large Vacuole",
+          "examTip": "Both plant and animal cells possess plasma membrane and mitochondria."
+        },
+        {
+          "id": "c8-m5",
+          "num": 5,
+          "codeRange": "5.1–5.8",
+          "title": "Indian Constitution & Fundamental Rights",
+          "subject": "Social Science",
+          "page": 9,
+          "subtopics": [
+            {
+              "code": "5.1",
+              "title": "Need for a Constitution in a Democracy",
+              "definition": "A constitution is the supreme written rulebook of a country defining government powers and protecting citizens' rights.",
+              "bullets": [
+                "Prevents misuse of power by leaders and safeguards minority communities."
+              ],
+              "formula": "Adopted: 26 Nov 1949  |  Enforced: 26 Jan 1950",
+              "example": "Dr. B.R. Ambedkar chaired the Drafting Committee of India's Constitution."
+            },
+            {
+              "code": "5.2",
+              "title": "Core Pillars: Federalism & Parliamentary System",
+              "definition": "Federalism divides power between Central, State, and Local governments; Parliamentary system makes executives accountable to elected MPs.",
+              "bullets": [
+                "Universal Adult Suffrage grants every citizen aged 18+ one equal vote."
+              ],
+              "formula": "Three Tiers: Union Government + State Governments + Panchayati Raj",
+              "example": "Citizens elect representatives to Lok Sabha and State Vidhan Sabhas."
+            },
+            {
+              "code": "5.3",
+              "title": "Separation of Powers & Secularism",
+              "definition": "Government power is split among Legislature (makes laws), Executive (implements laws), and Judiciary (interprets laws and ensures justice).",
+              "bullets": [
+                "Secularism means the State has no official religion and treats all faiths equally."
+              ],
+              "formula": "3 Organs: Legislature + Executive + Independent Judiciary",
+              "example": "Supreme Court can strike down any law that violates Fundamental Rights."
+            },
+            {
+              "code": "5.4",
+              "title": "Right to Equality (Articles 14–18)",
+              "definition": "Guarantees equality before law, prohibits discrimination by religion, caste, sex, or birthplace, and abolishes untouchability and titles.",
+              "bullets": [
+                "Ensures equal access to public shops, wells, schools, and government jobs."
+              ],
+              "formula": "Articles 14–18: Equality Before Law & Abolition of Untouchability",
+              "example": "Practising untouchability is a punishable criminal offence across India."
+            },
+            {
+              "code": "5.5",
+              "title": "Right to Freedom (Articles 19–22)",
+              "definition": "Protects six core freedoms: speech and expression, peaceful assembly, forming associations, free movement, residence, and profession.",
+              "bullets": [
+                "Also guarantees Right to Life and Personal Liberty (Article 21) and Right to Education (Article 21A)."
+              ],
+              "formula": "Articles 19–22: Speech, Movement, Association & Right to Education",
+              "example": "Free and compulsory schooling for all children aged 6 to 14 years."
+            },
+            {
+              "code": "5.6",
+              "title": "Right Against Exploitation (Articles 23–24)",
+              "definition": "Bans human trafficking, forced unpaid labour (begar), and hazardous child labour below age 14.",
+              "bullets": [
+                "Protects vulnerable workers and children from economic abuse."
+              ],
+              "formula": "Articles 23–24: Prohibition of Trafficking & Child Labour (< 14 yrs)",
+              "example": "Employing children under 14 in factories or mines is strictly illegal."
+            },
+            {
+              "code": "5.7",
+              "title": "Freedom of Religion & Cultural Rights (Articles 25–30)",
+              "definition": "Allows every citizen to freely profess, practise, and propagate any religion, and lets minorities run their own educational institutions.",
+              "bullets": [
+                "Preserves India's rich linguistic and cultural diversity."
+              ],
+              "formula": "Articles 25–30: Religious Freedom & Minority Educational Rights",
+              "example": "Cultural and linguistic groups can establish schools to preserve their heritage."
+            },
+            {
+              "code": "5.8",
+              "title": "Right to Constitutional Remedies (Article 32)",
+              "definition": "Empowers citizens to move directly to the Supreme Court or High Courts if any Fundamental Right is violated.",
+              "bullets": [
+                "Dr. Ambedkar called Article 32 the 'Heart and Soul' of the Constitution."
+              ],
+              "formula": "Article 32: Direct Supreme Court Writs to Enforce Fundamental Rights",
+              "example": "Courts issue writs like Habeas Corpus and Mandamus to restore citizens' rights."
+            }
+          ],
+          "formulaSummary": "6 Fundamental Rights (Articles 14–32); Enforced 26 Jan 1950",
+          "examTip": "Article 32 (Constitutional Remedies) protects all other Fundamental Rights."
+        }
+      ],
+      "subjectPyqs": [
+        {
+          "id": "pyq-c8-maths",
+          "classNum": 8,
+          "classId": "class-8",
+          "subject": "Mathematics",
+          "title": "edubridge — Class 8 Mathematics PYQ Bank",
+          "subtitle": "Rational Numbers & Linear Equations in One Variable (8-8-8 Pattern)",
+          "pdfPath": "pyqs/class-8-maths-pyq.pdf",
+          "downloadName": "Class-8-Mathematics-PYQ-edubridge.pdf",
+          "pages": 3,
+          "sizeLabel": "47.8 KB",
+          "qCount": "24 PYQs (8-8-8 Pattern) + One-Word Key",
+          "highlights": [
+            "Find the product of 5/8 and the reciprocal of -3/8.",
+            "Solve: (2x + 7)/5 - (3x + 11)/2 = (2x + 8)/3 - 5.",
+            "Digits of a two-digit number differ by 3; adding original and reversed number gives 143. Find original number."
+          ]
+        },
+        {
+          "id": "pyq-c8-science",
+          "classNum": 8,
+          "classId": "class-8",
+          "subject": "Science",
+          "title": "edubridge — Class 8 Science PYQ Bank",
+          "subtitle": "Force, Pressure & Cell Biology (8-8-8 Pattern)",
+          "pdfPath": "pyqs/class-8-science-pyq.pdf",
+          "downloadName": "Class-8-Science-PYQ-edubridge.pdf",
+          "pages": 3,
+          "sizeLabel": "49.2 KB",
+          "qCount": "24 PYQs (8-8-8 Pattern) + One-Word Key",
+          "highlights": [
+            "Team A pulls left with 340 N and Team B pulls right with 290 N. Find net force.",
+            "A 100 N brick rests on area 2 m&sup2; vs. 0.5 m&sup2;. Find the higher pressure.",
+            "Iron block of 150 N has dimensions 30 cm &times; 20 cm &times; 10 cm. Find maximum pressure."
+          ]
+        },
+        {
+          "id": "pyq-c8-social",
+          "classNum": 8,
+          "classId": "class-8",
+          "subject": "Social Science",
+          "title": "edubridge — Class 8 Social Science PYQ Bank",
+          "subtitle": "Indian Constitution & Fundamental Rights (8-8-8 Pattern)",
+          "pdfPath": "pyqs/class-8-social-pyq.pdf",
+          "downloadName": "Class-8-Social-Science-PYQ-edubridge.pdf",
+          "pages": 3,
+          "sizeLabel": "48.9 KB",
+          "qCount": "24 PYQs (8-8-8 Pattern) + One-Word Key",
+          "highlights": [
+            "On which exact date was the Indian Constitution adopted by the Constituent Assembly?",
+            "Which Fundamental Right covers Articles 14 to 18?",
+            "Which Article protects Right to Life and Personal Liberty?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "class-9",
+      "classNum": 9,
+      "title": "Class 9 Complete Notes",
+      "badge": "Foundation Series",
+      "accent": "#ede9fe",
+      "accentText": "#6d28d9",
+      "subjects": [
+        "Mathematics",
+        "Physics",
+        "Chemistry"
+      ],
+      "notesPdf": "notes/class-9-notes.pdf",
+      "notesPages": 11,
+      "notesSize": "85.4 KB",
+      "revisionPage": 11,
+      "formulaPdf": "formulas/class-9-formulas.pdf",
+      "formulaPages": 3,
+      "formulaSize": "38.5 KB",
+      "modules": [
+        {
+          "id": "c9-m1",
+          "num": 1,
+          "codeRange": "1.1–1.8",
+          "title": "Polynomials",
+          "subject": "Mathematics",
+          "page": 1,
+          "subtopics": [
+            {
+              "code": "1.1",
+              "title": "Polynomials in One Variable",
+              "definition": "An algebraic expression whose variable exponents are strictly non-negative whole numbers (0, 1, 2, 3...).",
+              "bullets": [
+                "Negative powers (1/x) or fractional powers (&radic;x) are NOT polynomials.",
+                "Terms are separated by + or - signs."
+              ],
+              "formula": "P(x) = a_n x^n + ... + a_1 x + a_0",
+              "example": "3x&sup2; - 5x + 2 is a polynomial; x + 1/x is not."
+            },
+            {
+              "code": "1.2",
+              "title": "Degree & Classification of Polynomials",
+              "definition": "The highest exponent of the variable with a non-zero coefficient is the degree of the polynomial.",
+              "bullets": [
+                "Degree 1 = Linear, Degree 2 = Quadratic, Degree 3 = Cubic.",
+                "Zero polynomial (0) has an undefined degree."
+              ],
+              "formula": "Linear: ax + b  |  Quadratic: ax&sup2; + bx + c  |  Cubic: ax&sup3; + bx&sup2; + cx + d",
+              "example": "5x&sup3; - 2x + 7 has degree 3 (cubic polynomial)."
+            },
+            {
+              "code": "1.3",
+              "title": "Zeroes (Roots) of a Polynomial",
+              "definition": "A real number c is a zero of P(x) if substituting x = c gives P(c) = 0.",
+              "bullets": [
+                "Visually, zeroes are x-intercepts where the curve crosses the x-axis."
+              ],
+              "formula": "c is a zero of P(x)  &hArr;  P(c) = 0",
+              "example": "For P(x) = 3x - 6, setting 3x - 6 = 0 gives zero x = 2."
+            },
+            {
+              "code": "1.4",
+              "title": "Remainder Theorem",
+              "definition": "When polynomial P(x) of degree &ge; 1 is divided by linear divisor (x - a), the remainder equals P(a).",
+              "bullets": [
+                "Eliminates tedious long polynomial division when only the remainder is needed."
+              ],
+              "formula": "Remainder of P(x) &divide; (x - a) = P(a)",
+              "example": "Divide x&sup3; + 3x&sup2; + 3x + 1 by (x + 1): P(-1) = -1 + 3 - 3 + 1 = 0."
+            },
+            {
+              "code": "1.5",
+              "title": "Factor Theorem",
+              "definition": "(x - a) is an exact factor of polynomial P(x) if and only if P(a) = 0.",
+              "bullets": [
+                "Conversely, if (x - a) divides P(x), then P(a) must be 0."
+              ],
+              "formula": "(x - a) is a factor of P(x)  &hArr;  P(a) = 0",
+              "example": "Check (x - 2) for x&sup3; - 3x&sup2; + 4x - 4: P(2) = 8 - 12 + 8 - 4 = 0 (Yes)."
+            },
+            {
+              "code": "1.6",
+              "title": "Factorization by Splitting the Middle Term",
+              "definition": "Quadratic ax&sup2; + bx + c splits bx into px + qx where p + q = b and p &times; q = a &times; c.",
+              "bullets": [
+                "Group terms in pairs and pull out the common binomial bracket."
+              ],
+              "formula": "ax&sup2; + bx + c = (mx + n)(rx + s)",
+              "example": "2x&sup2; + 7x + 3 = 2x&sup2; + 6x + x + 3 = (2x + 1)(x + 3)."
+            },
+            {
+              "code": "1.7",
+              "title": "Quadratic Algebraic Identities",
+              "definition": "Standard expansions used to multiply or factorize expressions rapidly without term-by-term expansion.",
+              "bullets": [
+                "Useful for fast mental arithmetic like 103 &times; 97."
+              ],
+              "formula": "(a &plusmn; b)&sup2; = a&sup2; &plusmn; 2ab + b&sup2;   |   a&sup2; - b&sup2; = (a - b)(a + b)",
+              "example": "103 &times; 97 = (100 + 3)(100 - 3) = 100&sup2; - 3&sup2; = 9,991."
+            },
+            {
+              "code": "1.8",
+              "title": "Cubic Algebraic Identities",
+              "definition": "Third-degree identities for cubes of binomials and sums/differences of cubes.",
+              "bullets": [
+                "Used heavily in 3-mark and 4-mark factorization proofs."
+              ],
+              "formula": "(a &plusmn; b)&sup3; = a&sup3; &plusmn; b&sup3; &plusmn; 3ab(a &plusmn; b)   |   a&sup3; + b&sup3; + c&sup3; - 3abc = (a+b+c)(a&sup2;+b&sup2;+c&sup2;-ab-bc-ca)",
+              "example": "If a + b + c = 0, then a&sup3; + b&sup3; + c&sup3; = 3abc."
+            }
+          ],
+          "formulaSummary": "Remainder of P(x) ÷ (x - a) is P(a); Factor if P(a) = 0",
+          "examTip": "Flip sign inside divisor: for (x + 2), plug x = -2."
+        },
+        {
+          "id": "c9-m2",
+          "num": 2,
+          "codeRange": "2.1–2.8",
+          "title": "Linear Equations in Two Variables",
+          "subject": "Mathematics",
+          "page": 3,
+          "subtopics": [
+            {
+              "code": "2.1",
+              "title": "General Form in Two Variables",
+              "definition": "A linear equation in two variables x and y has the form ax + by + c = 0 where a and b are not both zero.",
+              "bullets": [
+                "Represents a first-degree relationship between two changing quantities."
+              ],
+              "formula": "a x + b y + c = 0   (a&sup2; + b&sup2; &ne; 0)",
+              "example": "2x + 3y - 12 = 0 has a = 2, b = 3, c = -12."
+            },
+            {
+              "code": "2.2",
+              "title": "Infinitely Many Ordered-Pair Solutions",
+              "definition": "Every pair (x, y) that makes LHS equal RHS is a solution; a two-variable linear equation has infinitely many solutions.",
+              "bullets": [
+                "Pick any x, solve for matching y."
+              ],
+              "formula": "y = (-c - a x) / b",
+              "example": "For x + y = 5: (0,5), (1,4), (2,3), (5,0) are all valid solutions."
+            },
+            {
+              "code": "2.3",
+              "title": "Cartesian Plane & Plotting Points",
+              "definition": "Points (x, y) are plotted using horizontal x-coordinate (abscissa) and vertical y-coordinate (ordinate).",
+              "bullets": [
+                "Origin O(0,0) is where x-axis and y-axis intersect perpendicularly."
+              ],
+              "formula": "Point P = (x-distance, y-distance)",
+              "example": "(4, 0) lies on x-axis; (0, 3) lies on y-axis."
+            },
+            {
+              "code": "2.4",
+              "title": "Straight-Line Graph Construction",
+              "definition": "All solutions of ax + by + c = 0 lie on a unique straight line.",
+              "bullets": [
+                "Plot at least 3 points to detect any arithmetic slip immediately."
+              ],
+              "formula": "Collinear points satisfy ax + by + c = 0",
+              "example": "Line 3x + 4y = 12 forms a right triangle of area 6 sq. units with axes."
+            },
+            {
+              "code": "2.5",
+              "title": "Lines Passing Through Origin",
+              "definition": "Any equation with zero constant term (ax + by = 0 or y = mx) passes straight through the origin (0,0).",
+              "bullets": [
+                "Here m is the slope or steepness of the line."
+              ],
+              "formula": "y = m x  (passes through (0,0))",
+              "example": "y = 3x passes through (0,0), (1,3), and (2,6); models constant-speed distance."
+            },
+            {
+              "code": "2.6",
+              "title": "Lines Parallel to X-Axis (y = k)",
+              "definition": "An equation with no x-term (y = k) forms a horizontal line at constant height k above or below the x-axis.",
+              "bullets": [
+                "Every point on this line has y-coordinate equal to k."
+              ],
+              "formula": "y = k  (horizontal line parallel to x-axis)",
+              "example": "y = 4 is a horizontal line 4 units above the x-axis."
+            },
+            {
+              "code": "2.7",
+              "title": "Lines Parallel to Y-Axis (x = h)",
+              "definition": "An equation with no y-term (x = h) forms a vertical line at fixed distance h left or right of the y-axis.",
+              "bullets": [
+                "Every point on this line has x-coordinate equal to h."
+              ],
+              "formula": "x = h  (vertical line parallel to y-axis)",
+              "example": "x = -2 is a vertical line 2 units left of the y-axis."
+            },
+            {
+              "code": "2.8",
+              "title": "Real-World Linear Models (Temperature & Cost)",
+              "definition": "Two-variable linear equations model unit conversions, taxi tariffs, and proportional mixtures.",
+              "bullets": [
+                "Substitute one known measurement to predict the other."
+              ],
+              "formula": "F = (9/5)C + 32",
+              "example": "At C = 35&deg;C, F = (9/5)(35) + 32 = 63 + 32 = 95&deg;F."
+            }
+          ],
+          "formulaSummary": "ax + by + c = 0; F = (9/5)C + 32",
+          "examTip": "Plot 3 points; x-intercept has y = 0, y-intercept has x = 0."
+        },
+        {
+          "id": "c9-m3",
+          "num": 3,
+          "codeRange": "3.1–3.8",
+          "title": "Gravitation & Buoyancy",
+          "subject": "Physics",
+          "page": 5,
+          "subtopics": [
+            {
+              "code": "3.1",
+              "title": "Universal Law of Gravitation",
+              "definition": "Every mass attracts every other mass with a force proportional to the product of masses and inversely proportional to distance squared.",
+              "bullets": [
+                "G = 6.67 &times; 10^-11 N&middot;m&sup2;/kg&sup2; is constant everywhere in the universe."
+              ],
+              "formula": "F = G &times; (M &times; m) / d&sup2;",
+              "example": "Doubling distance d reduces gravitational attraction to 1/4th."
+            },
+            {
+              "code": "3.2",
+              "title": "Centripetal Force & Planetary Orbits",
+              "definition": "Gravity supplies the inward centripetal force that keeps the Moon orbiting Earth and planets orbiting the Sun.",
+              "bullets": [
+                "Without centripetal pull, an orbiting satellite would fly off along a straight tangent."
+              ],
+              "formula": "F_centripetal = (m v&sup2;) / r",
+              "example": "GPS and weather satellites stay in stable circular orbits via Earth's gravity."
+            },
+            {
+              "code": "3.3",
+              "title": "Free Fall & Acceleration Due to Gravity (g)",
+              "definition": "Objects falling purely under gravity accelerate at g &approx; 9.8 m/s&sup2;, independent of the falling object's mass.",
+              "bullets": [
+                "In a vacuum, a feather and an iron ball hit the ground simultaneously."
+              ],
+              "formula": "g = (G &times; M_earth) / R_earth&sup2; &approx; 9.8 m/s&sup2;",
+              "example": "g is slightly greater at poles than at the equator because Earth is flattened at poles."
+            },
+            {
+              "code": "3.4",
+              "title": "Equations of Motion Under Gravity",
+              "definition": "Standard kinematics applies to vertical motion by replacing acceleration a with +g (downward) or -g (upward).",
+              "bullets": [
+                "At maximum height of an upward throw, final velocity v = 0."
+              ],
+              "formula": "v = u + gt   |   h = ut + (1/2)gt&sup2;   |   v&sup2; = u&sup2; + 2gh",
+              "example": "Stone dropped from rest (u = 0) falls h = 5t&sup2; metres in t seconds (g = 10 m/s&sup2;)."
+            },
+            {
+              "code": "3.5",
+              "title": "Mass vs. Weight (Earth & Moon)",
+              "definition": "Mass is the constant amount of matter (kg); Weight is downward gravitational pull (W = mg, in Newtons).",
+              "bullets": [
+                "Moon's gravity is 1/6th of Earth's, so weight on Moon = (1/6) Earth weight."
+              ],
+              "formula": "Weight W = m &times; g   |   W_moon = W_earth / 6",
+              "example": "60 kg astronaut weighs 588 N on Earth but only 98 N on the Moon."
+            },
+            {
+              "code": "3.6",
+              "title": "Thrust and Buoyancy (Upthrust)",
+              "definition": "Fluids exert an upward buoyant force on immersed objects that opposes downward weight.",
+              "bullets": [
+                "Upthrust increases with fluid density and submerged volume."
+              ],
+              "formula": "Net Apparent Weight = True Weight - Upthrust",
+              "example": "Lifting a bucket of water feels lighter while submerged inside a well."
+            },
+            {
+              "code": "3.7",
+              "title": "Archimedes' Principle",
+              "definition": "When a body is immersed fully or partially in a fluid, it experiences an upward force equal to the weight of fluid displaced.",
+              "bullets": [
+                "Used to design ships, submarines, and purity-testing instruments."
+              ],
+              "formula": "Buoyant Force = Weight of Displaced Fluid",
+              "example": "Lactometers measure milk purity and hydrometers measure liquid density."
+            },
+            {
+              "code": "3.8",
+              "title": "Density & Relative Density (Float/Sink Rule)",
+              "definition": "An object floats if its average density is less than the liquid's density and sinks if greater.",
+              "bullets": [
+                "Relative density is substance density divided by water density (no unit)."
+              ],
+              "formula": "Density = Mass / Volume   |   Relative Density = &rho;_sub / &rho;_water",
+              "example": "500 g tin of 350 cm&sup3; has density 1.43 g/cm&sup3; (&gt; 1 g/cm&sup3;), so it sinks in water."
+            }
+          ],
+          "formulaSummary": "F = GMm/d²; W = mg; W_moon = W_earth / 6",
+          "examTip": "Mass (kg) never changes; Weight (N) changes with g."
+        },
+        {
+          "id": "c9-m4",
+          "num": 4,
+          "codeRange": "4.1–4.8",
+          "title": "Work, Energy & Power",
+          "subject": "Physics",
+          "page": 7,
+          "subtopics": [
+            {
+              "code": "4.1",
+              "title": "Scientific Definition of Work",
+              "definition": "Work is done only when a force acts on an object and displaces it along the force's direction.",
+              "bullets": [
+                "SI unit is Joule (J = 1 N&middot;m)."
+              ],
+              "formula": "Work W = Force (F) &times; Displacement (s)",
+              "example": "Pushing a rigid wall does 0 J work because displacement s = 0."
+            },
+            {
+              "code": "4.2",
+              "title": "Positive, Negative & Zero Work",
+              "definition": "Work is positive when force aligns with motion, negative when force opposes motion, and zero when perpendicular (90&deg;).",
+              "bullets": [
+                "Friction always does negative work on sliding bodies."
+              ],
+              "formula": "W = F s cos(&theta;)  (&theta; = 90&deg; &rArr; W = 0)",
+              "example": "Carrying a suitcase horizontally does 0 J work against vertical gravity."
+            },
+            {
+              "code": "4.3",
+              "title": "Kinetic Energy (KE)",
+              "definition": "Energy possessed by a body due to its motion; proportional to mass and square of speed.",
+              "bullets": [
+                "Doubling speed quadruples kinetic energy and stopping distance."
+              ],
+              "formula": "KE = (1/2) m v&sup2;",
+              "example": "1,500 kg car accelerating from 10 m/s to 20 m/s gains 225,000 J of KE."
+            },
+            {
+              "code": "4.4",
+              "title": "Gravitational Potential Energy (PE)",
+              "definition": "Stored energy due to vertical position or height h above a chosen reference ground.",
+              "bullets": [
+                "Depends only on vertical height h, not the slanted path taken."
+              ],
+              "formula": "PE = m &times; g &times; h",
+              "example": "15 kg bag lifted 1.5 m (g = 10 m/s&sup2;) gains PE = 15 &times; 10 &times; 1.5 = 225 J."
+            },
+            {
+              "code": "4.5",
+              "title": "Law of Conservation of Energy",
+              "definition": "Energy cannot be created or destroyed; it transforms between forms while total energy stays constant.",
+              "bullets": [
+                "During free fall, PE converts smoothly into KE."
+              ],
+              "formula": "Total Mechanical Energy = PE + KE = Constant",
+              "example": "At halfway height H/2 during free fall, PE = 50% and KE = 50%."
+            },
+            {
+              "code": "4.6",
+              "title": "Mechanical Power",
+              "definition": "Power measures how fast work is done or energy is transferred, measured in Watts (1 W = 1 J/s).",
+              "bullets": [
+                "1 kilowatt (kW) = 1,000 Watts; 1 horsepower &approx; 746 W."
+              ],
+              "formula": "Power P = Work (W) / Time (t)",
+              "example": "Doing 600 J of work in 10 s develops 60 W of power."
+            },
+            {
+              "code": "4.7",
+              "title": "Commercial Unit of Electrical Energy (kWh)",
+              "definition": "One commercial electricity unit (1 kWh) is the energy used by a 1,000 W appliance running for 1 hour.",
+              "bullets": [
+                "Used on household electricity meters and bills."
+              ],
+              "formula": "1 kWh = 1 Unit = 3.6 &times; 10^6 Joules",
+              "example": "1,500 W (1.5 kW) heater running 10 h consumes 15 kWh = 15 units."
+            },
+            {
+              "code": "4.8",
+              "title": "Work-Energy Theorem & Power Plants",
+              "definition": "Net work done by all forces equals the exact change in the body's kinetic energy.",
+              "bullets": [
+                "Hydroelectric dams convert reservoir PE into turbine KE and electricity."
+              ],
+              "formula": "W_net = KE_final - KE_initial",
+              "example": "Wind turbines and solar cells convert natural kinetic/light energy into electricity."
+            }
+          ],
+          "formulaSummary": "W = Fs; KE = (1/2)mv²; PE = mgh; 1 kWh = 3.6×10⁶ J",
+          "examTip": "Convert km/h to m/s (× 5/18) before squaring velocity."
+        },
+        {
+          "id": "c9-m5",
+          "num": 5,
+          "codeRange": "5.1–5.8",
+          "title": "Matter in Our Surroundings",
+          "subject": "Chemistry",
+          "page": 9,
+          "subtopics": [
+            {
+              "code": "5.1",
+              "title": "Particulate Nature of Matter",
+              "definition": "All matter consists of tiny moving particles with spaces between them and mutual attraction forces.",
+              "bullets": [
+                "Higher temperature increases particle kinetic energy and diffusion speed."
+              ],
+              "formula": "Diffusion rate increases with temperature",
+              "example": "Perfume aroma spreads faster in a warm room than a cold room."
+            },
+            {
+              "code": "5.2",
+              "title": "Solid, Liquid & Gaseous States",
+              "definition": "Solids have fixed shape/volume; liquids have fixed volume but flow; gases are highly compressible with no fixed shape/volume.",
+              "bullets": [
+                "Inter-particle attraction is strongest in solids and weakest in gases."
+              ],
+              "formula": "Attraction: Solid &gt; Liquid &gt; Gas  |  Compressibility: Gas &gt; Liquid &gt; Solid",
+              "example": "LPG and CNG cylinders store compressed gas safely in compact tanks."
+            },
+            {
+              "code": "5.3",
+              "title": "Temperature Scales (Celsius & Kelvin)",
+              "definition": "Kelvin is the SI temperature scale; add 273 to Celsius to convert into Kelvin.",
+              "bullets": [
+                "0&deg;C = 273 K; 100&deg;C = 373 K; room temperature 25&deg;C = 298 K."
+              ],
+              "formula": "T (Kelvin) = T (&deg;C) + 273",
+              "example": "300 K equals 300 - 273 = 27&deg;C."
+            },
+            {
+              "code": "5.4",
+              "title": "Melting Point & Latent Heat of Fusion",
+              "definition": "Latent heat of fusion is the hidden heat needed to melt 1 kg of solid into liquid at its melting point without raising temperature.",
+              "bullets": [
+                "Used to overcome inter-particle attraction rather than speeding up particles."
+              ],
+              "formula": "Ice melting point = 0&deg;C (273 K); Latent heat = 3.34 &times; 10^5 J/kg",
+              "example": "Ice at 0&deg;C cools drinks better than water at 0&deg;C because it absorbs latent heat."
+            },
+            {
+              "code": "5.5",
+              "title": "Boiling Point & Latent Heat of Vaporization",
+              "definition": "Boiling is a bulk phenomenon where liquid turns into vapour at its boiling point (100&deg;C for water).",
+              "bullets": [
+                "Steam at 100&deg;C carries extra latent heat of vaporization (22.6 &times; 10^5 J/kg)."
+              ],
+              "formula": "Water boiling point = 100&deg;C (373 K)",
+              "example": "Steam causes more severe burns than boiling water at the same 100&deg;C temperature."
+            },
+            {
+              "code": "5.6",
+              "title": "Sublimation & Deposition",
+              "definition": "Sublimation is the direct change of a solid into gas on heating without passing through the liquid state.",
+              "bullets": [
+                "Cooling the vapours directly deposits pure solid crystals back."
+              ],
+              "formula": "Solid &harr; Gas (skips Liquid state)",
+              "example": "Camphor, naphthalene balls, dry ice (solid CO2), and ammonium chloride sublime."
+            },
+            {
+              "code": "5.7",
+              "title": "Evaporation & Four Affecting Factors",
+              "definition": "Evaporation is a surface phenomenon where liquid escapes into vapour below its boiling point.",
+              "bullets": [
+                "Increases with higher surface area, higher temperature, higher wind speed, and lower humidity."
+              ],
+              "formula": "Evaporation Rate &prop; (Surface Area &times; Temp &times; Wind) / Humidity",
+              "example": "Clothes dry faster on a hot, windy, dry afternoon when spread wide."
+            },
+            {
+              "code": "5.8",
+              "title": "Cooling Caused by Evaporation",
+              "definition": "Evaporating liquid particles absorb latent heat from their surroundings, lowering surface temperature.",
+              "bullets": [
+                "Explains sweating, earthen pots (matka), and desert coolers."
+              ],
+              "formula": "Evaporation absorbs latent heat &rArr; Surrounding cools",
+              "example": "Acetone on palm feels cold and cotton clothes keep us cool in summer."
+            }
+          ],
+          "formulaSummary": "Kelvin K = °C + 273; Latent heat keeps T constant",
+          "examTip": "Evaporation is a surface cooling process; boiling is bulk."
+        }
+      ],
+      "subjectPyqs": [
+        {
+          "id": "pyq-c9-maths",
+          "classNum": 9,
+          "classId": "class-9",
+          "subject": "Mathematics",
+          "title": "edubridge — Class 9 Mathematics PYQ Bank",
+          "subtitle": "Polynomials & Linear Equations in Two Variables (8-8-8 Pattern)",
+          "pdfPath": "pyqs/class-9-maths-pyq.pdf",
+          "downloadName": "Class-9-Mathematics-PYQ-edubridge.pdf",
+          "pages": 3,
+          "sizeLabel": "48.9 KB",
+          "qCount": "24 PYQs (8-8-8 Pattern) + One-Word Key",
+          "highlights": [
+            "Find the remainder when x&sup3; + 3x&sup2; + 3x + 1 is divided by (x + 1).",
+            "Factorize completely: 2x&sup2; + 7x + 3.",
+            "Factorize: 64m&sup3; - 343n&sup3;."
+          ]
+        },
+        {
+          "id": "pyq-c9-physics",
+          "classNum": 9,
+          "classId": "class-9",
+          "subject": "Physics",
+          "title": "edubridge — Class 9 Physics PYQ Bank",
+          "subtitle": "Gravitation, Buoyancy and Work & Energy (8-8-8 Pattern)",
+          "pdfPath": "pyqs/class-9-physics-pyq.pdf",
+          "downloadName": "Class-9-Physics-PYQ-edubridge.pdf",
+          "pages": 3,
+          "sizeLabel": "49.9 KB",
+          "qCount": "24 PYQs (8-8-8 Pattern) + One-Word Key",
+          "highlights": [
+            "An astronaut has mass 60 kg on Earth (g = 9.8 m/s&sup2;). Find weight on the Moon.",
+            "Calculate work required to accelerate a 1,500 kg car from 36 km/h to 72 km/h.",
+            "Force of 20 N displaces a body by 4 m along force direction. Find work done."
+          ]
+        },
+        {
+          "id": "pyq-c9-chemistry",
+          "classNum": 9,
+          "classId": "class-9",
+          "subject": "Chemistry",
+          "title": "edubridge — Class 9 Chemistry PYQ Bank",
+          "subtitle": "Matter in Our Surroundings (8-8-8 Pattern)",
+          "pdfPath": "pyqs/class-9-chemistry-pyq.pdf",
+          "downloadName": "Class-9-Chemistry-PYQ-edubridge.pdf",
+          "pages": 3,
+          "sizeLabel": "48.7 KB",
+          "qCount": "24 PYQs (8-8-8 Pattern) + One-Word Key",
+          "highlights": [
+            "Convert 25&deg;C into Kelvin scale.",
+            "Name the phenomenon when liquid turns into vapour below boiling point.",
+            "What happens to diffusion rate when temperature increases?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "class-10",
+      "classNum": 10,
+      "title": "Class 10 Board Notes",
+      "badge": "Board Exam Focus",
+      "accent": "#dcfce7",
+      "accentText": "#15803d",
+      "subjects": [
+        "Mathematics",
+        "Biology",
+        "Physics",
+        "Chemistry"
+      ],
+      "notesPdf": "notes/class-10-notes.pdf",
+      "notesPages": 11,
+      "notesSize": "87.9 KB",
+      "revisionPage": 11,
+      "formulaPdf": "formulas/class-10-formulas.pdf",
+      "formulaPages": 3,
+      "formulaSize": "40.0 KB",
+      "modules": [
+        {
+          "id": "c10-m1",
+          "num": 1,
+          "codeRange": "1.1–1.8",
+          "title": "Quadratic Equations",
+          "subject": "Mathematics",
+          "page": 1,
+          "subtopics": [
+            {
+              "code": "1.1",
+              "title": "Standard Form of a Quadratic Equation",
+              "definition": "A second-degree polynomial equation written as ax&sup2; + bx + c = 0 where a, b, c are real numbers and a &ne; 0.",
+              "bullets": [
+                "Always expand brackets and bring all terms to LHS = 0 to check if the x&sup2; term survives."
+              ],
+              "formula": "a x&sup2; + b x + c = 0   (a &ne; 0)",
+              "example": "x(x - 3) = 4 rearranges to x&sup2; - 3x - 4 = 0 (a = 1, b = -3, c = -4)."
+            },
+            {
+              "code": "1.2",
+              "title": "Roots of a Quadratic Equation",
+              "definition": "A real number &alpha; is a root if a&alpha;&sup2; + b&alpha; + c = 0; every quadratic has at most two roots.",
+              "bullets": [
+                "Roots are also the zeroes of quadratic polynomial ax&sup2; + bx + c."
+              ],
+              "formula": "a &alpha;&sup2; + b &alpha; + c = 0",
+              "example": "x = 3 and x = 1/2 are the two roots of 2x&sup2; - 7x + 3 = 0."
+            },
+            {
+              "code": "1.3",
+              "title": "Solution by Factorization (Middle-Term Split)",
+              "definition": "Splits middle term bx into two parts whose sum is b and product is a &times; c, then equates each linear factor to zero.",
+              "bullets": [
+                "Zero-product rule: if A &times; B = 0, then A = 0 or B = 0."
+              ],
+              "formula": "(px + q)(rx + s) = 0  &rArr;  x = -q/p or x = -s/r",
+              "example": "&radic;2 x&sup2; + 7x + 5&radic;2 = 0 factors into (&radic;2 x + 5)(x + &radic;2) = 0 &rArr; x = -5/&radic;2, -&radic;2."
+            },
+            {
+              "code": "1.4",
+              "title": "Quadratic Formula (Sridharacharya Formula)",
+              "definition": "Directly computes roots of any quadratic equation using coefficients a, b, and c.",
+              "bullets": [
+                "Works cleanly even when roots are irrational square roots."
+              ],
+              "formula": "x = [ -b &plusmn; &radic;(b&sup2; - 4ac) ] / (2a)",
+              "example": "For x&sup2; - 4x + 1 = 0: x = [4 &plusmn; &radic;(16 - 4)]/2 = 2 &plusmn; &radic;3."
+            },
+            {
+              "code": "1.5",
+              "title": "Discriminant & Two Distinct Real Roots (D > 0)",
+              "definition": "Discriminant D = b&sup2; - 4ac; when D &gt; 0, the equation has two unequal real roots.",
+              "bullets": [
+                "If D is a perfect square, roots are rational; otherwise irrational."
+              ],
+              "formula": "D = b&sup2; - 4ac &gt; 0  &rArr;  2 distinct real roots",
+              "example": "2x&sup2; - 7x + 3 = 0 has D = 49 - 24 = 25 &gt; 0 &rArr; roots 3 and 1/2."
+            },
+            {
+              "code": "1.6",
+              "title": "Equal Real Roots (D = 0) & Parameter k",
+              "definition": "When D = 0, the quadratic has two repeated equal real roots, both equal to -b/(2a).",
+              "bullets": [
+                "Frequently used to find unknown constant k."
+              ],
+              "formula": "D = b&sup2; - 4ac = 0  &rArr;  x = -b / (2a)",
+              "example": "9x&sup2; + 6kx + 4 = 0 has equal roots when 36k&sup2; - 144 = 0 &rArr; k = &plusmn;2."
+            },
+            {
+              "code": "1.7",
+              "title": "No Real Roots (D < 0)",
+              "definition": "When D &lt; 0, the square root of a negative number is not real, so no real solution exists.",
+              "bullets": [
+                "Graph parabola stays completely above or below the x-axis."
+              ],
+              "formula": "D = b&sup2; - 4ac &lt; 0  &rArr;  No real roots",
+              "example": "x&sup2; + 2x + 5 = 0 has D = 4 - 20 = -16 &lt; 0 (no real roots)."
+            },
+            {
+              "code": "1.8",
+              "title": "Upstream-Downstream & Area Word Problems",
+              "definition": "Real-life speed, pipe-filling, and rectangle area problems reduce to quadratics; discard physically impossible negative roots.",
+              "bullets": [
+                "Upstream speed = (boat - stream); Downstream speed = (boat + stream)."
+              ],
+              "formula": "Time = Distance / Speed",
+              "example": "18 km/h boat taking 1 h more for 24 km upstream vs. downstream gives stream = 6 km/h."
+            }
+          ],
+          "formulaSummary": "D = b² - 4ac; x = (-b ± √D)/(2a)",
+          "examTip": "D > 0 (2 roots), D = 0 (equal roots), D < 0 (no real roots)."
+        },
+        {
+          "id": "c10-m2",
+          "num": 2,
+          "codeRange": "2.1–2.8",
+          "title": "Arithmetic Progressions (AP)",
+          "subject": "Mathematics",
+          "page": 3,
+          "subtopics": [
+            {
+              "code": "2.1",
+              "title": "Sequence and Arithmetic Progression (AP)",
+              "definition": "An AP is a list of numbers where each term differs from its preceding term by a fixed constant called common difference d.",
+              "bullets": [
+                "d can be positive (increasing AP), negative (decreasing AP), or zero (constant AP)."
+              ],
+              "formula": "a,  a + d,  a + 2d,  a + 3d, ...",
+              "example": "5, 9, 13, 17... is an AP with first term a = 5 and d = +4."
+            },
+            {
+              "code": "2.2",
+              "title": "Common Difference (d) Verification Test",
+              "definition": "A sequence is an AP only if a2 - a1 = a3 - a2 = a4 - a3 = d throughout.",
+              "bullets": [
+                "Always subtract the earlier term from the later term: d = a_(k+1) - a_k."
+              ],
+              "formula": "d = a_2 - a_1 = a_3 - a_2",
+              "example": "10, 7, 4, 1... has d = 7 - 10 = -3."
+            },
+            {
+              "code": "2.3",
+              "title": "nth Term (General Term) from Beginning",
+              "definition": "Reaching the nth term from first term a requires (n - 1) jumps of common difference d.",
+              "bullets": [
+                "Term number n must always be a positive integer (1, 2, 3...)."
+              ],
+              "formula": "a_n = a + (n - 1)d",
+              "example": "11th term of -5, -5/2, 0, 5/2... is -5 + 10(2.5) = 20."
+            },
+            {
+              "code": "2.4",
+              "title": "nth Term from the End of a Finite AP",
+              "definition": "Counting backward from the last term l subtracts (n - 1) jumps of d.",
+              "bullets": [
+                "Avoids reversing the entire AP list."
+              ],
+              "formula": "a_n (from end) = l - (n - 1)d",
+              "example": "4th term from end of 3, 8, 13, ..., 253 (d = 5) is 253 - 3(5) = 238."
+            },
+            {
+              "code": "2.5",
+              "title": "Checking Whether a Number Belongs to an AP",
+              "definition": "Set a_n equal to the given number and solve for n; if n is a positive integer, it belongs to the AP.",
+              "bullets": [
+                "Fractional or negative n proves the number is NOT in the AP."
+              ],
+              "formula": "n = [ (Target - a) / d ] + 1",
+              "example": "128 three-digit numbers (105 to 994) are divisible by 7."
+            },
+            {
+              "code": "2.6",
+              "title": "Choosing Symmetric Terms in an AP",
+              "definition": "For 3 unknown consecutive terms in AP with a known sum, pick (a - d), a, (a + d) so d cancels immediately.",
+              "bullets": [
+                "For 4 terms, pick (a - 3d), (a - d), (a + d), (a + 3d)."
+              ],
+              "formula": "3 Terms in AP: (a - d),  a,  (a + d)",
+              "example": "Sum of 3 AP terms is 24 &rArr; 3a = 24 &rArr; middle term a = 8."
+            },
+            {
+              "code": "2.7",
+              "title": "Sum of First n Terms (S_n)",
+              "definition": "Adds all n terms simultaneously using Gauss's pairing formula.",
+              "bullets": [
+                "Use second form when first term a and last term l are both known."
+              ],
+              "formula": "S_n = (n/2)[2a + (n - 1)d] = (n/2)(a + l)",
+              "example": "Sum of first 15 terms of 5, 9, 13... (a_15 = 61) is (15/2)(5 + 61) = 495."
+            },
+            {
+              "code": "2.8",
+              "title": "Finding nth Term from Sum Formula (a_n = S_n - S_(n-1))",
+              "definition": "Subtracting the sum of (n - 1) terms from the sum of n terms isolates the exact nth term.",
+              "bullets": [
+                "First term a_1 always equals S_1."
+              ],
+              "formula": "a_n = S_n - S_(n-1)   |   a_1 = S_1",
+              "example": "If S_n = 3n&sup2; + n, then a_1 = S_1 = 4 and a_2 = S_2 - S_1 = 14 - 4 = 10."
+            }
+          ],
+          "formulaSummary": "a_n = a + (n - 1)d; S_n = (n/2)(a + l)",
+          "examTip": "Number of terms n must always be a positive whole integer."
+        },
+        {
+          "id": "c10-m3",
+          "num": 3,
+          "codeRange": "3.1–3.8",
+          "title": "Life Processes",
+          "subject": "Biology",
+          "page": 5,
+          "subtopics": [
+            {
+              "code": "3.1",
+              "title": "Autotrophic Nutrition & Photosynthesis",
+              "definition": "Green plants manufacture glucose from CO2 and water using sunlight trapped by chlorophyll.",
+              "bullets": [
+                "Guard cells regulate stomatal opening for gas exchange and transpiration."
+              ],
+              "formula": "6CO2 + 6H2O &rarr; C6H12O6 + 6O2 (in Sunlight &amp; Chlorophyll)",
+              "example": "Excess glucose is stored as starch in plant leaves and roots."
+            },
+            {
+              "code": "3.2",
+              "title": "Human Alimentary Canal & Digestion",
+              "definition": "Enzymes break complex food into soluble nutrients: salivary amylase digests starch; pepsin digests proteins; lipase digests fats.",
+              "bullets": [
+                "Liver bile emulsifies fat globules and neutralizes stomach HCl."
+              ],
+              "formula": "Starch &rarr; Maltose | Protein &rarr; Amino Acids | Fat &rarr; Fatty Acids",
+              "example": "Finger-like villi in small intestine maximize nutrient absorption into blood."
+            },
+            {
+              "code": "3.3",
+              "title": "Aerobic vs. Anaerobic Respiration",
+              "definition": "Pyruvate breaks down with oxygen in mitochondria (38 ATP) or without oxygen in cytoplasm (2 ATP).",
+              "bullets": [
+                "Muscle cramps happen when anaerobic respiration forms lactic acid."
+              ],
+              "formula": "Aerobic: Glucose + O2 &rarr; CO2 + H2O + 38 ATP",
+              "example": "Yeast fermentation produces ethanol + CO2 used in bread and brewing."
+            },
+            {
+              "code": "3.4",
+              "title": "Human Respiratory System & Alveoli",
+              "definition": "Air passes through nostrils, trachea, bronchi, and bronchioles into millions of thin-walled balloon-like alveoli.",
+              "bullets": [
+                "Rich blood capillaries around alveoli allow rapid O2 and CO2 diffusion."
+              ],
+              "formula": "Haemoglobin + O2 &rarr; Oxyhaemoglobin",
+              "example": "Alveoli provide a huge ~80 m&sup2; surface area for gas exchange."
+            },
+            {
+              "code": "3.5",
+              "title": "Human Heart & Double Circulation",
+              "definition": "Blood flows through the 4-chambered heart twice per cycle (pulmonary and systemic circuits).",
+              "bullets": [
+                "Prevents mixing of oxygenated and deoxygenated blood for high energy output."
+              ],
+              "formula": "Body &rarr; Right Atrium/Ventricle &rarr; Lungs &rarr; Left Atrium/Ventricle &rarr; Body",
+              "example": "Arteries carry blood away from heart (thick walls); veins have valves to prevent backflow."
+            },
+            {
+              "code": "3.6",
+              "title": "Blood Components & Lymph",
+              "definition": "Plasma carries dissolved food/wastes; RBCs carry O2; WBCs fight infection; platelets clot wounds.",
+              "bullets": [
+                "Lymph drains excess tissue fluid and transports digested fats."
+              ],
+              "formula": "Blood = Plasma (55%) + RBCs + WBCs + Platelets",
+              "example": "Platelets plug accidental cuts rapidly to prevent blood loss."
+            },
+            {
+              "code": "3.7",
+              "title": "Transportation in Plants (Xylem & Phloem)",
+              "definition": "Xylem conducts water/minerals upward via transpiration pull; Phloem translocates sucrose food both upward and downward.",
+              "bullets": [
+                "Phloem translocation requires ATP energy."
+              ],
+              "formula": "Xylem = Unidirectional Water | Phloem = Bidirectional Food",
+              "example": "Transpiration cools leaves and pulls water to the top of tall trees."
+            },
+            {
+              "code": "3.8",
+              "title": "Human Excretion & Nephron Filtration",
+              "definition": "Kidneys filter nitrogenous urea waste from blood via millions of microscopic nephrons.",
+              "bullets": [
+                "Useful glucose, amino acids, and water are selectively reabsorbed."
+              ],
+              "formula": "Glomerular Filtration &rarr; Tubular Reabsorption &rarr; Urine",
+              "example": "Artificial kidney dialysis saves patients with kidney failure."
+            }
+          ],
+          "formulaSummary": "6CO2 + 6H2O → C6H12O6 + 6O2",
+          "examTip": "Nephron = kidney filter; Xylem = water up; Phloem = food both ways."
+        },
+        {
+          "id": "c10-m4",
+          "num": 4,
+          "codeRange": "4.1–4.8",
+          "title": "Electricity",
+          "subject": "Physics",
+          "page": 7,
+          "subtopics": [
+            {
+              "code": "4.1",
+              "title": "Electric Charge and Electric Current (I)",
+              "definition": "Current is the rate of flow of electric charge Q through a cross-section per second, measured in Amperes (A).",
+              "bullets": [
+                "1 Ampere = 1 Coulomb / 1 second; measured by an ammeter connected in series."
+              ],
+              "formula": "I = Q / t   (1 electron charge e = 1.6 &times; 10^-19 C)",
+              "example": "300 C flowing in 60 s gives current I = 300 / 60 = 5 A."
+            },
+            {
+              "code": "4.2",
+              "title": "Electric Potential & Potential Difference (V)",
+              "definition": "Potential difference is work done to move 1 Coulomb of unit positive charge between two points, measured in Volts (V).",
+              "bullets": [
+                "Measured by a high-resistance voltmeter connected in parallel."
+              ],
+              "formula": "V = Work (W) / Charge (Q)",
+              "example": "Moving 2 C across 12 V requires W = 12 &times; 2 = 24 J."
+            },
+            {
+              "code": "4.3",
+              "title": "Ohm's Law & V-I Graph",
+              "definition": "At constant temperature, current through a metallic conductor is directly proportional to voltage across its ends.",
+              "bullets": [
+                "V-I graph is a straight line through origin whose slope equals Resistance R."
+              ],
+              "formula": "V = I &times; R   (Unit of Resistance: Ohm, &Omega;)",
+              "example": "24 V across an 8 &Omega; lamp drives I = 24 / 8 = 3 A."
+            },
+            {
+              "code": "4.4",
+              "title": "Factors Affecting Resistance & Resistivity (&rho;)",
+              "definition": "Wire resistance is proportional to length L, inversely proportional to area A, and depends on material resistivity &rho;.",
+              "bullets": [
+                "Resistivity &rho; (in &Omega;&middot;m) depends only on material and temperature, not wire shape."
+              ],
+              "formula": "R = &rho; &times; (L / A)",
+              "example": "Doubling wire length at same area doubles resistance; alloys like nichrome have high &rho;."
+            },
+            {
+              "code": "4.5",
+              "title": "Resistors in Series",
+              "definition": "End-to-end resistors carry identical current I while voltage divides; total resistance is the sum of individual resistances.",
+              "bullets": [
+                "R_series is always larger than the biggest single resistor."
+              ],
+              "formula": "R_series = R1 + R2 + R3",
+              "example": "2 &Omega;, 3 &Omega;, and 5 &Omega; in series give 10 &Omega;."
+            },
+            {
+              "code": "4.6",
+              "title": "Resistors in Parallel",
+              "definition": "Branch resistors share identical voltage V while current divides; reciprocal of total resistance equals sum of reciprocals.",
+              "bullets": [
+                "R_parallel is always smaller than the smallest single resistor."
+              ],
+              "formula": "1 / R_parallel = 1/R1 + 1/R2 + 1/R3",
+              "example": "5 &Omega;, 10 &Omega;, and 30 &Omega; in parallel across 12 V give R_p = 3 &Omega; and I = 4 A."
+            },
+            {
+              "code": "4.7",
+              "title": "Joule's Law of Electric Heating",
+              "definition": "Heat produced in a resistor is proportional to square of current, resistance, and time.",
+              "bullets": [
+                "Used in electric irons, toasters, water heaters, and safety fuses."
+              ],
+              "formula": "H = I&sup2; R t = V I t = (V&sup2; / R) t",
+              "example": "20 &Omega; iron carrying 5 A for 30 s generates H = 25 &times; 20 &times; 30 = 15,000 J."
+            },
+            {
+              "code": "4.8",
+              "title": "Electric Power & Household Wiring",
+              "definition": "Electric power is rate of electrical energy consumption (Watt); domestic circuits always use parallel wiring.",
+              "bullets": [
+                "Parallel wiring gives every appliance full 220 V and independent switching."
+              ],
+              "formula": "P = V &times; I = I&sup2; R = V&sup2; / R",
+              "example": "100 W bulb at 220 V has resistance R = 220&sup2;/100 = 484 &Omega;."
+            }
+          ],
+          "formulaSummary": "V = IR; R = ρL/A; 1/R_p = 1/R1 + 1/R2; H = I²Rt",
+          "examTip": "Always invert 1/R_p at the end; home wiring is always parallel."
+        },
+        {
+          "id": "c10-m5",
+          "num": 5,
+          "codeRange": "5.1–5.8",
+          "title": "Chemical Reactions & Equations",
+          "subject": "Chemistry",
+          "page": 9,
+          "subtopics": [
+            {
+              "code": "5.1",
+              "title": "Chemical Changes & Balanced Equations",
+              "definition": "A balanced chemical equation equalizes atom counts of every element on reactant and product sides to obey Law of Conservation of Mass.",
+              "bullets": [
+                "State symbols: (s) solid, (l) liquid, (g) gas, (aq) aqueous solution."
+              ],
+              "formula": "Mass of Reactants = Mass of Products",
+              "example": "2Mg(s) + O2(g) &rarr; 2MgO(s) burns with a dazzling white flame."
+            },
+            {
+              "code": "5.2",
+              "title": "Combination Reactions",
+              "definition": "Two or more reactants combine to form a single product, usually releasing heat (exothermic).",
+              "bullets": [
+                "Quicklime reacting with water is a classic board example."
+              ],
+              "formula": "A + B &rarr; AB + Heat",
+              "example": "CaO(s) + H2O(l) &rarr; Ca(OH)2(aq) + Heat (used for whitewashing walls)."
+            },
+            {
+              "code": "5.3",
+              "title": "Decomposition Reactions (Thermal, Electrolytic, Photolytic)",
+              "definition": "A single compound breaks into two or more simpler substances using heat, electricity, or sunlight.",
+              "bullets": [
+                "Endothermic reactions because energy is absorbed to break chemical bonds."
+              ],
+              "formula": "AB &rarr; A + B",
+              "example": "2AgCl(s) &rarr; 2Ag(s) + Cl2(g) in sunlight (used in black-and-white photography)."
+            },
+            {
+              "code": "5.4",
+              "title": "Displacement Reactions",
+              "definition": "A more reactive metal displaces a less reactive metal from its aqueous salt solution.",
+              "bullets": [
+                "Follows the reactivity series: K &gt; Na &gt; Ca &gt; Mg &gt; Al &gt; Zn &gt; Fe &gt; Pb &gt; Cu &gt; Ag."
+              ],
+              "formula": "A + BC &rarr; AC + B  (A more reactive than B)",
+              "example": "Fe(s) + CuSO4(aq) &rarr; FeSO4(aq) + Cu(s) turns blue solution pale green."
+            },
+            {
+              "code": "5.5",
+              "title": "Double Displacement & Precipitation",
+              "definition": "Two ionic compounds exchange their ions in water, often forming an insoluble solid precipitate.",
+              "bullets": [
+                "Produces quick visible colour changes."
+              ],
+              "formula": "AB + CD &rarr; AD + CB",
+              "example": "Na2SO4(aq) + BaCl2(aq) &rarr; BaSO4(s)&darr; (white precipitate) + 2NaCl(aq)."
+            },
+            {
+              "code": "5.6",
+              "title": "Oxidation and Reduction (Redox)",
+              "definition": "Oxidation is gain of oxygen or loss of hydrogen; Reduction is loss of oxygen or gain of hydrogen.",
+              "bullets": [
+                "Both happen simultaneously in every redox reaction."
+              ],
+              "formula": "Oxidized substance = Reducing Agent | Reduced substance = Oxidizing Agent",
+              "example": "In CuO + H2 &rarr; Cu + H2O, CuO is reduced to Cu and H2 is oxidized to H2O."
+            },
+            {
+              "code": "5.7",
+              "title": "Corrosion of Metals",
+              "definition": "Slow surface deterioration of metals when attacked by atmospheric moisture, oxygen, and acids.",
+              "bullets": [
+                "Rusting of iron forms hydrated ferric oxide (Fe2O3&middot;xH2O)."
+              ],
+              "formula": "4Fe + 3O2 + 2xH2O &rarr; 2Fe2O3&middot;xH2O (Rust)",
+              "example": "Prevented by painting, oiling, galvanizing (zinc coating), or alloying."
+            },
+            {
+              "code": "5.8",
+              "title": "Rancidity in Fats and Oils",
+              "definition": "Aerial oxidation of fats and oils in food produces unpleasant smell and stale taste.",
+              "bullets": [
+                "Prevented by antioxidants, airtight containers, refrigeration, or nitrogen flushing."
+              ],
+              "formula": "Fats/Oils + O2 &rarr; Rancid oxidized compounds",
+              "example": "Potato chip packets are flushed with unreactive nitrogen gas to prevent rancidity."
+            }
+          ],
+          "formulaSummary": "Redox = Oxidation + Reduction; N2 prevents rancidity",
+          "examTip": "Whitewash: CaO + H2O → Ca(OH)2; BaSO4 is white precipitate."
+        }
+      ],
+      "subjectPyqs": [
+        {
+          "id": "pyq-c10-maths",
+          "classNum": 10,
+          "classId": "class-10",
+          "subject": "Mathematics",
+          "title": "edubridge — Class 10 Mathematics Board PYQ Bank",
+          "subtitle": "Quadratic Equations & Arithmetic Progressions (8-8-8 Pattern)",
+          "pdfPath": "pyqs/class-10-maths-pyq.pdf",
+          "downloadName": "Class-10-Mathematics-PYQ-edubridge.pdf",
+          "pages": 3,
+          "sizeLabel": "48.1 KB",
+          "qCount": "24 PYQs (8-8-8 Pattern) + One-Word Key",
+          "highlights": [
+            "Find the roots of &radic;2 x&sup2; + 7x + 5&radic;2 = 0.",
+            "Which term of AP: 3, 15, 27, 39, ... is 132 more than its 54th term?",
+            "Motor boat (18 km/h) takes 1 h more for 24 km upstream than downstream. Find stream speed."
+          ]
+        },
+        {
+          "id": "pyq-c10-physics",
+          "classNum": 10,
+          "classId": "class-10",
+          "subject": "Physics",
+          "title": "edubridge — Class 10 Physics Board PYQ Bank",
+          "subtitle": "Electricity, Ohm's Law & Joule's Heating (8-8-8 Pattern)",
+          "pdfPath": "pyqs/class-10-physics-pyq.pdf",
+          "downloadName": "Class-10-Physics-PYQ-edubridge.pdf",
+          "pages": 3,
+          "sizeLabel": "50.2 KB",
+          "qCount": "24 PYQs (8-8-8 Pattern) + One-Word Key",
+          "highlights": [
+            "300 C charge flows through a wire in 60 seconds. Calculate electric current.",
+            "An electric iron of resistance 20 &Omega; takes 5 A current. Find heat developed in 30 s.",
+            "Three resistors 5 &Omega;, 10 &Omega;, 30 &Omega; in parallel across 12 V. Find effective resistance."
+          ]
+        },
+        {
+          "id": "pyq-c10-biology",
+          "classNum": 10,
+          "classId": "class-10",
+          "subject": "Biology",
+          "title": "edubridge — Class 10 Biology Board PYQ Bank",
+          "subtitle": "Life Processes: Nutrition, Respiration, Transport & Excretion (8-8-8)",
+          "pdfPath": "pyqs/class-10-biology-pyq.pdf",
+          "downloadName": "Class-10-Biology-PYQ-edubridge.pdf",
+          "pages": 3,
+          "sizeLabel": "49.1 KB",
+          "qCount": "24 PYQs (8-8-8 Pattern) + One-Word Key",
+          "highlights": [
+            "Name the enzyme in human saliva that digests starch into sugar.",
+            "Name the two-carbon alcohol formed during anaerobic fermentation in yeast.",
+            "Name the green cellular organelle where photosynthesis takes place."
+          ]
+        },
+        {
+          "id": "pyq-c10-chemistry",
+          "classNum": 10,
+          "classId": "class-10",
+          "subject": "Chemistry",
+          "title": "edubridge — Class 10 Chemistry Board PYQ Bank",
+          "subtitle": "Chemical Reactions & Equations (8-8-8 Pattern)",
+          "pdfPath": "pyqs/class-10-chemistry-pyq.pdf",
+          "downloadName": "Class-10-Chemistry-PYQ-edubridge.pdf",
+          "pages": 3,
+          "sizeLabel": "48.9 KB",
+          "qCount": "24 PYQs (8-8-8 Pattern) + One-Word Key",
+          "highlights": [
+            "Name the dazzling white ash formed when magnesium ribbon burns in air.",
+            "Name the shiny white compound formed on walls 2–3 days after whitewashing.",
+            "Write the chemical formula of quicklime."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "class-11",
+      "classNum": 11,
+      "title": "Class 11 Science & Maths",
+      "badge": "CET / JEE Ready",
+      "accent": "#fef3c7",
+      "accentText": "#b45309",
+      "subjects": [
+        "Mathematics",
+        "Physics",
+        "Chemistry"
+      ],
+      "notesPdf": "notes/class-11-notes.pdf",
+      "notesPages": 11,
+      "notesSize": "96.2 KB",
+      "revisionPage": 11,
+      "formulaPdf": "formulas/class-11-formulas.pdf",
+      "formulaPages": 3,
+      "formulaSize": "46.6 KB",
+      "modules": [
+        {
+          "id": "c11-m1",
+          "num": 1,
+          "codeRange": "1.1–1.8",
+          "title": "Sets & Relations",
+          "subject": "Mathematics",
+          "page": 1,
+          "subtopics": [
+            {
+              "code": "1.1",
+              "title": "Well-Defined Sets & Roster / Set-Builder Forms",
+              "definition": "A set is a well-defined collection of distinct elements written either by listing members (Roster) or stating a rule (Set-Builder).",
+              "bullets": [
+                "Duplicate elements are never repeated inside curly braces."
+              ],
+              "formula": "A = {2, 4, 6, 8}  &hArr;  {x : x = 2n, n &isin; N, n &le; 4}",
+              "example": "Letters of 'SCHOOL' form the 5-element set {S, C, H, O, L}."
+            },
+            {
+              "code": "1.2",
+              "title": "Empty, Finite, Infinite & Equal Sets",
+              "definition": "Empty set (&empty;) has zero elements; finite sets have countable elements; equal sets contain identical elements.",
+              "bullets": [
+                "Order of listing elements does not change a set."
+              ],
+              "formula": "n(&empty;) = 0   |   A = B &hArr; every element of A is in B and vice versa",
+              "example": "{1, 2, 3} equals {3, 1, 2}."
+            },
+            {
+              "code": "1.3",
+              "title": "Subsets, Proper Subsets & Power Set",
+              "definition": "A is a subset of B if every element of A belongs to B; the Power Set P(A) collects all 2^n subsets of A.",
+              "bullets": [
+                "Empty set &empty; is a subset of every set."
+              ],
+              "formula": "Total Subsets = 2^n   |   Proper Subsets = 2^n - 1",
+              "example": "A 4-element set has 2^4 = 16 total subsets and 15 proper subsets."
+            },
+            {
+              "code": "1.4",
+              "title": "Intervals as Subsets of Real Numbers",
+              "definition": "Continuous segments of real numbers are denoted using round brackets (open, endpoints excluded) or square brackets (closed, included).",
+              "bullets": [
+                "Used to express domain and range of functions."
+              ],
+              "formula": "(a, b) = {x : a &lt; x &lt; b}   |   [a, b] = {x : a &le; x &le; b}",
+              "example": "[-2, 5) includes -2 up to numbers just below 5."
+            },
+            {
+              "code": "1.5",
+              "title": "Union & Intersection of Sets",
+              "definition": "Union (A &cup; B) merges elements in A or B; Intersection (A &cap; B) keeps only elements common to both.",
+              "bullets": [
+                "Disjoint sets have A &cap; B = &empty;."
+              ],
+              "formula": "A &cup; B = {x : x &isin; A or x &isin; B}   |   A &cap; B = {x : x &isin; A and x &isin; B}",
+              "example": "SQL databases use UNION and INTERSECT to merge or match query tables."
+            },
+            {
+              "code": "1.6",
+              "title": "Difference & Complement of a Set",
+              "definition": "Difference (A - B) keeps elements in A but not B; Complement (A') keeps elements in Universal Set U outside A.",
+              "bullets": [
+                "(A')' = A and A &cup; A' = U."
+              ],
+              "formula": "A' = U - A   |   A - B = A &cap; B'",
+              "example": "If U = {1..10} and A = {2,4,6,8,10}, then A' = {1,3,5,7,9}."
+            },
+            {
+              "code": "1.7",
+              "title": "De Morgan's Laws",
+              "definition": "Complement distributes across union and intersection by flipping the operator symbol.",
+              "bullets": [
+                "Essential for simplifying Boolean logic and probability events."
+              ],
+              "formula": "(A &cup; B)' = A' &cap; B'   |   (A &cap; B)' = A' &cup; B'",
+              "example": "Used in digital logic circuit simplification (NAND/NOR gates)."
+            },
+            {
+              "code": "1.8",
+              "title": "Inclusion-Exclusion Principle (Survey Problems)",
+              "definition": "Calculates total elements in a union by subtracting the overlapping intersection once.",
+              "bullets": [
+                "Prevents double-counting people belonging to two groups."
+              ],
+              "formula": "n(A &cup; B) = n(A) + n(B) - n(A &cap; B)",
+              "example": "Out of 400 students, 100 take apple, 150 orange, 75 both &rArr; 175 take at least one, 225 neither."
+            }
+          ],
+          "formulaSummary": "n(A ∪ B) = n(A) + n(B) - n(A ∩ B); Subsets = 2^n",
+          "examTip": "Proper subsets = 2^n - 1; De Morgan flips ∪ and ∩."
+        },
+        {
+          "id": "c11-m2",
+          "num": 2,
+          "codeRange": "2.1–2.8",
+          "title": "Trigonometric Functions",
+          "subject": "Mathematics",
+          "page": 3,
+          "subtopics": [
+            {
+              "code": "2.1",
+              "title": "Degree & Radian Angle Measures",
+              "definition": "One radian is the angle subtended at a circle's centre by an arc equal in length to its radius r.",
+              "bullets": [
+                "Full 360&deg; circle equals 2&pi; radians, so 180&deg; = &pi; radians."
+              ],
+              "formula": "Radians = Degrees &times; (&pi; / 180)   |   Arc Length l = r &times; &theta;",
+              "example": "135&deg; = 135 &times; (&pi;/180) = 3&pi;/4 radians."
+            },
+            {
+              "code": "2.2",
+              "title": "Unit Circle Definitions of Trig Functions",
+              "definition": "On a unit circle (r = 1), point P(cos &theta;, sin &theta;) defines cosine and sine for any real angle &theta;.",
+              "bullets": [
+                "Period of sin x and cos x is 2&pi;; period of tan x is &pi;."
+              ],
+              "formula": "sin&sup2;&theta; + cos&sup2;&theta; = 1   |   1 + tan&sup2;&theta; = sec&sup2;&theta;   |   1 + cot&sup2;&theta; = cosec&sup2;&theta;",
+              "example": "At &theta; = &pi;/2 (90&deg;), P = (0, 1) so cos 90&deg; = 0 and sin 90&deg; = 1."
+            },
+            {
+              "code": "2.3",
+              "title": "ASTC Quadrant Sign Rule",
+              "definition": "Determines positive/negative signs of trig ratios across the four quadrants ('Add Sugar To Coffee').",
+              "bullets": [
+                "Q1: All +; Q2: Sin/Cosec +; Q3: Tan/Cot +; Q4: Cos/Sec +."
+              ],
+              "formula": "Q1 (All +) | Q2 (Sin +) | Q3 (Tan +) | Q4 (Cos +)",
+              "example": "If cos x = -3/5 in Q3, then sin x = -4/5 and tan x = +4/3."
+            },
+            {
+              "code": "2.4",
+              "title": "Allied Angles (&pi;/2 &plusmn; &theta;, &pi; &plusmn; &theta;, 2&pi; - &theta;)",
+              "definition": "Horizontal axis multiples (&pi;, 2&pi;) keep function name unchanged; vertical axis multiples (&pi;/2, 3&pi;/2) switch sin&harr;cos and tan&harr;cot.",
+              "bullets": [
+                "Always apply ASTC sign from the original quadrant."
+              ],
+              "formula": "sin(&pi; - &theta;) = sin &theta;   |   cos(&pi; - &theta;) = -cos &theta;   |   sin(&pi;/2 - &theta;) = cos &theta;",
+              "example": "sin(150&deg;) = sin(180&deg; - 30&deg;) = +sin(30&deg;) = 1/2."
+            },
+            {
+              "code": "2.5",
+              "title": "Compound Angle Identities (A &plusmn; B)",
+              "definition": "Expands sine, cosine, and tangent of sums or differences of two angles.",
+              "bullets": [
+                "Notice cosine reverses the middle &plusmn; sign."
+              ],
+              "formula": "sin(A &plusmn; B) = sinA cosB &plusmn; cosA sinB   |   cos(A &plusmn; B) = cosA cosB &mp; sinA sinB",
+              "example": "tan(15&deg;) = tan(45&deg; - 30&deg;) = (1 - 1/&radic;3)/(1 + 1/&radic;3) = 2 - &radic;3."
+            },
+            {
+              "code": "2.6",
+              "title": "Double-Angle & Half-Angle Identities",
+              "definition": "Expresses trig functions of 2A in terms of single angle A.",
+              "bullets": [
+                "Essential for calculus integration and physics wave interference."
+              ],
+              "formula": "sin(2A) = 2 sinA cosA   |   cos(2A) = cos&sup2;A - sin&sup2;A = 1 - 2sin&sup2;A = 2cos&sup2;A - 1",
+              "example": "cos(4x) = 1 - 2 sin&sup2;(2x) = 1 - 8 sin&sup2;x cos&sup2;x."
+            },
+            {
+              "code": "2.7",
+              "title": "Triple-Angle Identities",
+              "definition": "Relates sin(3A), cos(3A), and tan(3A) to powers of single angle A.",
+              "bullets": [
+                "Used in solving cubic trigonometric equations."
+              ],
+              "formula": "sin(3A) = 3sinA - 4sin&sup3;A   |   cos(3A) = 4cos&sup3;A - 3cosA",
+              "example": "Substituting A = 20&deg; gives exact identity 4cos&sup3;(20&deg;) - 3cos(20&deg;) = cos(60&deg;) = 1/2."
+            },
+            {
+              "code": "2.8",
+              "title": "Sum-to-Product & Product-to-Sum Formulas",
+              "definition": "Converts sums like sin C + sin D into products to cancel common factors in proofs.",
+              "bullets": [
+                "Used in beats and acoustic wave superposition."
+              ],
+              "formula": "sinC + sinD = 2 sin[(C+D)/2] cos[(C-D)/2]   |   cosC + cosD = 2 cos[(C+D)/2] cos[(C-D)/2]",
+              "example": "(sin 5x + sin 3x)/(cos 5x + cos 3x) = [2 sin 4x cos x]/[2 cos 4x cos x] = tan 4x."
+            }
+          ],
+          "formulaSummary": "180° = π rad; l = rθ; sin(2A) = 2sinA cosA",
+          "examTip": "cos(A + B) has MINUS sign; use ASTC for quadrant signs."
+        },
+        {
+          "id": "c11-m3",
+          "num": 3,
+          "codeRange": "3.1–3.8",
+          "title": "Laws of Motion",
+          "subject": "Physics",
+          "page": 5,
+          "subtopics": [
+            {
+              "code": "3.1",
+              "title": "Aristotle's Fallacy, Galileo & Law of Inertia",
+              "definition": "Inertia is the natural tendency of a body to resist any change in its state of rest or uniform straight-line motion.",
+              "bullets": [
+                "Mass is the quantitative measure of inertia."
+              ],
+              "formula": "Newton's 1st Law: F_net = 0 &hArr; Velocity = Constant",
+              "example": "Passengers lurch forward when a speeding bus brakes suddenly due to inertia of motion."
+            },
+            {
+              "code": "3.2",
+              "title": "Linear Momentum & Newton's Second Law",
+              "definition": "Linear momentum p = mv; net external force equals the rate of change of linear momentum.",
+              "bullets": [
+                "For constant mass, F = m &times; a (SI unit: Newton)."
+              ],
+              "formula": "p = m &times; v   |   F_net = dp / dt = m &times; a",
+              "example": "1,000 kg car accelerating at 2 m/s&sup2; requires net force F = 2,000 N."
+            },
+            {
+              "code": "3.3",
+              "title": "Impulse and Impulsive Forces",
+              "definition": "Impulse is the product of a large force acting for a short duration, equalling total change in momentum.",
+              "bullets": [
+                "Extending impact time reduces peak force on hands or passengers."
+              ],
+              "formula": "Impulse J = F_avg &times; &Delta;t = m(v - u)",
+              "example": "Stopping a 0.15 kg ball at 20 m/s in 0.1 s exerts 30 N force; in 0.3 s only 10 N."
+            },
+            {
+              "code": "3.4",
+              "title": "Newton's Third Law (Action & Reaction)",
+              "definition": "To every action force, there is always an equal and opposite reaction force acting on two different bodies.",
+              "bullets": [
+                "Because action and reaction act on different objects, they never cancel each other."
+              ],
+              "formula": "F_AB = -F_BA",
+              "example": "Rocket exhaust pushes gases downward (action); gases push rocket upward (reaction)."
+            },
+            {
+              "code": "3.5",
+              "title": "Conservation of Linear Momentum",
+              "definition": "When net external force on an isolated system is zero, total momentum before interaction equals total momentum after.",
+              "bullets": [
+                "Applies to collisions, explosions, and gun recoil."
+              ],
+              "formula": "m1 u1 + m2 u2 = m1 v1 + m2 v2",
+              "example": "20 g bullet fired at 150 m/s from a 2 kg gun gives recoil speed (0.02 &times; 150)/2 = 1.5 m/s."
+            },
+            {
+              "code": "3.6",
+              "title": "Equilibrium of Concurrent Forces",
+              "definition": "A particle under multiple concurrent forces stays in equilibrium when the vector sum of all forces is zero.",
+              "bullets": [
+                "Horizontal and vertical force components balance independently."
+              ],
+              "formula": "&Sigma;F_x = 0   and   &Sigma;F_y = 0",
+              "example": "Hanging traffic light supported by two angled cables balances weight mg vertically."
+            },
+            {
+              "code": "3.7",
+              "title": "Static, Limiting & Kinetic Friction",
+              "definition": "Static friction self-adjusts up to limiting value f_max = &mu;_s N; sliding kinetic friction f_k = &mu;_k N is slightly smaller.",
+              "bullets": [
+                "Friction opposes relative slipping between surfaces in contact."
+              ],
+              "formula": "f_max = &mu;_s &times; N   |   f_k = &mu;_k &times; N   (&mu;_k &lt; &mu;_s)",
+              "example": "5 kg block (&mu;_s = 0.4, N = 50 N) has f_max = 20 N; pushing with 12 N gives 12 N static friction."
+            },
+            {
+              "code": "3.8",
+              "title": "Circular Motion & Banking of Roads",
+              "definition": "On a flat curved road friction limits max speed to &radic;(&mu;_s R g); banking the road tilts normal reaction N to supply safe centripetal force.",
+              "bullets": [
+                "Prevents skidding even on wet roads."
+              ],
+              "formula": "Flat road: v_max = &radic;(&mu;_s R g)   |   Banked road (no friction): tan &theta; = v&sup2; / (R g)",
+              "example": "Highway curves and velodrome cycling tracks are banked inward at angle &theta;."
+            }
+          ],
+          "formulaSummary": "F = ma; Impulse = FΔt = Δp; f_max = μ_s N",
+          "examTip": "If applied push < f_max, static friction equals applied push."
+        },
+        {
+          "id": "c11-m4",
+          "num": 4,
+          "codeRange": "4.1–4.8",
+          "title": "Thermodynamics",
+          "subject": "Physics",
+          "page": 7,
+          "subtopics": [
+            {
+              "code": "4.1",
+              "title": "Thermal Equilibrium & Zeroth Law",
+              "definition": "If systems A and B are each in thermal equilibrium with system C, then A and B are in thermal equilibrium with each other.",
+              "bullets": [
+                "Defines temperature as the property determining thermal equilibrium."
+              ],
+              "formula": "T_A = T_C and T_B = T_C  &rArr;  T_A = T_B",
+              "example": "Basis of all mercury and digital clinical thermometers."
+            },
+            {
+              "code": "4.2",
+              "title": "Heat, Internal Energy (U) & Work (W)",
+              "definition": "Internal energy U is the sum of molecular kinetic and potential energies; expanding gas does work P &Delta;V.",
+              "bullets": [
+                "U of an ideal gas depends solely on absolute temperature T."
+              ],
+              "formula": "&Delta;W = P &times; &Delta;V",
+              "example": "Heating gas in a movable-piston cylinder raises piston against air pressure."
+            },
+            {
+              "code": "4.3",
+              "title": "First Law of Thermodynamics",
+              "definition": "Heat supplied (&Delta;Q) equals increase in internal energy (&Delta;U) plus external work done by the system (&Delta;W).",
+              "bullets": [
+                "Restatement of conservation of energy for thermal systems."
+              ],
+              "formula": "&Delta;Q = &Delta;U + &Delta;W = &Delta;U + P&Delta;V",
+              "example": "Supplying 500 J heat while gas does 200 J work raises internal energy by 300 J."
+            },
+            {
+              "code": "4.4",
+              "title": "Specific Heats & Mayer's Relation (C_p - C_v = R)",
+              "definition": "C_p exceeds C_v because at constant pressure extra heat is required to perform expansion work.",
+              "bullets": [
+                "Adiabatic index &gamma; = C_p / C_v (1.67 for monoatomic, 1.4 for diatomic gas)."
+              ],
+              "formula": "C_p - C_v = R   |   &gamma; = C_p / C_v",
+              "example": "For air (diatomic), C_v = (5/2)R and C_p = (7/2)R, difference = R."
+            },
+            {
+              "code": "4.5",
+              "title": "Isothermal Process (Constant Temperature)",
+              "definition": "Occurs slowly in a conducting container so temperature stays constant (&Delta;T = 0, &Delta;U = 0).",
+              "bullets": [
+                "Obeys Boyle's Law: P1 V1 = P2 V2."
+              ],
+              "formula": "&Delta;U = 0  &rArr;  &Delta;Q = &Delta;W = n R T ln(V2 / V1)",
+              "example": "All heat absorbed during isothermal expansion converts 100% into expansion work."
+            },
+            {
+              "code": "4.6",
+              "title": "Adiabatic Process (Zero Heat Exchange)",
+              "definition": "Occurs rapidly or in insulated walls so no heat enters or leaves (&Delta;Q = 0).",
+              "bullets": [
+                "Adiabatic compression heats gas; adiabatic expansion cools gas."
+              ],
+              "formula": "&Delta;Q = 0  &rArr;  &Delta;U = -&Delta;W   |   P V^&gamma; = Constant",
+              "example": "Sudden bursting of a bicycle tyre cools the escaping air adiabatically."
+            },
+            {
+              "code": "4.7",
+              "title": "Isochoric & Isobaric Processes",
+              "definition": "Isochoric keeps volume constant (&Delta;W = 0, &Delta;Q = &Delta;U); Isobaric keeps pressure constant (&Delta;W = P(V2 - V1)).",
+              "bullets": [
+                "On a P-V graph, isochoric is a vertical line and isobaric is horizontal."
+              ],
+              "formula": "Isochoric: &Delta;W = 0  |  Isobaric: W = P(V2 - V1)",
+              "example": "Heating air in a sealed rigid pressure cooker before whistle blows is isochoric."
+            },
+            {
+              "code": "4.8",
+              "title": "Second Law & Carnot Heat Engine",
+              "definition": "No engine can convert 100% of heat into work without rejecting waste heat to a cold sink; Carnot engine gives max efficiency.",
+              "bullets": [
+                "Temperatures T1 and T2 MUST be in Kelvin."
+              ],
+              "formula": "&eta; = 1 - (T_cold / T_hot) = W / Q1",
+              "example": "Engine between 127&deg;C (400 K) and 27&deg;C (300 K) has &eta; = 1 - 300/400 = 25%."
+            }
+          ],
+          "formulaSummary": "ΔQ = ΔU + PΔV; C_p - C_v = R; η = 1 - T2/T1",
+          "examTip": "ALWAYS convert °C to Kelvin (+ 273) before computing η!"
+        },
+        {
+          "id": "c11-m5",
+          "num": 5,
+          "codeRange": "5.1–5.8",
+          "title": "Atomic Structure & Chemical Bonding",
+          "subject": "Chemistry",
+          "page": 9,
+          "subtopics": [
+            {
+              "code": "5.1",
+              "title": "Subatomic Particles & Atomic Numbers",
+              "definition": "Atoms consist of protons (+1), neutral neutrons in the nucleus, and negatively charged electrons (-1) orbiting outside.",
+              "bullets": [
+                "Atomic number Z = protons; Mass number A = protons + neutrons."
+              ],
+              "formula": "A = Z + N   |   Isotopes: same Z, different A",
+              "example": "Carbon-12 and Carbon-14 are isotopes with Z = 6 and 6 or 8 neutrons."
+            },
+            {
+              "code": "5.2",
+              "title": "Bohr's Model of Hydrogen Atom",
+              "definition": "Electrons revolve in quantized stationary orbits with angular momentum mvr = nh/(2&pi;) without radiating energy.",
+              "bullets": [
+                "Energy is emitted or absorbed only when an electron jumps between orbits."
+              ],
+              "formula": "r_n = 0.529 n&sup2; &Aring;   |   E_n = -13.6 / n&sup2; eV",
+              "example": "Ground state (n = 1) energy of hydrogen electron is -13.6 eV."
+            },
+            {
+              "code": "5.3",
+              "title": "de Broglie Matter Waves & Heisenberg Uncertainty",
+              "definition": "Moving electrons exhibit wave-particle duality (&lambda; = h/mv); exact position and momentum cannot be measured simultaneously.",
+              "bullets": [
+                "Replaces fixed circular paths with 3D probability orbitals."
+              ],
+              "formula": "&lambda; = h / (m v)   |   &Delta;x &middot; &Delta;p &ge; h / (4&pi;)",
+              "example": "Electron microscopes exploit tiny electron wavelengths to image individual atoms."
+            },
+            {
+              "code": "5.4",
+              "title": "Quantum Numbers (n, l, m, s)",
+              "definition": "Four quantum numbers uniquely identify every electron's shell (n), subshell shape (l), orientation (m), and spin (s).",
+              "bullets": [
+                "s, p, d, f subshells correspond to l = 0, 1, 2, 3."
+              ],
+              "formula": "Max electrons in shell n = 2n&sup2;   |   Max in orbital = 2",
+              "example": "3d subshell has n = 3, l = 2, and holds up to 10 electrons."
+            },
+            {
+              "code": "5.5",
+              "title": "Aufbau Principle, Pauli Exclusion & Hund's Rule",
+              "definition": "Orbitals fill in increasing order of (n + l); no two electrons share all 4 quantum numbers; degenerate orbitals fill singly first.",
+              "bullets": [
+                "Explains half-filled (d^5) and fully-filled (d^10) extra stability."
+              ],
+              "formula": "1s &lt; 2s &lt; 2p &lt; 3s &lt; 3p &lt; 4s &lt; 3d",
+              "example": "Chromium (Z = 24) has stable configuration [Ar] 3d^5 4s^1."
+            },
+            {
+              "code": "5.6",
+              "title": "Ionic (Electrovalent) Bonding & Lattice Energy",
+              "definition": "Formed by complete transfer of electrons from a metal to a non-metal, creating electrostatic attraction between ions.",
+              "bullets": [
+                "High melting points and conduct electricity when molten or dissolved."
+              ],
+              "formula": "Na + Cl &rarr; Na+ Cl- (Octet completed)",
+              "example": "NaCl and MgO form rigid crystalline ionic lattices."
+            },
+            {
+              "code": "5.7",
+              "title": "Covalent Bonding, Sigma (&sigma;) & Pi (&pi;) Bonds",
+              "definition": "Formed by mutual sharing of electron pairs between non-metals; single bond = 1&sigma;, double = 1&sigma; + 1&pi;, triple = 1&sigma; + 2&pi;.",
+              "bullets": [
+                "Head-on orbital overlap forms strong &sigma; bonds; sideways overlap forms &pi; bonds."
+              ],
+              "formula": "Triple bond (N&equiv;N) = 1 &sigma; bond + 2 &pi; bonds",
+              "example": "Ethene (C2H4) has 5 &sigma; bonds and 1 &pi; bond."
+            },
+            {
+              "code": "5.8",
+              "title": "VSEPR Shapes & Hybridization (sp, sp&sup2;, sp&sup3;)",
+              "definition": "Electron pairs around a central atom repel to maximize distance, determining molecular 3D geometry.",
+              "bullets": [
+                "sp = linear (180&deg;), sp&sup2; = trigonal planar (120&deg;), sp&sup3; = tetrahedral (109.5&deg;)."
+              ],
+              "formula": "CH4 (sp&sup3;) = Tetrahedral | NH3 = Pyramidal | H2O = Bent (104.5&deg;)",
+              "example": "Lone-pair repulsion compresses H2O bond angle from 109.5&deg; down to 104.5&deg;."
+            }
+          ],
+          "formulaSummary": "E_n = -13.6/n² eV; Max shell e- = 2n²",
+          "examTip": "Single = 1σ; Double = 1σ+1π; Triple = 1σ+2π."
+        }
+      ],
+      "subjectPyqs": [
+        {
+          "id": "pyq-c11-maths",
+          "classNum": 11,
+          "classId": "class-11",
+          "subject": "Mathematics",
+          "title": "edubridge — Class 11 Mathematics PYQ Bank",
+          "subtitle": "Sets, Relations & Trigonometric Functions (8-8-8 Pattern)",
+          "pdfPath": "pyqs/class-11-maths-pyq.pdf",
+          "downloadName": "Class-11-Mathematics-PYQ-edubridge.pdf",
+          "pages": 3,
+          "sizeLabel": "51.2 KB",
+          "qCount": "24 PYQs (8-8-8 Pattern) + One-Word Key",
+          "highlights": [
+            "Find the radius of a circle where 60&deg; central angle intercepts 37.4 cm arc (&pi;=22/7).",
+            "Out of 400 students, 100 take apple juice, 150 orange juice, 75 both. How many take neither?",
+            "Find the degree measure of 6 radians (use &pi; = 22/7)."
+          ]
+        },
+        {
+          "id": "pyq-c11-physics",
+          "classNum": 11,
+          "classId": "class-11",
+          "subject": "Physics",
+          "title": "edubridge — Class 11 Physics PYQ Bank",
+          "subtitle": "Laws of Motion & Thermodynamics (8-8-8 Pattern)",
+          "pdfPath": "pyqs/class-11-physics-pyq.pdf",
+          "downloadName": "Class-11-Physics-PYQ-edubridge.pdf",
+          "pages": 3,
+          "sizeLabel": "50.5 KB",
+          "qCount": "24 PYQs (8-8-8 Pattern) + One-Word Key",
+          "highlights": [
+            "5 kg block on rough table (&mu;_s = 0.4, g = 10 m/s&sup2;) is pushed with 12 N. Find friction force.",
+            "0.15 kg cricket ball at 20 m/s is stopped in 0.1 s. Find average braking force.",
+            "Carnot engine has 40% efficiency with sink at 27&deg;C (300 K). Find source temperature in Kelvin."
+          ]
+        },
+        {
+          "id": "pyq-c11-chemistry",
+          "classNum": 11,
+          "classId": "class-11",
+          "subject": "Chemistry",
+          "title": "edubridge — Class 11 Chemistry PYQ Bank",
+          "subtitle": "Atomic Structure & Chemical Bonding (8-8-8 Pattern)",
+          "pdfPath": "pyqs/class-11-chemistry-pyq.pdf",
+          "downloadName": "Class-11-Chemistry-PYQ-edubridge.pdf",
+          "pages": 3,
+          "sizeLabel": "50.3 KB",
+          "qCount": "24 PYQs (8-8-8 Pattern) + One-Word Key",
+          "highlights": [
+            "Calculate total number of neutrons in Carbon-14 (Z = 6, A = 14).",
+            "Write the atomic number (Z) of Chromium showing anomalous [Ar] 3d^5 4s^1 configuration.",
+            "What is the (n + l) value for a 4s orbital?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "class-12",
+      "classNum": 12,
+      "title": "Class 12 Board & Entrance",
+      "badge": "HSC / CBSE 12",
+      "accent": "#fce7f3",
+      "accentText": "#be185d",
+      "subjects": [
+        "Mathematics",
+        "Physics",
+        "Biology",
+        "Chemistry"
+      ],
+      "notesPdf": "notes/class-12-notes.pdf",
+      "notesPages": 11,
+      "notesSize": "99.4 KB",
+      "revisionPage": 11,
+      "formulaPdf": "formulas/class-12-formulas.pdf",
+      "formulaPages": 3,
+      "formulaSize": "48.1 KB",
+      "modules": [
+        {
+          "id": "c12-m1",
+          "num": 1,
+          "codeRange": "1.1–1.8",
+          "title": "Differential & Integral Calculus",
+          "subject": "Mathematics",
+          "page": 1,
+          "subtopics": [
+            {
+              "code": "1.1",
+              "title": "Continuity & Differentiability at a Point",
+              "definition": "A function is continuous at x = c if Left-Hand Limit = Right-Hand Limit = f(c); differentiable if left and right derivatives match.",
+              "bullets": [
+                "Every differentiable function is continuous, but corner functions like |x| are continuous yet not differentiable at 0."
+              ],
+              "formula": "lim(x&rarr;c) f(x) = f(c)",
+              "example": "f(x) = |x| has a sharp V-corner at x = 0 so f'(0) does not exist."
+            },
+            {
+              "code": "1.2",
+              "title": "Standard Derivatives & Power Rule",
+              "definition": "Differentiation measures instantaneous rate of change dy/dx.",
+              "bullets": [
+                "Derivative of any standalone constant is 0."
+              ],
+              "formula": "d/dx(x^n) = n x^(n-1)   |   d/dx(sin x) = cos x   |   d/dx(e^x) = e^x",
+              "example": "d/dx(x&sup3; - 3x + 5) = 3x&sup2; - 3."
+            },
+            {
+              "code": "1.3",
+              "title": "Product, Quotient & Chain Rules",
+              "definition": "Chain rule differentiates composite functions f(g(x)) from outside to inside.",
+              "bullets": [
+                "Multiply outer derivative by inner derivative."
+              ],
+              "formula": "(uv)' = u'v + uv'   |   d/dx[f(g(x))] = f'(g(x)) &middot; g'(x)",
+              "example": "d/dx[sin(3x)] = cos(3x) &middot; 3 = 3 cos(3x)."
+            },
+            {
+              "code": "1.4",
+              "title": "Increasing and Decreasing Functions",
+              "definition": "f(x) is strictly increasing where f'(x) &gt; 0 and strictly decreasing where f'(x) &lt; 0.",
+              "bullets": [
+                "Find critical points by solving f'(x) = 0 to split intervals."
+              ],
+              "formula": "f'(x) &gt; 0 &rArr; Strictly Increasing  |  f'(x) &lt; 0 &rArr; Strictly Decreasing",
+              "example": "f(x) = 2x&sup3; - 3x&sup2; - 36x + 7 has f'(x) = 6(x - 3)(x + 2) &gt; 0 on (-&infin;, -2) &cup; (3, &infin;)."
+            },
+            {
+              "code": "1.5",
+              "title": "Maxima & Minima (Second Derivative Test)",
+              "definition": "At stationary point f'(c) = 0, f''(c) &lt; 0 gives a Local Maximum and f''(c) &gt; 0 gives a Local Minimum.",
+              "bullets": [
+                "Plug c back into original f(x) to get the extreme value."
+              ],
+              "formula": "f'(c) = 0 &amp; f''(c) &lt; 0 &rArr; Max  |  f''(c) &gt; 0 &rArr; Min",
+              "example": "f(x) = x&sup3; - 3x + 5 has local max 7 at x = -1 and local min 3 at x = +1."
+            },
+            {
+              "code": "1.6",
+              "title": "Indefinite Integration (Antiderivatives)",
+              "definition": "Integration reverses differentiation; always include arbitrary constant + C.",
+              "bullets": [
+                "Power rule works for all exponents n &ne; -1."
+              ],
+              "formula": "&int; x^n dx = [x^(n+1) / (n+1)] + C   |   &int; (1/x) dx = ln|x| + C",
+              "example": "&int; (3x&sup2; + 2x) dx = x&sup3; + x&sup2; + C."
+            },
+            {
+              "code": "1.7",
+              "title": "Integration by Substitution & Parts",
+              "definition": "Substitution sets u = g(x) to simplify composite integrands; Integration by Parts integrates products.",
+              "bullets": [
+                "Choose 'u' in parts using ILATE priority (Inverse, Log, Algebraic, Trig, Exponential)."
+              ],
+              "formula": "&int; u dv = u v - &int; v du",
+              "example": "&int; x e^x dx = x e^x - e^x + C."
+            },
+            {
+              "code": "1.8",
+              "title": "Definite Integrals & Area Under Curves",
+              "definition": "Evaluates signed area between x = a and x = b using antiderivative F(b) - F(a).",
+              "bullets": [
+                "Constant + C cancels out in definite integrals."
+              ],
+              "formula": "&int;_a^b f(x) dx = F(b) - F(a)",
+              "example": "&int;_1^3 (3x&sup2; + 2x) dx = (27 + 9) - (1 + 1) = 34."
+            }
+          ],
+          "formulaSummary": "d/dx(x^n) = nx^(n-1); ∫_a^b f(x)dx = F(b) - F(a)",
+          "examTip": "f''(c) < 0 gives Local Max; never drop + C in indefinite integrals."
+        },
+        {
+          "id": "c12-m2",
+          "num": 2,
+          "codeRange": "2.1–2.8",
+          "title": "Matrices & Determinants",
+          "subject": "Mathematics",
+          "page": 3,
+          "subtopics": [
+            {
+              "code": "2.1",
+              "title": "Order & Special Types of Matrices",
+              "definition": "A matrix of order m &times; n has m horizontal rows and n vertical columns.",
+              "bullets": [
+                "Identity matrix I has 1s on main diagonal and 0s elsewhere."
+              ],
+              "formula": "Order = Rows &times; Columns   |   A &times; I = I &times; A = A",
+              "example": "[[1, 0], [0, 1]] is the 2&times;2 identity matrix I_2."
+            },
+            {
+              "code": "2.2",
+              "title": "Matrix Addition & Scalar Multiplication",
+              "definition": "Matrices of identical order add element-by-element; scalar multiplication scales every entry.",
+              "bullets": [
+                "Cannot add matrices of different orders."
+              ],
+              "formula": "(A + B)_ij = A_ij + B_ij",
+              "example": "Used to combine monthly sales tables across branches."
+            },
+            {
+              "code": "2.3",
+              "title": "Matrix Multiplication (Row-by-Column)",
+              "definition": "A (m &times; n) and B (n &times; p) multiply to give order m &times; p; generally NOT commutative (AB &ne; BA).",
+              "bullets": [
+                "Inner dimensions must match."
+              ],
+              "formula": "(AB)_ij = &Sigma; A_ik B_kj",
+              "example": "GPU graphics chips run billions of matrix multiplications per second for 3D games."
+            },
+            {
+              "code": "2.4",
+              "title": "Transpose, Symmetric & Skew-Symmetric Matrices",
+              "definition": "Transpose A^T swaps rows into columns; symmetric has A^T = A, skew-symmetric has A^T = -A.",
+              "bullets": [
+                "Diagonal entries of any skew-symmetric matrix are always 0."
+              ],
+              "formula": "(AB)^T = B^T A^T",
+              "example": "Any square matrix splits into (1/2)(A + A^T) + (1/2)(A - A^T)."
+            },
+            {
+              "code": "2.5",
+              "title": "Determinants of 2&times;2 and 3&times;3 Matrices",
+              "definition": "Every square matrix has a unique scalar determinant det(A) or |A|.",
+              "bullets": [
+                "For 2&times;2 matrix [[a,b],[c,d]], det(A) = ad - bc."
+              ],
+              "formula": "det([[a,b],[c,d]]) = ad - bc",
+              "example": "det([[4, 3], [2, 2]]) = (4)(2) - (3)(2) = 2."
+            },
+            {
+              "code": "2.6",
+              "title": "Singular vs. Non-Singular Matrices",
+              "definition": "A square matrix is singular if det(A) = 0 (no inverse) and non-singular if det(A) &ne; 0 (invertible).",
+              "bullets": [
+                "Always check det(A) &ne; 0 first before finding A^-1."
+              ],
+              "formula": "Singular &hArr; |A| = 0   |   Invertible &hArr; |A| &ne; 0",
+              "example": "If [[k, 2], [3, 6]] is singular, 6k - 6 = 0 &rArr; k = 1."
+            },
+            {
+              "code": "2.7",
+              "title": "Adjoint & Inverse of a Matrix (A^-1)",
+              "definition": "Adjoint is the transpose of the cofactor matrix; |adj A| = |A|^(n-1) for order n.",
+              "bullets": [
+                "For 2&times;2, swap diagonal entries and negate off-diagonal entries."
+              ],
+              "formula": "A^-1 = [1 / det(A)] &times; adj(A)   |   |adj A| = |A|^(n-1)",
+              "example": "For 3&times;3 matrix with |A| = 5, |adj A| = 5&sup2; = 25."
+            },
+            {
+              "code": "2.8",
+              "title": "Solving Linear Systems via Matrix Inversion (AX = B)",
+              "definition": "Writes linear equations as AX = B and solves uniquely using X = A^-1 B when |A| &ne; 0.",
+              "bullets": [
+                "Multiply A^-1 on the left of B."
+              ],
+              "formula": "A X = B  &rArr;  X = A^-1 B",
+              "example": "2x + 5y = 1 and 3x + 2y = 7 yields x = 3, y = -1."
+            }
+          ],
+          "formulaSummary": "det([[a,b],[c,d]]) = ad - bc; X = A^-1 B; |adj A| = |A|^(n-1)",
+          "examTip": "Check det(A) ≠ 0 first; multiply A^-1 × B (not B × A^-1)."
+        },
+        {
+          "id": "c12-m3",
+          "num": 3,
+          "codeRange": "3.1–3.8",
+          "title": "Electrostatics & Capacitors",
+          "subject": "Physics",
+          "page": 5,
+          "subtopics": [
+            {
+              "code": "3.1",
+              "title": "Quantization & Conservation of Electric Charge",
+              "definition": "Total charge on any body is an integer multiple of elementary charge e = 1.6 &times; 10^-19 C.",
+              "bullets": [
+                "Total charge of an isolated system remains conserved."
+              ],
+              "formula": "q = &plusmn; n e   (e = 1.6 &times; 10^-19 C)",
+              "example": "1 Coulomb contains 6.25 &times; 10^18 electrons."
+            },
+            {
+              "code": "3.2",
+              "title": "Coulomb's Law in Vacuum & Medium",
+              "definition": "Electrostatic force between two point charges is proportional to q1 q2 and inversely proportional to r&sup2;.",
+              "bullets": [
+                "Permittivity of medium reduces force by dielectric constant &kappa;."
+              ],
+              "formula": "F = (1 / 4&pi;&epsilon;_0) (q1 q2 / r&sup2;)   (k = 9 &times; 10^9 N&middot;m&sup2;/C&sup2;)",
+              "example": "Doubling distance between charges quarters the Coulomb force."
+            },
+            {
+              "code": "3.3",
+              "title": "Electric Field Intensity & Field Lines",
+              "definition": "Electric field E is force per unit positive test charge; field lines never intersect each other.",
+              "bullets": [
+                "Two intersecting lines would imply two force directions at one point (impossible)."
+              ],
+              "formula": "E = F / q_0 = k q / r&sup2;   (Unit: N/C or V/m)",
+              "example": "Lines start on positive charges and end perpendicularly on conductors."
+            },
+            {
+              "code": "3.4",
+              "title": "Electric Dipole & Axial / Equatorial Fields",
+              "definition": "A dipole consists of equal and opposite charges (+q, -q) separated by distance 2a; dipole moment p = q(2a).",
+              "bullets": [
+                "Dipole field drops as 1/r&sup3;; axial field is double the equatorial field."
+              ],
+              "formula": "p = q &times; 2a   |   E_axial = 2kp / r&sup3;   |   E_eq = kp / r&sup3;",
+              "example": "Water (H2O) and HCl molecules possess permanent electric dipole moments."
+            },
+            {
+              "code": "3.5",
+              "title": "Gauss's Theorem & Electrostatic Shielding",
+              "definition": "Total outward electric flux through a closed surface equals enclosed charge divided by &epsilon;_0.",
+              "bullets": [
+                "Electric field inside a hollow charged metal shell is strictly zero."
+              ],
+              "formula": "&Phi; = &oint; E &middot; dA = q_enclosed / &epsilon;_0",
+              "example": "Sitting inside a closed metal car shields passengers during lightning."
+            },
+            {
+              "code": "3.6",
+              "title": "Applications of Gauss's Law (Wire & Infinite Sheet)",
+              "definition": "Gives field near an infinite line charge (1/r) and infinite plane sheet (constant, independent of distance).",
+              "bullets": [
+                "Uses cylindrical Gaussian pillboxes."
+              ],
+              "formula": "E_wire = &lambda; / (2&pi;&epsilon;_0 r)   |   E_sheet = &sigma; / (2&epsilon;_0)",
+              "example": "Field between two oppositely charged parallel plates equals &sigma; / &epsilon;_0."
+            },
+            {
+              "code": "3.7",
+              "title": "Electric Potential & Equipotential Surfaces",
+              "definition": "Potential V is work done per unit charge from infinity; no work is done moving a charge along an equipotential surface.",
+              "bullets": [
+                "Electric field is always perpendicular to equipotential surfaces."
+              ],
+              "formula": "V = k q / r   |   E = -dV / dr",
+              "example": "Inside a hollow spherical shell, potential is constant and equals surface potential."
+            },
+            {
+              "code": "3.8",
+              "title": "Parallel-Plate Capacitor, Dielectrics & Energy",
+              "definition": "Stores charge Q = CV and energy U = (1/2)CV&sup2;; inserting dielectric &kappa; multiplies capacitance by &kappa;.",
+              "bullets": [
+                "Parallel capacitors ADD (C_p = C1 + C2); series reciprocals add."
+              ],
+              "formula": "C = &kappa; &epsilon;_0 A / d   |   U = (1/2) C V&sup2;   |   C_p = C1 + C2",
+              "example": "2 pF, 3 pF, 4 pF in parallel across 100 V give 9 pF and 900 pC total charge."
+            }
+          ],
+          "formulaSummary": "F = k q1 q2/r²; Φ = q_in/ε_0; C_p = C1 + C2; U = (1/2)CV²",
+          "examTip": "Electric field inside hollow conductor is 0; parallel capacitors ADD."
+        },
+        {
+          "id": "c12-m4",
+          "num": 4,
+          "codeRange": "4.1–4.8",
+          "title": "Principles of Inheritance & Genetics",
+          "subject": "Biology",
+          "page": 7,
+          "subtopics": [
+            {
+              "code": "4.1",
+              "title": "Mendel's Pea Experiments & Law of Dominance",
+              "definition": "In a heterozygous pair (Tt), the dominant allele masks the recessive allele so F1 hybrids show the dominant trait.",
+              "bullets": [
+                "Mendel studied 7 contrasting traits in garden pea (Pisum sativum)."
+              ],
+              "formula": "TT (Tall) &times; tt (Dwarf) &rArr; All F1 = Tt (Tall)",
+              "example": "Purple flower and round seed are dominant over white flower and wrinkled seed."
+            },
+            {
+              "code": "4.2",
+              "title": "Law of Segregation (Monohybrid Cross) & Test Cross",
+              "definition": "Paired alleles separate cleanly during gamete formation; F2 yields 3:1 phenotypic and 1:2:1 genotypic ratios.",
+              "bullets": [
+                "Test cross (Tt &times; tt) checks unknown genotype and yields 1:1 ratio."
+              ],
+              "formula": "F2 Phenotype = 3 : 1   |   F2 Genotype = 1 TT : 2 Tt : 1 tt",
+              "example": "Used by plant breeders to identify pure-breeding homozygous lines."
+            },
+            {
+              "code": "4.3",
+              "title": "Law of Independent Assortment (Dihybrid Cross)",
+              "definition": "Alleles of two unlinked genes assort independently into gametes, giving F2 phenotypic ratio 9:3:3:1.",
+              "bullets": [
+                "Produces new recombinant combinations alongside parental types."
+              ],
+              "formula": "RrYy &times; RrYy &rArr; 9 Round-Yellow : 3 Round-Green : 3 Wrinkled-Yellow : 1 Wrinkled-Green",
+              "example": "16 Punnett squares show 4 equal gamete types: RY, Ry, rY, ry."
+            },
+            {
+              "code": "4.4",
+              "title": "Incomplete Dominance & Codominance",
+              "definition": "In incomplete dominance (Snapdragon), F1 is intermediate pink (1:2:1); in codominance (ABO blood group), both alleles express.",
+              "bullets": [
+                "Human ABO blood group has 3 alleles (I^A, I^B, i) showing multiple allelism."
+              ],
+              "formula": "Snapdragon F2 = 1 Red : 2 Pink : 1 White",
+              "example": "Blood group AB expresses both A and B surface antigens equally."
+            },
+            {
+              "code": "4.5",
+              "title": "Sex Determination & Sex-Linked Inheritance",
+              "definition": "Humans use XX (female) and XY (male) chromosomes; father's sperm determines child's sex (50:50).",
+              "bullets": [
+                "Haemophilia and colour blindness are X-linked recessive disorders."
+              ],
+              "formula": "XX (Female) &times; XY (Male) &rArr; 50% XX + 50% XY",
+              "example": "Criss-cross inheritance passes X-linked traits from carrier mother to son."
+            },
+            {
+              "code": "4.6",
+              "title": "DNA Double Helix & Chargaff's Base-Pairing Rule",
+              "definition": "Watson-Crick DNA has two antiparallel strands joined by hydrogen bonds: A=T (2 bonds) and G&equiv;C (3 bonds).",
+              "bullets": [
+                "In RNA, Uracil (U) replaces Thymine (T)."
+              ],
+              "formula": "A = T  and  G = C   |   A + G + T + C = 100%",
+              "example": "If Adenine is 22%, Thymine = 22%, leaving 56% split as 28% Guanine and 28% Cytosine."
+            },
+            {
+              "code": "4.7",
+              "title": "DNA Replication, Transcription & Translation",
+              "definition": "Central Dogma: DNA replicates semi-conservatively, transcribes mRNA via RNA polymerase, and translates proteins at ribosomes.",
+              "bullets": [
+                "Genetic code is a triplet codon (3 bases = 1 amino acid; AUG = start codon)."
+              ],
+              "formula": "DNA &rarr; mRNA (Transcription) &rarr; Protein (Translation)",
+              "example": "UAA, UAG, and UGA are stop codons terminating polypeptide synthesis."
+            },
+            {
+              "code": "4.8",
+              "title": "Mendelian Disorders & DNA Fingerprinting",
+              "definition": "Point mutations cause sickle-cell anaemia; VNTR satellite DNA repeats uniquely identify individuals.",
+              "bullets": [
+                "Used in forensic crime investigation and paternity verification."
+              ],
+              "formula": "Sickle-cell: GAG &rarr; GUG (Glutamic acid replaced by Valine)",
+              "example": "DNA fingerprinting needs only a tiny drop of blood or hair root."
+            }
+          ],
+          "formulaSummary": "Monohybrid 3:1; Dihybrid 9:3:3:1; A = T, G ≡ C",
+          "examTip": "In RNA, Uracil (U) replaces Thymine (T); show gametes in crosses."
+        },
+        {
+          "id": "c12-m5",
+          "num": 5,
+          "codeRange": "5.1–5.8",
+          "title": "Electrochemistry & Chemical Kinetics",
+          "subject": "Chemistry",
+          "page": 9,
+          "subtopics": [
+            {
+              "code": "5.1",
+              "title": "Galvanic (Voltaic) Cells & Standard EMF",
+              "definition": "Converts spontaneous redox chemical energy into electrical energy (e.g., Daniell Zn-Cu cell).",
+              "bullets": [
+                "Anode is negative (oxidation); Cathode is positive (reduction)."
+              ],
+              "formula": "E&deg;_cell = E&deg;_cathode - E&deg;_anode",
+              "example": "Daniell cell generates standard EMF = +0.34 - (-0.76) = 1.10 V."
+            },
+            {
+              "code": "5.2",
+              "title": "Nernst Equation & Gibbs Free Energy",
+              "definition": "Calculates cell potential at non-standard ion concentrations and links EMF to spontaneity.",
+              "bullets": [
+                "Spontaneous reaction requires E_cell &gt; 0 and &Delta;G &lt; 0."
+              ],
+              "formula": "E_cell = E&deg;_cell - (0.0591 / n) log Q   |   &Delta;G&deg; = -n F E&deg;_cell",
+              "example": "Faraday constant F = 96,500 C/mol."
+            },
+            {
+              "code": "5.3",
+              "title": "Conductance, Molar Conductivity & Kohlrausch's Law",
+              "definition": "Molar conductivity &Lambda;_m increases on dilution; at infinite dilution, ions migrate independently.",
+              "bullets": [
+                "Weak electrolytes show steep rise in &Lambda;_m on dilution."
+              ],
+              "formula": "&Lambda;_m = (&kappa; &times; 1000) / Molarity   |   &Lambda;&deg;_m = &lambda;&deg;_+ + &lambda;&deg;_-",
+              "example": "Kohlrausch's law finds &Lambda;&deg;_m of weak acetic acid from strong electrolytes."
+            },
+            {
+              "code": "5.4",
+              "title": "Faraday's Laws of Electrolysis",
+              "definition": "Mass deposited at an electrode is directly proportional to total electric charge Q = I &times; t passed.",
+              "bullets": [
+                "1 Faraday (96,500 C) deposits 1 gram-equivalent of substance."
+              ],
+              "formula": "W = Z &times; I &times; t = (Molar Mass &times; I &times; t) / (n &times; 96,500)",
+              "example": "Electroplating silver/gold and industrial aluminium extraction use electrolysis."
+            },
+            {
+              "code": "5.5",
+              "title": "Batteries, Fuel Cells & Corrosion Prevention",
+              "definition": "Lead-storage and Lithium-ion batteries are rechargeable secondary cells; H2-O2 fuel cells produce clean electricity + water.",
+              "bullets": [
+                "Fuel cells powered Apollo spacecraft with ~70% efficiency."
+              ],
+              "formula": "2H2(g) + O2(g) &rarr; 2H2O(l) + Electrical Energy",
+              "example": "Sacrificial magnesium blocks protect underground iron pipelines from rusting."
+            },
+            {
+              "code": "5.6",
+              "title": "Rate of Reaction & Rate Law",
+              "definition": "Reaction rate measures change in reactant/product concentration per second.",
+              "bullets": [
+                "Order of reaction is the sum of concentration exponents in the experimental rate law."
+              ],
+              "formula": "Rate = k [A]^x [B]^y   |   Overall Order = x + y",
+              "example": "Unit of rate constant k for first-order reaction is s^-1 (independent of concentration)."
+            },
+            {
+              "code": "5.7",
+              "title": "Zero-Order & First-Order Integrated Rate Laws",
+              "definition": "First-order reactions have a constant half-life t_(1/2) independent of initial concentration.",
+              "bullets": [
+                "Radioactive decay always follows first-order kinetics."
+              ],
+              "formula": "First Order: k = (2.303 / t) log([R]_0 / [R])   |   t_(1/2) = 0.693 / k",
+              "example": "If half-life is 10 min, 75% reaction finishes in 2 half-lives = 20 minutes."
+            },
+            {
+              "code": "5.8",
+              "title": "Arrhenius Equation & Effect of Catalyst",
+              "definition": "Temperature rise increases rate exponentially by boosting molecules exceeding activation energy E_a; catalysts lower E_a.",
+              "bullets": [
+                "A 10&deg;C rise roughly doubles or triples reaction speed."
+              ],
+              "formula": "k = A e^(-E_a / R T)",
+              "example": "Enzymes in human digestion act as biological catalysts lowering activation energy."
+            }
+          ],
+          "formulaSummary": "E°_cell = E°_cat - E°_an; t_(1/2) = 0.693 / k (1st order)",
+          "examTip": "1 Faraday = 96,500 C; catalysts lower activation energy E_a."
+        }
+      ],
+      "subjectPyqs": [
+        {
+          "id": "pyq-c12-maths",
+          "classNum": 12,
+          "classId": "class-12",
+          "subject": "Mathematics",
+          "title": "edubridge — Class 12 Mathematics Board PYQ Bank",
+          "subtitle": "Calculus & Matrices-Determinants (8-8-8 Pattern)",
+          "pdfPath": "pyqs/class-12-maths-pyq.pdf",
+          "downloadName": "Class-12-Mathematics-PYQ-edubridge.pdf",
+          "pages": 3,
+          "sizeLabel": "48.6 KB",
+          "qCount": "24 PYQs (8-8-8 Pattern) + One-Word Key",
+          "highlights": [
+            "Evaluate definite integral: &int;_1^3 (3x&sup2; + 2x) dx.",
+            "Find local maximum value of f(x) = x&sup3; - 3x + 5.",
+            "Evaluate definite integral: &int;_0^(&pi;) sin(x) dx."
+          ]
+        },
+        {
+          "id": "pyq-c12-physics",
+          "classNum": 12,
+          "classId": "class-12",
+          "subject": "Physics",
+          "title": "edubridge — Class 12 Physics Board PYQ Bank",
+          "subtitle": "Electrostatics, Gauss's Law & Capacitors (8-8-8 Pattern)",
+          "pdfPath": "pyqs/class-12-physics-pyq.pdf",
+          "downloadName": "Class-12-Physics-PYQ-edubridge.pdf",
+          "pages": 3,
+          "sizeLabel": "50.9 KB",
+          "qCount": "24 PYQs (8-8-8 Pattern) + One-Word Key",
+          "highlights": [
+            "10 &mu;F capacitor is charged to 200 V. Find electrostatic energy stored.",
+            "600 pF capacitor charged to 200 V shares charge with uncharged 600 pF capacitor. Find energy lost.",
+            "20 &mu;F capacitor stores 0.1 J energy. Find voltage across its plates."
+          ]
+        },
+        {
+          "id": "pyq-c12-biology",
+          "classNum": 12,
+          "classId": "class-12",
+          "subject": "Biology",
+          "title": "edubridge — Class 12 Biology Board PYQ Bank",
+          "subtitle": "Principles of Inheritance & Molecular Genetics (8-8-8 Pattern)",
+          "pdfPath": "pyqs/class-12-biology-pyq.pdf",
+          "downloadName": "Class-12-Biology-PYQ-edubridge.pdf",
+          "pages": 3,
+          "sizeLabel": "49.0 KB",
+          "qCount": "24 PYQs (8-8-8 Pattern) + One-Word Key",
+          "highlights": [
+            "State F2 phenotypic ratio of a Mendelian monohybrid cross (Tt &times; Tt).",
+            "State F2 phenotypic ratio of Mendel's dihybrid cross (RRYY &times; rryy).",
+            "Name one X-linked recessive bleeding disorder in humans."
+          ]
+        },
+        {
+          "id": "pyq-c12-chemistry",
+          "classNum": 12,
+          "classId": "class-12",
+          "subject": "Chemistry",
+          "title": "edubridge — Class 12 Chemistry Board PYQ Bank",
+          "subtitle": "Electrochemistry & Chemical Kinetics (8-8-8 Pattern)",
+          "pdfPath": "pyqs/class-12-chemistry-pyq.pdf",
+          "downloadName": "Class-12-Chemistry-PYQ-edubridge.pdf",
+          "pages": 3,
+          "sizeLabel": "50.7 KB",
+          "qCount": "24 PYQs (8-8-8 Pattern) + One-Word Key",
+          "highlights": [
+            "First-order reaction has k = 0.0693 min^-1. Calculate its half-life t_(1/2).",
+            "First-order reaction has half-life 10 min. Time needed for 75% completion:",
+            "Name the rechargeable battery commonly used in automobiles."
+          ]
+        }
+      ]
+    }
+  ],
+  "formulas": [
+    {
+      "id": "formula-c8",
+      "classNum": 8,
+      "classId": "class-8",
+      "title": "Class 8 Master Formula Sheet PDF",
+      "subtitle": "All Important Formulae, Laws, SI Units & Last-Minute Exam Tips (Modules 1.1–5.8)",
+      "subjects": [
+        "Mathematics",
+        "Physics",
+        "Biology",
+        "Social Science"
+      ],
+      "pdfPath": "formulas/class-8-formulas.pdf",
+      "downloadName": "Class-8-Formula-Sheet-edubridge.pdf",
+      "pages": 3,
+      "sizeLabel": "39.0 KB",
+      "countLabel": "40 Formulae & Rules (1.1–5.8)"
+    },
+    {
+      "id": "formula-c9",
+      "classNum": 9,
+      "classId": "class-9",
+      "title": "Class 9 Master Formula Sheet PDF",
+      "subtitle": "All Important Formulae, Laws, SI Units & Last-Minute Exam Tips (Modules 1.1–5.8)",
+      "subjects": [
+        "Mathematics",
+        "Physics",
+        "Chemistry"
+      ],
+      "pdfPath": "formulas/class-9-formulas.pdf",
+      "downloadName": "Class-9-Formula-Sheet-edubridge.pdf",
+      "pages": 3,
+      "sizeLabel": "38.5 KB",
+      "countLabel": "40 Formulae & Rules (1.1–5.8)"
+    },
+    {
+      "id": "formula-c10",
+      "classNum": 10,
+      "classId": "class-10",
+      "title": "Class 10 Master Formula Sheet PDF",
+      "subtitle": "All Important Formulae, Laws, SI Units & Last-Minute Exam Tips (Modules 1.1–5.8)",
+      "subjects": [
+        "Mathematics",
+        "Biology",
+        "Physics",
+        "Chemistry"
+      ],
+      "pdfPath": "formulas/class-10-formulas.pdf",
+      "downloadName": "Class-10-Formula-Sheet-edubridge.pdf",
+      "pages": 3,
+      "sizeLabel": "40.0 KB",
+      "countLabel": "40 Formulae & Rules (1.1–5.8)"
+    },
+    {
+      "id": "formula-c11",
+      "classNum": 11,
+      "classId": "class-11",
+      "title": "Class 11 Master Formula Sheet PDF",
+      "subtitle": "All Important Formulae, Laws, SI Units & Last-Minute Exam Tips (Modules 1.1–5.8)",
+      "subjects": [
+        "Mathematics",
+        "Physics",
+        "Chemistry"
+      ],
+      "pdfPath": "formulas/class-11-formulas.pdf",
+      "downloadName": "Class-11-Formula-Sheet-edubridge.pdf",
+      "pages": 3,
+      "sizeLabel": "46.6 KB",
+      "countLabel": "40 Formulae & Rules (1.1–5.8)"
+    },
+    {
+      "id": "formula-c12",
+      "classNum": 12,
+      "classId": "class-12",
+      "title": "Class 12 Master Formula Sheet PDF",
+      "subtitle": "All Important Formulae, Laws, SI Units & Last-Minute Exam Tips (Modules 1.1–5.8)",
+      "subjects": [
+        "Mathematics",
+        "Physics",
+        "Biology",
+        "Chemistry"
+      ],
+      "pdfPath": "formulas/class-12-formulas.pdf",
+      "downloadName": "Class-12-Formula-Sheet-edubridge.pdf",
+      "pages": 3,
+      "sizeLabel": "48.1 KB",
+      "countLabel": "40 Formulae & Rules (1.1–5.8)"
+    }
+  ],
+  "pyqs": [
+    {
+      "id": "pyq-c8-maths",
+      "classNum": 8,
+      "classId": "class-8",
+      "subject": "Mathematics",
+      "title": "edubridge — Class 8 Mathematics PYQ Bank",
+      "subtitle": "Rational Numbers & Linear Equations in One Variable (8-8-8 Pattern)",
+      "pdfPath": "pyqs/class-8-maths-pyq.pdf",
+      "downloadName": "Class-8-Mathematics-PYQ-edubridge.pdf",
+      "pages": 3,
+      "sizeLabel": "47.8 KB",
+      "qCount": "24 PYQs (8-8-8 Pattern) + One-Word Key",
+      "highlights": [
+        "Find the product of 5/8 and the reciprocal of -3/8.",
+        "Solve: (2x + 7)/5 - (3x + 11)/2 = (2x + 8)/3 - 5.",
+        "Digits of a two-digit number differ by 3; adding original and reversed number gives 143. Find original number."
+      ]
+    },
+    {
+      "id": "pyq-c8-science",
+      "classNum": 8,
+      "classId": "class-8",
+      "subject": "Science",
+      "title": "edubridge — Class 8 Science PYQ Bank",
+      "subtitle": "Force, Pressure & Cell Biology (8-8-8 Pattern)",
+      "pdfPath": "pyqs/class-8-science-pyq.pdf",
+      "downloadName": "Class-8-Science-PYQ-edubridge.pdf",
+      "pages": 3,
+      "sizeLabel": "49.2 KB",
+      "qCount": "24 PYQs (8-8-8 Pattern) + One-Word Key",
+      "highlights": [
+        "Team A pulls left with 340 N and Team B pulls right with 290 N. Find net force.",
+        "A 100 N brick rests on area 2 m&sup2; vs. 0.5 m&sup2;. Find the higher pressure.",
+        "Iron block of 150 N has dimensions 30 cm &times; 20 cm &times; 10 cm. Find maximum pressure."
+      ]
+    },
+    {
+      "id": "pyq-c8-social",
+      "classNum": 8,
+      "classId": "class-8",
+      "subject": "Social Science",
+      "title": "edubridge — Class 8 Social Science PYQ Bank",
+      "subtitle": "Indian Constitution & Fundamental Rights (8-8-8 Pattern)",
+      "pdfPath": "pyqs/class-8-social-pyq.pdf",
+      "downloadName": "Class-8-Social-Science-PYQ-edubridge.pdf",
+      "pages": 3,
+      "sizeLabel": "48.9 KB",
+      "qCount": "24 PYQs (8-8-8 Pattern) + One-Word Key",
+      "highlights": [
+        "On which exact date was the Indian Constitution adopted by the Constituent Assembly?",
+        "Which Fundamental Right covers Articles 14 to 18?",
+        "Which Article protects Right to Life and Personal Liberty?"
+      ]
+    },
+    {
+      "id": "pyq-c9-maths",
+      "classNum": 9,
+      "classId": "class-9",
+      "subject": "Mathematics",
+      "title": "edubridge — Class 9 Mathematics PYQ Bank",
+      "subtitle": "Polynomials & Linear Equations in Two Variables (8-8-8 Pattern)",
+      "pdfPath": "pyqs/class-9-maths-pyq.pdf",
+      "downloadName": "Class-9-Mathematics-PYQ-edubridge.pdf",
+      "pages": 3,
+      "sizeLabel": "48.9 KB",
+      "qCount": "24 PYQs (8-8-8 Pattern) + One-Word Key",
+      "highlights": [
+        "Find the remainder when x&sup3; + 3x&sup2; + 3x + 1 is divided by (x + 1).",
+        "Factorize completely: 2x&sup2; + 7x + 3.",
+        "Factorize: 64m&sup3; - 343n&sup3;."
+      ]
+    },
+    {
+      "id": "pyq-c9-physics",
+      "classNum": 9,
+      "classId": "class-9",
+      "subject": "Physics",
+      "title": "edubridge — Class 9 Physics PYQ Bank",
+      "subtitle": "Gravitation, Buoyancy and Work & Energy (8-8-8 Pattern)",
+      "pdfPath": "pyqs/class-9-physics-pyq.pdf",
+      "downloadName": "Class-9-Physics-PYQ-edubridge.pdf",
+      "pages": 3,
+      "sizeLabel": "49.9 KB",
+      "qCount": "24 PYQs (8-8-8 Pattern) + One-Word Key",
+      "highlights": [
+        "An astronaut has mass 60 kg on Earth (g = 9.8 m/s&sup2;). Find weight on the Moon.",
+        "Calculate work required to accelerate a 1,500 kg car from 36 km/h to 72 km/h.",
+        "Force of 20 N displaces a body by 4 m along force direction. Find work done."
+      ]
+    },
+    {
+      "id": "pyq-c9-chemistry",
+      "classNum": 9,
+      "classId": "class-9",
+      "subject": "Chemistry",
+      "title": "edubridge — Class 9 Chemistry PYQ Bank",
+      "subtitle": "Matter in Our Surroundings (8-8-8 Pattern)",
+      "pdfPath": "pyqs/class-9-chemistry-pyq.pdf",
+      "downloadName": "Class-9-Chemistry-PYQ-edubridge.pdf",
+      "pages": 3,
+      "sizeLabel": "48.7 KB",
+      "qCount": "24 PYQs (8-8-8 Pattern) + One-Word Key",
+      "highlights": [
+        "Convert 25&deg;C into Kelvin scale.",
+        "Name the phenomenon when liquid turns into vapour below boiling point.",
+        "What happens to diffusion rate when temperature increases?"
+      ]
+    },
+    {
+      "id": "pyq-c10-maths",
+      "classNum": 10,
+      "classId": "class-10",
+      "subject": "Mathematics",
+      "title": "edubridge — Class 10 Mathematics Board PYQ Bank",
+      "subtitle": "Quadratic Equations & Arithmetic Progressions (8-8-8 Pattern)",
+      "pdfPath": "pyqs/class-10-maths-pyq.pdf",
+      "downloadName": "Class-10-Mathematics-PYQ-edubridge.pdf",
+      "pages": 3,
+      "sizeLabel": "48.1 KB",
+      "qCount": "24 PYQs (8-8-8 Pattern) + One-Word Key",
+      "highlights": [
+        "Find the roots of &radic;2 x&sup2; + 7x + 5&radic;2 = 0.",
+        "Which term of AP: 3, 15, 27, 39, ... is 132 more than its 54th term?",
+        "Motor boat (18 km/h) takes 1 h more for 24 km upstream than downstream. Find stream speed."
+      ]
+    },
+    {
+      "id": "pyq-c10-physics",
+      "classNum": 10,
+      "classId": "class-10",
+      "subject": "Physics",
+      "title": "edubridge — Class 10 Physics Board PYQ Bank",
+      "subtitle": "Electricity, Ohm's Law & Joule's Heating (8-8-8 Pattern)",
+      "pdfPath": "pyqs/class-10-physics-pyq.pdf",
+      "downloadName": "Class-10-Physics-PYQ-edubridge.pdf",
+      "pages": 3,
+      "sizeLabel": "50.2 KB",
+      "qCount": "24 PYQs (8-8-8 Pattern) + One-Word Key",
+      "highlights": [
+        "300 C charge flows through a wire in 60 seconds. Calculate electric current.",
+        "An electric iron of resistance 20 &Omega; takes 5 A current. Find heat developed in 30 s.",
+        "Three resistors 5 &Omega;, 10 &Omega;, 30 &Omega; in parallel across 12 V. Find effective resistance."
+      ]
+    },
+    {
+      "id": "pyq-c10-biology",
+      "classNum": 10,
+      "classId": "class-10",
+      "subject": "Biology",
+      "title": "edubridge — Class 10 Biology Board PYQ Bank",
+      "subtitle": "Life Processes: Nutrition, Respiration, Transport & Excretion (8-8-8)",
+      "pdfPath": "pyqs/class-10-biology-pyq.pdf",
+      "downloadName": "Class-10-Biology-PYQ-edubridge.pdf",
+      "pages": 3,
+      "sizeLabel": "49.1 KB",
+      "qCount": "24 PYQs (8-8-8 Pattern) + One-Word Key",
+      "highlights": [
+        "Name the enzyme in human saliva that digests starch into sugar.",
+        "Name the two-carbon alcohol formed during anaerobic fermentation in yeast.",
+        "Name the green cellular organelle where photosynthesis takes place."
+      ]
+    },
+    {
+      "id": "pyq-c10-chemistry",
+      "classNum": 10,
+      "classId": "class-10",
+      "subject": "Chemistry",
+      "title": "edubridge — Class 10 Chemistry Board PYQ Bank",
+      "subtitle": "Chemical Reactions & Equations (8-8-8 Pattern)",
+      "pdfPath": "pyqs/class-10-chemistry-pyq.pdf",
+      "downloadName": "Class-10-Chemistry-PYQ-edubridge.pdf",
+      "pages": 3,
+      "sizeLabel": "48.9 KB",
+      "qCount": "24 PYQs (8-8-8 Pattern) + One-Word Key",
+      "highlights": [
+        "Name the dazzling white ash formed when magnesium ribbon burns in air.",
+        "Name the shiny white compound formed on walls 2–3 days after whitewashing.",
+        "Write the chemical formula of quicklime."
+      ]
+    },
+    {
+      "id": "pyq-c11-maths",
+      "classNum": 11,
+      "classId": "class-11",
+      "subject": "Mathematics",
+      "title": "edubridge — Class 11 Mathematics PYQ Bank",
+      "subtitle": "Sets, Relations & Trigonometric Functions (8-8-8 Pattern)",
+      "pdfPath": "pyqs/class-11-maths-pyq.pdf",
+      "downloadName": "Class-11-Mathematics-PYQ-edubridge.pdf",
+      "pages": 3,
+      "sizeLabel": "51.2 KB",
+      "qCount": "24 PYQs (8-8-8 Pattern) + One-Word Key",
+      "highlights": [
+        "Find the radius of a circle where 60&deg; central angle intercepts 37.4 cm arc (&pi;=22/7).",
+        "Out of 400 students, 100 take apple juice, 150 orange juice, 75 both. How many take neither?",
+        "Find the degree measure of 6 radians (use &pi; = 22/7)."
+      ]
+    },
+    {
+      "id": "pyq-c11-physics",
+      "classNum": 11,
+      "classId": "class-11",
+      "subject": "Physics",
+      "title": "edubridge — Class 11 Physics PYQ Bank",
+      "subtitle": "Laws of Motion & Thermodynamics (8-8-8 Pattern)",
+      "pdfPath": "pyqs/class-11-physics-pyq.pdf",
+      "downloadName": "Class-11-Physics-PYQ-edubridge.pdf",
+      "pages": 3,
+      "sizeLabel": "50.5 KB",
+      "qCount": "24 PYQs (8-8-8 Pattern) + One-Word Key",
+      "highlights": [
+        "5 kg block on rough table (&mu;_s = 0.4, g = 10 m/s&sup2;) is pushed with 12 N. Find friction force.",
+        "0.15 kg cricket ball at 20 m/s is stopped in 0.1 s. Find average braking force.",
+        "Carnot engine has 40% efficiency with sink at 27&deg;C (300 K). Find source temperature in Kelvin."
+      ]
+    },
+    {
+      "id": "pyq-c11-chemistry",
+      "classNum": 11,
+      "classId": "class-11",
+      "subject": "Chemistry",
+      "title": "edubridge — Class 11 Chemistry PYQ Bank",
+      "subtitle": "Atomic Structure & Chemical Bonding (8-8-8 Pattern)",
+      "pdfPath": "pyqs/class-11-chemistry-pyq.pdf",
+      "downloadName": "Class-11-Chemistry-PYQ-edubridge.pdf",
+      "pages": 3,
+      "sizeLabel": "50.3 KB",
+      "qCount": "24 PYQs (8-8-8 Pattern) + One-Word Key",
+      "highlights": [
+        "Calculate total number of neutrons in Carbon-14 (Z = 6, A = 14).",
+        "Write the atomic number (Z) of Chromium showing anomalous [Ar] 3d^5 4s^1 configuration.",
+        "What is the (n + l) value for a 4s orbital?"
+      ]
+    },
+    {
+      "id": "pyq-c12-maths",
+      "classNum": 12,
+      "classId": "class-12",
+      "subject": "Mathematics",
+      "title": "edubridge — Class 12 Mathematics Board PYQ Bank",
+      "subtitle": "Calculus & Matrices-Determinants (8-8-8 Pattern)",
+      "pdfPath": "pyqs/class-12-maths-pyq.pdf",
+      "downloadName": "Class-12-Mathematics-PYQ-edubridge.pdf",
+      "pages": 3,
+      "sizeLabel": "48.6 KB",
+      "qCount": "24 PYQs (8-8-8 Pattern) + One-Word Key",
+      "highlights": [
+        "Evaluate definite integral: &int;_1^3 (3x&sup2; + 2x) dx.",
+        "Find local maximum value of f(x) = x&sup3; - 3x + 5.",
+        "Evaluate definite integral: &int;_0^(&pi;) sin(x) dx."
+      ]
+    },
+    {
+      "id": "pyq-c12-physics",
+      "classNum": 12,
+      "classId": "class-12",
+      "subject": "Physics",
+      "title": "edubridge — Class 12 Physics Board PYQ Bank",
+      "subtitle": "Electrostatics, Gauss's Law & Capacitors (8-8-8 Pattern)",
+      "pdfPath": "pyqs/class-12-physics-pyq.pdf",
+      "downloadName": "Class-12-Physics-PYQ-edubridge.pdf",
+      "pages": 3,
+      "sizeLabel": "50.9 KB",
+      "qCount": "24 PYQs (8-8-8 Pattern) + One-Word Key",
+      "highlights": [
+        "10 &mu;F capacitor is charged to 200 V. Find electrostatic energy stored.",
+        "600 pF capacitor charged to 200 V shares charge with uncharged 600 pF capacitor. Find energy lost.",
+        "20 &mu;F capacitor stores 0.1 J energy. Find voltage across its plates."
+      ]
+    },
+    {
+      "id": "pyq-c12-biology",
+      "classNum": 12,
+      "classId": "class-12",
+      "subject": "Biology",
+      "title": "edubridge — Class 12 Biology Board PYQ Bank",
+      "subtitle": "Principles of Inheritance & Molecular Genetics (8-8-8 Pattern)",
+      "pdfPath": "pyqs/class-12-biology-pyq.pdf",
+      "downloadName": "Class-12-Biology-PYQ-edubridge.pdf",
+      "pages": 3,
+      "sizeLabel": "49.0 KB",
+      "qCount": "24 PYQs (8-8-8 Pattern) + One-Word Key",
+      "highlights": [
+        "State F2 phenotypic ratio of a Mendelian monohybrid cross (Tt &times; Tt).",
+        "State F2 phenotypic ratio of Mendel's dihybrid cross (RRYY &times; rryy).",
+        "Name one X-linked recessive bleeding disorder in humans."
+      ]
+    },
+    {
+      "id": "pyq-c12-chemistry",
+      "classNum": 12,
+      "classId": "class-12",
+      "subject": "Chemistry",
+      "title": "edubridge — Class 12 Chemistry Board PYQ Bank",
+      "subtitle": "Electrochemistry & Chemical Kinetics (8-8-8 Pattern)",
+      "pdfPath": "pyqs/class-12-chemistry-pyq.pdf",
+      "downloadName": "Class-12-Chemistry-PYQ-edubridge.pdf",
+      "pages": 3,
+      "sizeLabel": "50.7 KB",
+      "qCount": "24 PYQs (8-8-8 Pattern) + One-Word Key",
+      "highlights": [
+        "First-order reaction has k = 0.0693 min^-1. Calculate its half-life t_(1/2).",
+        "First-order reaction has half-life 10 min. Time needed for 75% completion:",
+        "Name the rechargeable battery commonly used in automobiles."
+      ]
+    }
+  ],
+  "videos": [
+    {
+      "classNum": 8,
+      "subject": "Mathematics",
+      "title": "Class 8 Rational Numbers & Linear Equations — Full Concept Revision",
+      "channel": "Free NCERT Hindi/English Lectures",
+      "duration": "One-Shot",
+      "query": "Class 8 Maths Rational Numbers Linear Equations NCERT full chapter"
+    },
+    {
+      "classNum": 8,
+      "subject": "Science",
+      "title": "Class 8 Force, Pressure & Cell Structure — Visual Explanations",
+      "channel": "Magnet Brains / NCERT Official",
+      "duration": "One-Shot",
+      "query": "Class 8 Science Force and Pressure Cell Structure NCERT"
+    },
+    {
+      "classNum": 8,
+      "subject": "Social Science",
+      "title": "Indian Constitution & Fundamental Rights Explained Simply",
+      "channel": "NCERT Civics Free Lectures",
+      "duration": "35 min",
+      "query": "Class 8 Civics Indian Constitution Fundamental Rights NCERT"
+    },
+    {
+      "classNum": 9,
+      "subject": "Mathematics",
+      "title": "Class 9 Polynomials & Factor Theorem — Step-by-Step Problems",
+      "channel": "Khan Academy India / NCERT",
+      "duration": "One-Shot",
+      "query": "Class 9 Maths Polynomials Factor Theorem NCERT full chapter"
+    },
+    {
+      "classNum": 9,
+      "subject": "Physics",
+      "title": "Class 9 Gravitation, Archimedes Principle & Work-Energy Numericals",
+      "channel": "Physics Wallah Foundation / Free",
+      "duration": "One-Shot",
+      "query": "Class 9 Science Gravitation Work and Energy NCERT one shot"
+    },
+    {
+      "classNum": 9,
+      "subject": "Chemistry",
+      "title": "Class 9 Matter in Our Surroundings — Latent Heat & Evaporation",
+      "channel": "Free Science Revision",
+      "duration": "45 min",
+      "query": "Class 9 Chemistry Matter in Our Surroundings NCERT"
+    },
+    {
+      "classNum": 10,
+      "subject": "Mathematics",
+      "title": "Class 10 Quadratic Equations & Arithmetic Progressions Board Masterclass",
+      "channel": "Dear Sir / NCERT Board Prep",
+      "duration": "One-Shot",
+      "query": "Class 10 Maths Quadratic Equations Arithmetic Progression one shot"
+    },
+    {
+      "classNum": 10,
+      "subject": "Physics",
+      "title": "Class 10 Electricity — Ohm's Law, Series-Parallel & Board Numericals",
+      "channel": "Free Board Physics Revision",
+      "duration": "One-Shot",
+      "query": "Class 10 Science Electricity Ohm Law numericals one shot"
+    },
+    {
+      "classNum": 10,
+      "subject": "Biology",
+      "title": "Class 10 Life Processes — Digestion, Double Circulation & Nephron",
+      "channel": "NCERT Biology Visual Guide",
+      "duration": "One-Shot",
+      "query": "Class 10 Biology Life Processes Double Circulation Nephron NCERT"
+    },
+    {
+      "classNum": 10,
+      "subject": "Chemistry",
+      "title": "Class 10 Chemical Reactions & Equations — Balancing & Redox Tricks",
+      "channel": "Free Chemistry Board Prep",
+      "duration": "50 min",
+      "query": "Class 10 Chemistry Chemical Reactions and Equations NCERT"
+    },
+    {
+      "classNum": 11,
+      "subject": "Mathematics",
+      "title": "Class 11 Sets, Venn Diagrams & Trigonometric Functions (ASTC)",
+      "channel": "JEE / MHT-CET Free Foundation",
+      "duration": "One-Shot",
+      "query": "Class 11 Maths Sets Trigonometric Functions NCERT one shot"
+    },
+    {
+      "classNum": 11,
+      "subject": "Physics",
+      "title": "Class 11 Laws of Motion, Friction & Thermodynamics Carnot Cycle",
+      "channel": "Free Physics JEE/CET Lectures",
+      "duration": "One-Shot",
+      "query": "Class 11 Physics Laws of Motion Thermodynamics Carnot Cycle NCERT"
+    },
+    {
+      "classNum": 11,
+      "subject": "Chemistry",
+      "title": "Class 11 Atomic Structure, Quantum Numbers & VSEPR Bonding",
+      "channel": "NCERT Chemistry Lectures",
+      "duration": "One-Shot",
+      "query": "Class 11 Chemistry Atomic Structure Chemical Bonding VSEPR NCERT"
+    },
+    {
+      "classNum": 12,
+      "subject": "Mathematics",
+      "title": "Class 12 Calculus (Maxima/Minima, Integrals) & Matrices Inversion",
+      "channel": "CBSE / HSC Board Maths",
+      "duration": "One-Shot",
+      "query": "Class 12 Maths Calculus Matrices Determinants one shot NCERT"
+    },
+    {
+      "classNum": 12,
+      "subject": "Physics",
+      "title": "Class 12 Electrostatics, Gauss's Law & Capacitors Board PYQs",
+      "channel": "Free Physics Board Mastery",
+      "duration": "One-Shot",
+      "query": "Class 12 Physics Electrostatics Gauss Law Capacitors NCERT"
+    },
+    {
+      "classNum": 12,
+      "subject": "Biology",
+      "title": "Class 12 Principles of Inheritance, Mendel's Laws & DNA Replication",
+      "channel": "NEET / Board Free Biology",
+      "duration": "One-Shot",
+      "query": "Class 12 Biology Principles of Inheritance Molecular Basis NCERT"
+    },
+    {
+      "classNum": 12,
+      "subject": "Chemistry",
+      "title": "Class 12 Electrochemistry (Nernst) & Chemical Kinetics (1st Order)",
+      "channel": "Free Chemistry Board Mastery",
+      "duration": "One-Shot",
+      "query": "Class 12 Chemistry Electrochemistry Chemical Kinetics NCERT"
+    }
+  ],
+  "govt": [
+    {
+      "name": "NCERT Official Textbooks (Classes 1–12)",
+      "tag": "Free PDFs",
+      "desc": "Download official NCERT textbooks chapter-wise in English, Hindi, and Urdu directly from Govt of India.",
+      "url": "https://ncert.nic.in/textbook.php"
+    },
+    {
+      "name": "ePathshala (NCERT Audio & Flipbooks)",
+      "tag": "Audio + Books",
+      "desc": "Joint initiative of Ministry of Education & NCERT offering read-aloud audio books, ePubs, and flipbooks.",
+      "url": "https://epathshala.ncert.gov.in/"
+    },
+    {
+      "name": "DIKSHA — One Nation, One Digital Platform",
+      "tag": "QR Lessons",
+      "desc": "Interactive school lessons, practice worksheets, and multilingual teacher-verified content across Indian states.",
+      "url": "https://diksha.gov.in/"
+    },
+    {
+      "name": "eBalbharati (Maharashtra State Board)",
+      "tag": "Marathi / Eng",
+      "desc": "Official Maharashtra State Board (SSC & HSC) free downloadable textbooks in Marathi, Hindi, and English.",
+      "url": "https://books.ebalbharati.in/"
+    },
+    {
+      "name": "SWAYAM (Govt of India MOOCs)",
+      "tag": "Free Courses",
+      "desc": "Free online courses with video lectures, downloadable reading material, and quizzes from NCERT & NIOS.",
+      "url": "https://swayam.gov.in/"
+    },
+    {
+      "name": "NPTEL (IIT & IISc Free Lectures)",
+      "tag": "IIT / IISc",
+      "desc": "High-quality engineering, science, and mathematics foundation lectures for Class 11–12 & college students.",
+      "url": "https://nptel.ac.in/"
+    },
+    {
+      "name": "NCERT Divyangjan Accessibility & ISL Portal",
+      "tag": "Divyangjan ♿",
+      "desc": "Indian Sign Language (ISL) video textbooks, tactile maps, talking books, and inclusive guidelines for CWSN.",
+      "url": "https://ncert.nic.in/accessibility.php?ln=en"
+    },
+    {
+      "name": "National Scholarship Portal (NSP)",
+      "tag": "Scholarships",
+      "desc": "Official Government of India portal for central and state scholarships supporting middle-class & Divyangjan students.",
+      "url": "https://scholarships.gov.in/"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Rational Number",
+      "hi": "परिमेय संख्या",
+      "mr": "परिमेय संख्या",
+      "def": "Any number expressible as p/q where q ≠ 0."
+    },
+    {
+      "en": "Linear Equation",
+      "hi": "रैखिक समीकरण",
+      "mr": "रेषीय समीकरण",
+      "def": "Equation whose variable has highest exponent 1."
+    },
+    {
+      "en": "Pressure",
+      "hi": "दाब",
+      "mr": "दाब",
+      "def": "Perpendicular force acting per unit surface area (Pa = N/m²)."
+    },
+    {
+      "en": "Friction",
+      "hi": "घर्षण बल",
+      "mr": "घर्षण बल",
+      "def": "Contact force opposing relative motion between surfaces."
+    },
+    {
+      "en": "Mitochondria",
+      "hi": "माइटोकॉन्ड्रिया",
+      "mr": "तंतुकणिका",
+      "def": "Cell organelle generating ATP energy (powerhouse)."
+    },
+    {
+      "en": "Photosynthesis",
+      "hi": "प्रकाश संश्लेषण",
+      "mr": "प्रकाशसंश्लेषण",
+      "def": "Process where green plants convert CO2, water & sunlight into glucose."
+    },
+    {
+      "en": "Constitution",
+      "hi": "संविधान",
+      "mr": "राज्यघटना",
+      "def": "Supreme written law defining citizens' rights and government powers."
+    },
+    {
+      "en": "Polynomial",
+      "hi": "बहुपद",
+      "mr": "बहुपदी",
+      "def": "Algebraic expression with non-negative whole-number powers."
+    },
+    {
+      "en": "Gravitation",
+      "hi": "गुरुत्वाकर्षण",
+      "mr": "गुरुत्वाकर्षण",
+      "def": "Universal attractive force between any two masses."
+    },
+    {
+      "en": "Buoyancy",
+      "hi": "उत्प्लावन बल",
+      "mr": "प्लावकता बल",
+      "def": "Upward force exerted by a fluid on an immersed body."
+    },
+    {
+      "en": "Kinetic Energy",
+      "hi": "गतिज ऊर्जा",
+      "mr": "गतिज ऊर्जा",
+      "def": "Energy possessed by an object due to motion: (1/2)mv²."
+    },
+    {
+      "en": "Sublimation",
+      "hi": "ऊर्ध्वपातन",
+      "mr": "संप्लवन",
+      "def": "Direct phase change from solid to gas without becoming liquid."
+    },
+    {
+      "en": "Quadratic Equation",
+      "hi": "द्विघात समीकरण",
+      "mr": "वर्गसमीकरण",
+      "def": "Second-degree equation ax² + bx + c = 0 (a ≠ 0)."
+    },
+    {
+      "en": "Discriminant",
+      "hi": "विविक्तकर",
+      "mr": "विवेचक",
+      "def": "D = b² - 4ac determining the nature of quadratic roots."
+    },
+    {
+      "en": "Electric Resistance",
+      "hi": "विद्युत प्रतिरोध",
+      "mr": "विद्युत रोध",
+      "def": "Opposition offered by a conductor to electric current (Ohm, Ω)."
+    },
+    {
+      "en": "Nephron",
+      "hi": "वृक्काणु (नेफ्रॉन)",
+      "mr": "वृक्कनलिका (नेफ्रॉन)",
+      "def": "Microscopic filtration unit inside human kidneys."
+    },
+    {
+      "en": "Redox Reaction",
+      "hi": "अपचयोपचय अभिक्रिया",
+      "mr": "ऑक्सिडीकरण-क्षपण अभिक्रिया",
+      "def": "Chemical reaction where oxidation and reduction occur together."
+    },
+    {
+      "en": "Trigonometry",
+      "hi": "त्रिकोणमिति",
+      "mr": "त्रिकोणमिती",
+      "def": "Branch of maths linking angles and circular/triangle ratios."
+    },
+    {
+      "en": "Inertia",
+      "hi": "जड़त्व",
+      "mr": "जडत्व",
+      "def": "Resistance of a body to change its state of rest or motion."
+    },
+    {
+      "en": "Thermodynamics",
+      "hi": "ऊष्मागतिकी",
+      "mr": "उष्मागतिकी",
+      "def": "Study of heat transfer, internal energy, and mechanical work."
+    },
+    {
+      "en": "Derivative",
+      "hi": "अवकलज",
+      "mr": "अवकलन",
+      "def": "Instantaneous rate of change / slope of tangent dy/dx."
+    },
+    {
+      "en": "Determinant",
+      "hi": "सारणिक",
+      "mr": "निश्चयक",
+      "def": "Scalar summary number associated with a square matrix."
+    },
+    {
+      "en": "Capacitor",
+      "hi": "संधारित्र",
+      "mr": "संधारित्र (कॅपॅसिटर)",
+      "def": "Device storing electrical charge and electrostatic energy."
+    },
+    {
+      "en": "Transcription",
+      "hi": "अनुलेखन",
+      "mr": "प्रतिलेखन",
+      "def": "Synthesis of messenger RNA (mRNA) from a DNA template."
+    }
+  ]
+}

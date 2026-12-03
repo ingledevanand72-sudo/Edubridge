@@ -1,0 +1,25 @@
+{
+  "name": "edubridge \u2014 Free Inclusive Learning App (Classes 8\u201312)",
+  "short_name": "edubridge",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6f7fb",
+  "theme_color": "#111318",
+  "description": "Free Classes 8\u201312 textbook notes (1.1\u20135.8), formula PDFs, 8-8-8 PYQ PDFs, 1,000 MCQs, AI doubt solver, and Divyangjan accessibility.",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
