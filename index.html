@@ -563,6 +563,7 @@
       <div class="stat-chips" style="margin-bottom:10px;">
         <span class="stat-chip lime" id="drawerStreakChip">&#128293; 1-Day Streak</span>
         <span class="stat-chip" id="drawerPctChip">0% Done</span>
+        <span class="stat-chip" style="background:rgba(34,197,94,0.22);color:#4ade80;">&#9729; Cloud DB Live</span>
       </div>
       <button id="drawerAuthBtn" class="btn-dark" style="width:100%;background:#a3e635;color:#111318;" onclick="closeDrawer(); openAuthModal();">Login / Sign Up Free</button>
     </div>
@@ -787,6 +788,66 @@
     function t(k) { return (I18N[currentLang] && I18N[currentLang][k]) || I18N.en[k] || k; }
 
     // ================= PERSISTENCE, STREAK & USER ACCOUNTS =================
+    // ================= SUPABASE CLOUD BACKEND (POSTGRESQL + REST API) =================
+    const SUPABASE_REST = 'https://zneleovyxwblzsopwcak.supabase.co/rest/v1/';
+    const SUPABASE_KEY = 'sb_publishable_aO-LPLSWm47q2D7YGVOhEw_qEtEPkJ7';
+
+    async function sbFetch(path, method = 'GET', body = null, upsert = false) {
+      if (!navigator.onLine) return null;
+      const headers = {
+        'apikey': SUPABASE_KEY,
+        'Authorization': 'Bearer ' + SUPABASE_KEY,
+        'Content-Type': 'application/json'
+      };
+      if (method === 'POST' || method === 'PATCH') {
+        headers['Prefer'] = upsert ? 'resolution=merge-duplicates,return=representation' : 'return=representation';
+      }
+      try {
+        const res = await fetch(SUPABASE_REST + path, {
+          method,
+          headers,
+          body: body ? JSON.stringify(body) : null
+        });
+        if (!res.ok) return null;
+        return await res.json();
+      } catch (e) {
+        return null;
+      }
+    }
+
+    function getActiveEmail() {
+      const u = getCurrentUser();
+      return (u && u.email) ? u.email : 'guest@edubridge.app';
+    }
+
+    async function syncStudentToCloud(user) {
+      if (!user || !user.email) return;
+      await sbFetch('students?on_conflict=email', 'POST', {
+        name: user.name,
+        email: user.email,
+        class_num: user.classNum || 10,
+        streak: CURRENT_STREAK
+      }, true);
+    }
+
+    async function pullCloudProgress(email) {
+      const mods = await sbFetch(`module_progress?student_email=eq.${encodeURIComponent(email)}&completed=eq.true`);
+      if (Array.isArray(mods) && mods.length) {
+        const done = getDoneSet();
+        mods.forEach(r => done.add(r.module_id));
+        saveDoneSet(done);
+      }
+      const scores = await sbFetch(`mcq_results?student_email=eq.${encodeURIComponent(email)}`);
+      if (Array.isArray(scores) && scores.length) {
+        const m = getMcqScores();
+        scores.forEach(r => {
+          const prevBest = (m[r.chapter_id] && m[r.chapter_id].best) || 0;
+          m[r.chapter_id] = { score: r.score, total: r.total || 40, best: Math.max(prevBest, r.score) };
+        });
+        localStorage.setItem('eb_mcq_scores', JSON.stringify(m));
+      }
+    }
+
     function getUsers() { try { return JSON.parse(localStorage.getItem('eb_users') || '[]'); } catch { return []; } }
     function saveUsers(u) { localStorage.setItem('eb_users', JSON.stringify(u)); }
     function getCurrentUser() { try { return JSON.parse(localStorage.getItem('eb_current_user') || 'null'); } catch { return null; } }
@@ -802,6 +863,12 @@
     function saveMcqScore(chapId, score, total) {
       const m = getMcqScores(); m[chapId] = { score, total, best: Math.max(score, (m[chapId] && m[chapId].best) || 0) };
       localStorage.setItem('eb_mcq_scores', JSON.stringify(m));
+      sbFetch('mcq_results', 'POST', {
+        student_email: getActiveEmail(),
+        chapter_id: chapId,
+        score: score,
+        total: total
+      }, false);
     }
 
     // Daily Study Streak Tracker (Restored from Edu Bridge v3.0)
@@ -924,7 +991,7 @@
       document.getElementById('authModal').classList.add('open');
     }
 
-    function submitAuth() {
+    async function submitAuth() {
       const email = (document.getElementById('authEmail').value || '').trim().toLowerCase();
       const pass = (document.getElementById('authPass').value || '').trim();
       const errEl = document.getElementById('authErr');
@@ -940,12 +1007,23 @@
         users.push(newUser); saveUsers(users);
         setCurrentUser({ name, classNum, email });
         filterClass = `class-${classNum}`;
+        await syncStudentToCloud({ name, classNum, email });
         closeModal('authModal'); renderCurrentTab();
       } else {
-        const found = users.find(x => x.email === email && x.hash === hash);
+        let found = users.find(x => x.email === email && x.hash === hash);
+        if (!found) {
+          const cloudRows = await sbFetch(`students?email=eq.${encodeURIComponent(email)}`);
+          if (Array.isArray(cloudRows) && cloudRows.length) {
+            const cUser = cloudRows[0];
+            found = { name: cUser.name, classNum: cUser.class_num || 10, email: cUser.email, hash };
+            users.push(found); saveUsers(users);
+          }
+        }
         if (!found) { errEl.textContent = 'Account not found or wrong password. Try Sign Up Free!'; return; }
         setCurrentUser({ name: found.name, classNum: found.classNum, email: found.email });
         filterClass = `class-${found.classNum}`;
+        await pullCloudProgress(found.email);
+        syncStudentToCloud({ name: found.name, classNum: found.classNum, email: found.email });
         closeModal('authModal'); renderCurrentTab();
       }
     }
@@ -1878,8 +1956,15 @@
 
     function toggleModule(modId) {
       const done = getDoneSet();
-      if (done.has(modId)) done.delete(modId); else done.add(modId);
+      let isNowDone = false;
+      if (done.has(modId)) { done.delete(modId); isNowDone = false; }
+      else { done.add(modId); isNowDone = true; }
       saveDoneSet(done);
+      sbFetch('module_progress?on_conflict=student_email,module_id', 'POST', {
+        student_email: getActiveEmail(),
+        module_id: modId,
+        completed: isNowDone
+      }, true);
       syncUserUi();
       if (activeClassId) openClassDetail(activeClassId);
     }

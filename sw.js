@@ -1,4 +1,4 @@
-const CACHE_NAME = 'edubridge-v9';
+const CACHE_NAME = 'edubridge-v10';
 const ASSETS = [
   './',
   './index.html',
