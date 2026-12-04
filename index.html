@@ -541,6 +541,70 @@
       .built-in-a4-page { box-shadow: none !important; page-break-after: always; margin: 0 !important; }
     }
 
+
+    /* ================= RESPONSIVE DESKTOP & TABLET LAYOUT (>= 860px) ================= */
+    @media (min-width: 860px) {
+      body {
+        padding-bottom: 32px;
+        padding-left: 270px;
+      }
+      .app-shell {
+        max-width: 1120px;
+        margin: 0 auto;
+        padding: 16px 24px 24px;
+      }
+      /* Keep Side Dashboard permanently open on Desktop */
+      .drawer-overlay {
+        display: none !important;
+      }
+      .drawer-panel {
+        transform: translateX(0) !important;
+        width: 270px;
+        box-shadow: 2px 0 18px rgba(17, 24, 39, 0.06);
+        border-right: 1px solid var(--border);
+      }
+      .drawer-head .pdf-icon-btn,
+      .menu-btn,
+      .bottom-nav {
+        display: none !important;
+      }
+      .hero-header {
+        border-radius: 22px;
+        padding: 18px 22px;
+        margin-bottom: 8px;
+      }
+      .section {
+        padding: 14px 4px 6px;
+      }
+      .eduhub-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 14px;
+      }
+      .eduhub-tile {
+        min-height: 92px;
+        padding: 18px 16px;
+      }
+      .cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+      }
+      .modal-bg {
+        align-items: center;
+      }
+      .modal-sheet {
+        border-radius: 22px;
+        max-height: 86vh;
+      }
+      .footer-legal {
+        margin: 24px 4px 10px;
+      }
+    }
+    @media (min-width: 1280px) {
+      .cards-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
   </style>
 </head>
 <body>
@@ -796,7 +860,6 @@
       if (!navigator.onLine) return null;
       const headers = {
         'apikey': SUPABASE_KEY,
-        'Authorization': 'Bearer ' + SUPABASE_KEY,
         'Content-Type': 'application/json'
       };
       if (method === 'POST' || method === 'PATCH') {
@@ -2398,6 +2461,7 @@
 
     syncUserUi();
     renderCurrentTab();
+    if (getCurrentUser()) { syncStudentToCloud(getCurrentUser()); }
   </script>
 </body>
 </html>
