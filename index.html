@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#111318" />
+  <meta name="theme-color" content="#070709" />
   <title>edubridge — Free Inclusive Learning App (Classes 8–12)</title>
   <link rel="manifest" href="manifest.json" />
   <link rel="icon" type="image/png" href="icon-192.png" />
@@ -1934,6 +1934,837 @@
     }
     body.high-contrast .ed-hero-bg-img, body.high-contrast .ed-hero-sheen { display: none !important; }
 
+
+    /* ================= DARK SOLAR-EMBER INTERFACE (VIDEO 2) + 3D KNOWLEDGE HELIX (VIDEO 1) ================= */
+    :root {
+      --bg: #070709;
+      --card: #111116;
+      --dark: #ff5e1a;
+      --dark-soft: #1a1a22;
+      --lime: #ff7a29;
+      --lime-dark: #ff9f43;
+      --indigo: #ff5e1a;
+      --teal: #ff7a29;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --border: rgba(255, 255, 255, 0.09);
+      --radius: 20px;
+      --shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+      --base-font: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    body {
+      background:
+        radial-gradient(ellipse 80% 40% at 50% 0%, rgba(255, 94, 26, 0.14), transparent 60%),
+        #070709 !important;
+      color: #f8fafc;
+    }
+    .app-shell {
+      background: transparent !important;
+    }
+
+    /* Dark Glass Top Navbar */
+    .hero-header {
+      background: rgba(14, 14, 19, 0.82) !important;
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(255, 255, 255, 0.08) !important;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+    }
+    .brand-icon {
+      background: linear-gradient(135deg, #ff5e1a, #ff9f43) !important;
+      color: #070709 !important;
+      font-family: var(--base-font) !important;
+      font-style: normal !important;
+      font-weight: 900 !important;
+      box-shadow: 0 0 18px rgba(255, 94, 26, 0.45);
+    }
+    .brand h1 { color: #ffffff !important; }
+    .brand small { color: #94a3b8 !important; }
+    .menu-btn, .mic-btn {
+      background: rgba(255, 255, 255, 0.06) !important;
+      color: #f8fafc !important;
+      border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    }
+    .a11y-btn {
+      background: linear-gradient(135deg, #ff5e1a, #ea580c) !important;
+      color: #ffffff !important;
+      border: none !important;
+    }
+    .lang-pill {
+      background: rgba(255, 255, 255, 0.06) !important;
+      border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    }
+    .lang-btn { color: #94a3b8 !important; }
+    .lang-btn.active {
+      background: #ff5e1a !important;
+      color: #ffffff !important;
+    }
+    .search-box input {
+      background: rgba(255, 255, 255, 0.05) !important;
+      border: 1px solid rgba(255, 255, 255, 0.1) !important;
+      color: #ffffff !important;
+    }
+    .search-box input::placeholder { color: #64748b; }
+    .search-box input:focus { border-color: #ff5e1a !important; background: rgba(255,255,255,0.08) !important; }
+
+    /* Desktop Pill Nav & Left Glass Rail in Dark Solar Theme */
+    .desktop-pill-nav {
+      background: rgba(255, 255, 255, 0.04) !important;
+      border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    }
+    .dp-link { color: #94a3b8 !important; }
+    .dp-link:hover { color: #ffffff !important; background: rgba(255, 255, 255, 0.06) !important; }
+    .dp-link.active {
+      background: #ff5e1a !important;
+      color: #ffffff !important;
+      box-shadow: 0 4px 16px rgba(255, 94, 26, 0.4) !important;
+    }
+    .desktop-glass-rail {
+      background: rgba(16, 16, 22, 0.86) !important;
+      border: 1px solid rgba(255, 255, 255, 0.09) !important;
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.55) !important;
+    }
+    .rail-btn { color: #94a3b8 !important; }
+    .rail-btn:hover { background: rgba(255, 255, 255, 0.08) !important; color: #ffffff !important; }
+    .rail-btn.active {
+      background: linear-gradient(135deg, #ff5e1a, #ea580c) !important;
+      color: #ffffff !important;
+      box-shadow: 0 0 18px rgba(255, 94, 26, 0.45) !important;
+    }
+    .rail-sep { background: rgba(255, 255, 255, 0.1) !important; }
+
+    /* ================= SOLAR HERO + 3D KNOWLEDGE HELIX STAGE ================= */
+    .solar-hero {
+      position: relative;
+      overflow: hidden;
+      border-radius: 26px;
+      padding: 28px 18px 26px;
+      background: radial-gradient(circle at 50% 108%, rgba(255, 94, 26, 0.34), rgba(255, 94, 26, 0.08) 42%, transparent 70%),
+                  linear-gradient(180deg, #0b0b0f 0%, #0e0e14 100%);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: 0 22px 54px rgba(0, 0, 0, 0.6);
+      isolation: isolate;
+    }
+    .solar-hero-grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr;
+      align-items: center;
+      gap: 18px;
+    }
+    .solar-hero-copy { text-align: center; }
+    .solar-badge-row {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 4px 12px 4px 5px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: #cbd5e1;
+      margin-bottom: 14px;
+    }
+    .solar-badge-pill {
+      background: #ff5e1a;
+      color: #ffffff;
+      font-size: 0.65rem;
+      font-weight: 900;
+      padding: 3px 9px;
+      border-radius: 999px;
+      letter-spacing: 0.4px;
+    }
+    .solar-hero h2 {
+      margin: 0 0 10px;
+      font-size: 2.05rem;
+      line-height: 1.12;
+      font-weight: 800;
+      letter-spacing: -0.8px;
+      color: #ffffff;
+    }
+    .solar-hero h2 span {
+      background: linear-gradient(95deg, #ffffff 10%, #ffb07c 55%, #ff5e1a 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .solar-hero p {
+      margin: 0 auto 18px;
+      max-width: 440px;
+      font-size: 0.84rem;
+      color: #94a3b8;
+      line-height: 1.55;
+    }
+    .solar-cta-row {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .solar-btn-orange {
+      background: linear-gradient(135deg, #ff5e1a, #ea580c);
+      color: #ffffff;
+      border: none;
+      border-radius: 12px;
+      padding: 11px 20px;
+      font-size: 0.8rem;
+      font-weight: 800;
+      cursor: pointer;
+      box-shadow: 0 8px 24px rgba(255, 94, 26, 0.38);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .solar-btn-orange:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(255, 94, 26, 0.52); }
+    .solar-btn-ghost {
+      background: rgba(255, 255, 255, 0.06);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 12px;
+      padding: 11px 18px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+    .solar-btn-ghost:hover { transform: translateY(-2px); background: rgba(255, 255, 255, 0.12); }
+
+    /* 3D Rotating Educational Knowledge Helix Canvas (Inspired by video_1.mp4) */
+    .helix-stage {
+      position: relative;
+      height: 220px;
+      width: 100%;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+    }
+    #knowledgeHelixCanvas {
+      width: 100%;
+      height: 220px;
+      display: block;
+    }
+    .helix-caption {
+      position: absolute;
+      bottom: 6px;
+      right: 10px;
+      font-size: 0.62rem;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: rgba(255, 176, 124, 0.78);
+      background: rgba(7, 7, 9, 0.65);
+      border: 1px solid rgba(255, 94, 26, 0.3);
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+
+    /* Glowing Solar Horizon Arc at Bottom of Hero (Video 2) */
+    .solar-horizon-arc {
+      position: absolute;
+      left: -12%;
+      right: -12%;
+      bottom: -115px;
+      height: 160px;
+      border-radius: 50%;
+      border-top: 2px solid rgba(255, 178, 120, 0.9);
+      background: radial-gradient(ellipse at top, rgba(255, 94, 26, 0.55), rgba(255, 94, 26, 0.12) 48%, transparent 72%);
+      box-shadow: 0 -14px 42px rgba(255, 94, 26, 0.45);
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    /* ================= SOLAR DASHBOARD PREVIEW WINDOW (VIDEO 2) ================= */
+    .solar-dash-win {
+      background: #0d0d12;
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      border-radius: 22px;
+      padding: 16px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.5);
+    }
+    .solar-kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .solar-kpi {
+      background: #14141b;
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      border-radius: 14px;
+      padding: 12px;
+    }
+    .solar-kpi small { display: block; font-size: 0.66rem; color: #94a3b8; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; }
+    .solar-kpi strong { display: block; font-size: 1.25rem; font-weight: 900; color: #ffffff; margin: 3px 0; }
+    .solar-kpi span.up { font-size: 0.68rem; font-weight: 800; color: #ff7a29; }
+
+    /* Bar Chart inside Dashboard (Like Video 2 Monthly Expenses) */
+    .solar-chart-box {
+      background: #14141b;
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      border-radius: 16px;
+      padding: 14px;
+    }
+    .solar-bars {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      align-items: end;
+      gap: 10px;
+      height: 110px;
+      margin-top: 12px;
+      padding-top: 8px;
+    }
+    .solar-bar-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      height: 100%;
+      justify-content: flex-end;
+      cursor: pointer;
+    }
+    .solar-bar-fill {
+      width: 100%;
+      max-width: 34px;
+      border-radius: 8px 8px 4px 4px;
+      background: linear-gradient(180deg, #ff7a29 0%, #c2410c 100%);
+      box-shadow: 0 0 16px rgba(255, 94, 26, 0.35);
+      transition: transform 0.2s ease, filter 0.2s ease;
+    }
+    .solar-bar-col:hover .solar-bar-fill { transform: scaleY(1.06); filter: brightness(1.18); }
+    .solar-bar-col span { font-size: 0.68rem; color: #94a3b8; font-weight: 700; }
+
+    /* ================= FREE TIER CARDS (LIKE VIDEO 2 PRICING SECTION, 100% FREE) ================= */
+    .solar-tiers-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    .solar-tier-card {
+      background: #111116;
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      border-radius: 20px;
+      padding: 18px 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.22s ease, border-color 0.22s ease;
+    }
+    .solar-tier-card:hover { transform: translateY(-4px); border-color: rgba(255, 94, 26, 0.5); }
+    .solar-tier-card.featured {
+      background: radial-gradient(circle at 50% 0%, rgba(255, 94, 26, 0.16), transparent 55%), #14141b;
+      border: 1.5px solid rgba(255, 94, 26, 0.65);
+      box-shadow: 0 14px 34px rgba(255, 94, 26, 0.15);
+    }
+    .solar-price { font-size: 1.5rem; font-weight: 900; color: #ffffff; margin: 2px 0; }
+    .solar-price small { font-size: 0.72rem; color: #ff7a29; font-weight: 800; }
+    .solar-checks { list-style: none; padding: 0; margin: 12px 0 16px; display: grid; gap: 7px; font-size: 0.78rem; color: #cbd5e1; }
+    .solar-checks li::before { content: "✓ "; color: #ff5e1a; font-weight: 900; margin-right: 4px; }
+
+    /* Harmonize All Existing Cards, Modals & Controls to Dark Solar Theme */
+    .card, .pdf-list-row, .module-row, .mcq-arena, .studio-output-card, .footer-legal, .drawer-panel, .modal-sheet {
+      background: #111116 !important;
+      color: #f8fafc !important;
+      border-color: rgba(255, 255, 255, 0.09) !important;
+    }
+    .continue-card, .install-banner, .launch-card, .stats-strip {
+      background: #14141b !important;
+      border: 1px solid rgba(255, 94, 26, 0.25) !important;
+      color: #f8fafc !important;
+    }
+    .continue-title, .install-banner strong, .launch-card strong, .card h3, .section-title, .pdf-list-title { color: #ffffff !important; }
+    .continue-meta, .install-banner span, .launch-card span, .summary-text, .section-sub, .pdf-list-meta { color: #94a3b8 !important; }
+    .continue-tag, .stats-strip strong { color: #ff7a29 !important; }
+    .sub-pill, .st-chip, .chip, .btn-light, .mini-act, .mcq-opt, .qdot, .studio-act-btn {
+      background: rgba(255, 255, 255, 0.06) !important;
+      color: #e2e8f0 !important;
+      border-color: rgba(255, 255, 255, 0.1) !important;
+    }
+    .chip.active, .btn-dark, .mini-act.dark, .play-pill, .install-btn-sm, .seg-btn.active {
+      background: linear-gradient(135deg, #ff5e1a, #ea580c) !important;
+      color: #ffffff !important;
+      border-color: #ff5e1a !important;
+    }
+    .btn-dark span.hl, .seg-btn.active small { color: #fef08a !important; }
+    .btn-indigo { background: #2563eb !important; color: #ffffff !important; }
+    .btn-olive { background: #1e293b !important; color: #ffffff !important; border: 1px solid rgba(255,255,255,0.14) !important; }
+    .segment-bar, .gym-tabs { background: #181820 !important; border: 1px solid rgba(255,255,255,0.08); }
+    .seg-btn { color: #94a3b8 !important; }
+    .formula-item, .kp-box, .studio-body, .st-eq, .st-ex {
+      background: #181822 !important;
+      color: #e2e8f0 !important;
+      border-color: rgba(255, 94, 26, 0.3) !important;
+    }
+    .formula-item .fexpr { background: #0d0d12 !important; color: #ffb07c !important; border-color: rgba(255,255,255,0.1) !important; }
+    .formula-item .fname, .kp-box strong { color: #ff7a29 !important; }
+    .exam-tip-box {
+      background: rgba(255, 94, 26, 0.12) !important;
+      border-color: rgba(255, 94, 26, 0.4) !important;
+      color: #fed7aa !important;
+    }
+    .form-group input, .form-group select, .chat-input-bar input {
+      background: #181822 !important;
+      color: #ffffff !important;
+      border-color: rgba(255, 255, 255, 0.12) !important;
+    }
+    .bottom-nav {
+      background: rgba(14, 14, 19, 0.94) !important;
+      border: 1px solid rgba(255, 255, 255, 0.12) !important;
+    }
+    .nav-btn.active {
+      background: #ff5e1a !important;
+      color: #ffffff !important;
+    }
+    .drawer-item:hover, .drawer-item.active {
+      background: rgba(255, 94, 26, 0.16) !important;
+      color: #ff9f43 !important;
+    }
+    .module-row.done {
+      background: rgba(255, 94, 26, 0.12) !important;
+      border-color: #ff5e1a !important;
+    }
+    .module-row.done .check-circle {
+      background: #ff5e1a !important;
+      border-color: #ff5e1a !important;
+      color: #ffffff !important;
+    }
+    .hud-card, .pearl-timeline, .horizon-hero {
+      background: #111116 !important;
+      border-color: rgba(255, 94, 26, 0.28) !important;
+    }
+    .hud-tab.active {
+      background: rgba(255, 94, 26, 0.16) !important;
+      border-color: #ff5e1a !important;
+    }
+    .hud-tab span.val, .hud-dial-center strong, .pearl-step.active strong { color: #ff7a29 !important; }
+    .pearl-orb {
+      background: radial-gradient(circle at 35% 30%, #ffffff 0%, #ffb07c 45%, #ff5e1a 100%) !important;
+      box-shadow: 0 0 18px rgba(255, 94, 26, 0.85) !important;
+    }
+
+    @media (min-width: 860px) {
+      .solar-hero { padding: 38px 36px 34px; }
+      .solar-hero-grid { grid-template-columns: 1.25fr 0.95fr; gap: 24px; }
+      .solar-hero-copy { text-align: left; }
+      .solar-hero p { margin: 0 0 20px; }
+      .solar-cta-row { justify-content: flex-start; }
+      .solar-hero h2 { font-size: 2.95rem; }
+      .helix-stage, #knowledgeHelixCanvas { height: 270px; }
+      .solar-kpi-grid { grid-template-columns: repeat(4, 1fr); }
+      .solar-tiers-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+
+
+    /* ================= VIDEO 2 COMPLETE EFFECTS (SPARKLINES, MARQUEE, SPOTLIGHT BENTO, RADAR, AREA CHART, REVEAL, CTA BANNER) ================= */
+
+    /* 1. KPI Mini Sparklines */
+    .solar-kpi-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 6px;
+    }
+    .solar-spark {
+      width: 58px;
+      height: 26px;
+      flex-shrink: 0;
+      overflow: visible;
+    }
+
+    /* 2. Infinite Scrolling Logo Marquee */
+    .solar-marquee-wrap {
+      position: relative;
+      overflow: hidden;
+      padding: 12px 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      background: rgba(14, 14, 19, 0.55);
+      border-radius: 16px;
+      -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 12%, #000 88%, transparent 100%);
+      mask-image: linear-gradient(90deg, transparent 0%, #000 12%, #000 88%, transparent 100%);
+    }
+    .solar-marquee-track {
+      display: flex;
+      width: max-content;
+      gap: 28px;
+      animation: ebMarqueeScroll 26s linear infinite;
+    }
+    .solar-marquee-wrap:hover .solar-marquee-track {
+      animation-play-state: paused;
+    }
+    .solar-marquee-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: #94a3b8;
+      white-space: nowrap;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      background: rgba(255, 255, 255, 0.025);
+    }
+    .solar-marquee-item i {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #ff5e1a;
+      box-shadow: 0 0 8px #ff5e1a;
+      display: inline-block;
+    }
+    @keyframes ebMarqueeScroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* 3. Bento Grid with Orange Spotlight Cone */
+    .solar-bento-stage {
+      position: relative;
+      background: #0b0b10;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 24px;
+      padding: 20px 14px 16px;
+      overflow: hidden;
+      isolation: isolate;
+    }
+    .solar-spotlight-cone {
+      position: absolute;
+      top: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 280px;
+      height: 210px;
+      background: conic-gradient(from 152deg at 50% 0%, transparent 0deg, rgba(255, 94, 26, 0.34) 24deg, rgba(255, 160, 90, 0.42) 28deg, rgba(255, 94, 26, 0.34) 32deg, transparent 56deg);
+      filter: blur(12px);
+      pointer-events: none;
+      z-index: 0;
+    }
+    .solar-bento-hub {
+      position: relative;
+      z-index: 2;
+      width: 56px;
+      height: 56px;
+      margin: 4px auto 16px;
+      border-radius: 16px;
+      background: linear-gradient(145deg, #1b1512, #0d0d12);
+      border: 1.5px solid rgba(255, 122, 41, 0.78);
+      display: grid;
+      place-items: center;
+      font-weight: 900;
+      font-size: 1.1rem;
+      color: #ff7a29;
+      box-shadow: 0 0 28px rgba(255, 94, 26, 0.55), inset 0 0 14px rgba(255, 94, 26, 0.25);
+    }
+    .solar-bento-grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .solar-bento-card {
+      position: relative;
+      background: rgba(20, 20, 28, 0.84);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 16px;
+      padding: 13px 12px;
+      cursor: pointer;
+      overflow: hidden;
+      transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+    }
+    .solar-bento-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(160px circle at var(--gx, 50%) var(--gy, 50%), rgba(255, 94, 26, 0.18), transparent 70%);
+      opacity: 0;
+      transition: opacity 0.25s ease;
+      pointer-events: none;
+    }
+    .solar-bento-card:hover::before { opacity: 1; }
+    .solar-bento-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(255, 94, 26, 0.52);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45);
+    }
+    .solar-bento-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 10px;
+      background: rgba(255, 94, 26, 0.14);
+      border: 1px solid rgba(255, 94, 26, 0.35);
+      display: grid;
+      place-items: center;
+      font-size: 15px;
+      margin-bottom: 8px;
+    }
+    .solar-bento-card strong { display: block; font-size: 0.84rem; color: #ffffff; margin-bottom: 3px; }
+    .solar-bento-card span { display: block; font-size: 0.72rem; color: #94a3b8; line-height: 1.4; }
+
+    /* 4. "Powerful Features" Alternating Showcase (Radar Shield + Live Area Chart) */
+    .solar-alt-stack {
+      display: grid;
+      gap: 12px;
+    }
+    .solar-alt-row {
+      background: #111116;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 22px;
+      padding: 18px 16px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      align-items: center;
+    }
+    .solar-alt-kicker {
+      display: inline-block;
+      font-size: 0.66rem;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: #ff7a29;
+      margin-bottom: 6px;
+    }
+    .solar-alt-copy h3 {
+      margin: 0 0 7px;
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: #ffffff;
+      line-height: 1.25;
+    }
+    .solar-alt-copy p {
+      margin: 0 0 12px;
+      font-size: 0.78rem;
+      color: #94a3b8;
+      line-height: 1.55;
+    }
+
+    /* Concentric Glowing Radar / Shield Visual */
+    .solar-radar-box {
+      position: relative;
+      height: 170px;
+      border-radius: 16px;
+      background: radial-gradient(circle at 50% 50%, rgba(255, 94, 26, 0.2), #0a0a0e 72%);
+      border: 1px solid rgba(255, 94, 26, 0.22);
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+    }
+    .solar-radar-ring {
+      position: absolute;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 122, 41, 0.28);
+      animation: ebRadarPulse 3.6s ease-out infinite;
+    }
+    .solar-radar-ring.r1 { width: 64px; height: 64px; animation-delay: 0s; }
+    .solar-radar-ring.r2 { width: 112px; height: 112px; animation-delay: 0.9s; }
+    .solar-radar-ring.r3 { width: 158px; height: 158px; animation-delay: 1.8s; }
+    @keyframes ebRadarPulse {
+      0% { transform: scale(0.88); opacity: 0.85; border-color: rgba(255, 94, 26, 0.65); }
+      100% { transform: scale(1.18); opacity: 0.1; border-color: rgba(255, 94, 26, 0.08); }
+    }
+    .solar-radar-core {
+      position: relative;
+      z-index: 2;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #ff5e1a, #ea580c);
+      color: #ffffff;
+      display: grid;
+      place-items: center;
+      font-size: 20px;
+      box-shadow: 0 0 26px rgba(255, 94, 26, 0.72);
+    }
+    .solar-radar-tag {
+      position: absolute;
+      z-index: 2;
+      background: rgba(17, 17, 22, 0.92);
+      border: 1px solid rgba(255, 122, 41, 0.4);
+      color: #fed7aa;
+      font-size: 0.64rem;
+      font-weight: 800;
+      padding: 3px 8px;
+      border-radius: 999px;
+    }
+
+    /* Live Orange Area Chart Card */
+    .solar-area-box {
+      background: #0a0a0e;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 16px;
+      padding: 14px;
+    }
+    .solar-area-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+    .solar-area-head strong { font-size: 0.82rem; color: #ffffff; }
+    .solar-area-head span {
+      font-size: 0.68rem;
+      font-weight: 800;
+      color: #ff7a29;
+      background: rgba(255, 94, 26, 0.14);
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+    .solar-area-svg { width: 100%; height: 112px; display: block; overflow: visible; }
+    .solar-pulse-dot { animation: ebPulseDot 2s ease-in-out infinite; transform-origin: center; }
+
+    /* 5. Scroll-Reveal & Cursor Glow Headlines */
+    .solar-reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .solar-reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .solar-glow-title {
+      background: linear-gradient(95deg, #ffffff 15%, #fed7aa 65%, #ff7a29 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    /* 6. Hover Slide-Up Card Captions + Corner Arrow Badge on Gallery */
+    .web-photo-card .web-photo-overlay {
+      background: linear-gradient(180deg, rgba(7, 7, 9, 0.05) 10%, rgba(7, 7, 9, 0.85) 100%);
+      padding: 10px;
+    }
+    .web-photo-arrow {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      z-index: 3;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: rgba(14, 14, 19, 0.82);
+      border: 1px solid rgba(255, 122, 41, 0.55);
+      color: #ff7a29;
+      display: grid;
+      place-items: center;
+      font-size: 13px;
+      font-weight: 900;
+      transition: transform 0.25s ease, background 0.25s ease, color 0.25s ease;
+    }
+    .web-photo-card:hover .web-photo-arrow {
+      background: #ff5e1a;
+      color: #ffffff;
+      transform: translate(2px, -2px);
+    }
+    .web-photo-caption {
+      background: rgba(12, 12, 17, 0.78);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 13px;
+      padding: 9px 11px;
+      transform: translateY(8px);
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.28s ease;
+    }
+    .web-photo-card:hover .web-photo-caption {
+      transform: translateY(0);
+      border-color: rgba(255, 94, 26, 0.6);
+    }
+    .web-photo-caption small {
+      display: block;
+      font-size: 0.64rem;
+      color: #cbd5e1;
+      margin-top: 3px;
+      max-height: 0;
+      opacity: 0;
+      overflow: hidden;
+      transition: max-height 0.28s ease, opacity 0.28s ease;
+    }
+    .web-photo-card:hover .web-photo-caption small {
+      max-height: 36px;
+      opacity: 1;
+    }
+
+    /* 7. Bottom Glowing Orange CTA Split Banner */
+    .solar-cta-banner {
+      position: relative;
+      overflow: hidden;
+      border-radius: 24px;
+      padding: 22px 18px;
+      background:
+        radial-gradient(circle at 88% 50%, rgba(255, 94, 26, 0.48), rgba(255, 94, 26, 0.12) 45%, transparent 72%),
+        linear-gradient(125deg, #0d0d12 0%, #1b110c 58%, #3b1708 100%);
+      border: 1px solid rgba(255, 94, 26, 0.42);
+      box-shadow: 0 20px 48px rgba(0, 0, 0, 0.55);
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      align-items: center;
+    }
+    .solar-cta-banner h3 {
+      margin: 0 0 6px;
+      font-size: 1.35rem;
+      font-weight: 900;
+      color: #ffffff;
+      line-height: 1.2;
+    }
+    .solar-cta-banner p {
+      margin: 0 0 14px;
+      font-size: 0.8rem;
+      color: #cbd5e1;
+    }
+    .solar-cta-form {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .solar-cta-form input {
+      flex: 1;
+      min-width: 170px;
+      padding: 11px 13px;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      background: rgba(7, 7, 9, 0.72);
+      color: #ffffff;
+      font-size: 0.8rem;
+      outline: none;
+    }
+    .solar-cta-form input:focus { border-color: #ff7a29; }
+    .solar-cta-preview {
+      background: rgba(11, 11, 15, 0.86);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 16px;
+      padding: 12px;
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.45);
+      transform: perspective(700px) rotateY(-6deg) rotateX(2deg);
+    }
+    .solar-cta-dots {
+      display: flex;
+      gap: 5px;
+      margin-bottom: 10px;
+    }
+    .solar-cta-dots i { width: 7px; height: 7px; border-radius: 50%; background: rgba(255,255,255,0.22); display: inline-block; }
+    .solar-cta-dots i:first-child { background: #ff5e1a; }
+
+    @media (min-width: 860px) {
+      .solar-bento-grid { grid-template-columns: repeat(4, 1fr); gap: 12px; }
+      .solar-alt-row { grid-template-columns: 1.05fr 0.95fr; gap: 22px; padding: 24px; }
+      .solar-alt-row.flip .solar-alt-copy { order: 2; }
+      .solar-alt-row.flip .solar-alt-visual { order: 1; }
+      .solar-cta-banner { grid-template-columns: 1.25fr 0.85fr; padding: 28px 30px; }
+    }
+
+    /* 2G Lite & High-Contrast Safety */
+    body.lite-mode .solar-marquee-track,
+    body.lite-mode .solar-radar-ring,
+    body.lite-mode .solar-pulse-dot { animation: none !important; }
+    body.lite-mode .solar-reveal { opacity: 1 !important; transform: none !important; }
+    body.high-contrast .solar-spotlight-cone,
+    body.high-contrast .solar-horizon-arc { display: none !important; }
+    body.high-contrast .solar-glow-title { background: none !important; -webkit-text-fill-color: #ffeb3b !important; color: #ffeb3b !important; }
+
   </style>
 </head>
 <body>
@@ -2588,44 +3419,227 @@
 
         container.innerHTML = `
           <div class="section">
-            <div class="ed-hero-stage" id="liquidHero" onmousemove="moveLiquidGlow(event)" ontouchmove="moveLiquidGlow(event)">
-              ${canShowWebPhotos() ? `<img class="ed-hero-bg-img" src="https://images.unsplash.com/photo-1519974719765-e6559eac2575?auto=format&fit=crop&w=1400&q=75" alt="" aria-hidden="true" onerror="this.style.display='none'" />` : ''}
-              <div class="ed-hero-sheen" aria-hidden="true"></div>
-              <div class="ed-hero-top">
-                <div>
-                  <div class="ed-eyebrow">NCERT &mdash; STATE BOARD &mdash; CLASSES 8 TO 12</div>
-                  <h2 class="ed-headline">Learning<br/>That <span class="accent">Inspires</span></h2>
-                  <p class="ed-sub">Free, inclusive study notes, 1,000 chapter MCQs, AI Study Studio &amp; Brain Gym crafted for every Indian student.</p>
-                  <div class="ed-cta-bar">
-                    <button class="ed-pill-dark" onclick="switchTab('notes','summaries')">Explore Notes <span>&rarr;</span></button>
-                    <button class="ed-pill-play" onclick="switchTab('studio')"><span class="ed-play-circle">&#9654;</span> AI Study Studio</button>
+            <div class="solar-hero">
+              <div class="solar-hero-grid">
+                <div class="solar-hero-copy">
+                  <div class="solar-badge-row">
+                    <span class="solar-badge-pill">NEW</span>
+                    <span>edubridge v4.0 &bull; 100% Free Forever</span>
+                  </div>
+                  <h2>Intelligent Learning<br/><span>Powered by AI.</span></h2>
+                  <p>Gain clarity across Classes 8&ndash;12 with structured NCERT &amp; State Board notes, 1,000 chapter MCQs, AI Study Studio, and Brain Gym.</p>
+                  <div class="solar-cta-row">
+                    <button class="solar-btn-orange" onclick="switchTab('studio')">&#10024; Launch AI Studio</button>
+                    <button class="solar-btn-ghost" onclick="switchTab('notes','summaries')">Explore Notes &rarr;</button>
                   </div>
                 </div>
-                <div class="ed-side-tags" aria-hidden="true">
-                  FREE FOREVER<br/>
-                  OFFLINE READY<br/>
-                  DIVYANGJAN<br/>
-                  CLOUD SYNC
+                <div class="helix-stage" aria-label="3D Rotating Educational Knowledge Helix">
+                  <canvas id="knowledgeHelixCanvas"></canvas>
+                  <span class="helix-caption">3D Knowledge Helix &bull; Live</span>
+                </div>
+              </div>
+              <div class="solar-horizon-arc" aria-hidden="true"></div>
+            </div>
+          </div>
+
+          <div class="section solar-reveal">
+            <div class="solar-marquee-wrap" aria-label="Supported Boards and Free Portals">
+              <div class="solar-marquee-track">
+                ${['NCERT Aligned', 'CBSE Board', 'SSC & HSC State', 'DIKSHA Portal', 'SWAYAM Free', 'MHT-CET Prep', 'JEE Foundation', 'NEET Biology', 'eBalbharati', 'NPTEL Lectures',
+                   'NCERT Aligned', 'CBSE Board', 'SSC & HSC State', 'DIKSHA Portal', 'SWAYAM Free', 'MHT-CET Prep', 'JEE Foundation', 'NEET Biology', 'eBalbharati', 'NPTEL Lectures']
+                   .map(label => `<span class="solar-marquee-item"><i></i>${label}</span>`).join('')}
+              </div>
+            </div>
+          </div>
+
+          <div class="section solar-reveal">
+            <div class="solar-dash-win">
+              <div class="section-head" style="margin-bottom:10px;">
+                <h3 class="section-title">&#128202; Live Study Dashboard</h3>
+                <span class="section-sub">Cloud Synced &bull; Real-Time</span>
+              </div>
+              <div class="solar-kpi-grid">
+                <div class="solar-kpi">
+                  <div class="solar-kpi-top">
+                    <div><small>Chapter MCQs</small><strong>1,000+</strong></div>
+                    <svg class="solar-spark" viewBox="0 0 60 26"><polyline fill="none" stroke="#ff7a29" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="2,22 14,18 24,20 36,11 48,13 58,4"/></svg>
+                  </div>
+                  <span class="up">&#9650; 40 per chapter</span>
+                </div>
+                <div class="solar-kpi">
+                  <div class="solar-kpi-top">
+                    <div><small>Offline PDFs</small><strong>27</strong></div>
+                    <svg class="solar-spark" viewBox="0 0 60 26"><polyline fill="none" stroke="#ff7a29" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="2,20 15,15 28,16 40,8 50,9 58,3"/></svg>
+                  </div>
+                  <span class="up">&#9650; Notes, Frm &amp; PYQ</span>
+                </div>
+                <div class="solar-kpi">
+                  <div class="solar-kpi-top">
+                    <div><small>Syllabus Done</small><strong>${stats.pct}%</strong></div>
+                    <svg class="solar-spark" viewBox="0 0 60 26"><polyline fill="none" stroke="#ff9f43" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="2,23 16,19 28,14 42,12 58,5"/></svg>
+                  </div>
+                  <span class="up">${stats.doneMods}/${stats.totalMods} modules</span>
+                </div>
+                <div class="solar-kpi">
+                  <div class="solar-kpi-top">
+                    <div><small>Study Streak</small><strong>${CURRENT_STREAK}d</strong></div>
+                    <svg class="solar-spark" viewBox="0 0 60 26"><polyline fill="none" stroke="#ff5e1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="2,18 14,21 26,13 38,14 49,7 58,4"/></svg>
+                  </div>
+                  <span class="up">&#128293; Active today</span>
+                </div>
+              </div>
+              <div class="solar-chart-box">
+                <div style="display:flex;justify-content:space-between;align-items:center;">
+                  <strong style="font-size:0.84rem;color:#fff;">Class-Wise Study Modules Ready</strong>
+                  <span style="font-size:0.7rem;color:#ff7a29;font-weight:800;">Tap any bar to open</span>
+                </div>
+                <div class="solar-bars">
+                  ${CATALOG.map((c, idx) => {
+                    const h = [62, 74, 96, 82, 92][idx] || 75;
+                    return `<div class="solar-bar-col" onclick="openClassDetail('${c.id}')" title="Open Class ${c.classNum}">
+                      <div class="solar-bar-fill" style="height:${h}%;"></div>
+                      <span>Cl. ${c.classNum}</span>
+                    </div>`;
+                  }).join('')}
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="section solar-reveal">
+            <div class="section-head">
+              <h2 class="section-title solar-glow-title">&#10024; Built for Clarity &amp; Speed</h2>
+              <span class="section-sub">Core Ecosystem</span>
+            </div>
+            <div class="solar-bento-stage">
+              <div class="solar-spotlight-cone" aria-hidden="true"></div>
+              <div class="solar-bento-hub" aria-hidden="true">eb</div>
+              <div class="solar-bento-grid">
+                <div class="solar-bento-card" onmousemove="moveSolarGlow(event,this)" onclick="switchTab('notes','summaries')">
+                  <div class="solar-bento-icon">&#128214;</div>
+                  <strong>Structured Notes</strong>
+                  <span>200 subtopics (1.1&ndash;5.8) with instant Read-Aloud TTS.</span>
+                </div>
+                <div class="solar-bento-card" onmousemove="moveSolarGlow(event,this)" onclick="switchTab('mcq')">
+                  <div class="solar-bento-icon">&#127919;</div>
+                  <strong>1,000 Exam MCQs</strong>
+                  <span>40 chapter-wise practice questions with instant explanations.</span>
+                </div>
+                <div class="solar-bento-card" onmousemove="moveSolarGlow(event,this)" onclick="switchTab('tutor')">
+                  <div class="solar-bento-icon">&#129302;</div>
+                  <strong>AI Doubt Solver</strong>
+                  <span>Instant offline knowledge search + live Gemini support.</span>
+                </div>
+                <div class="solar-bento-card" onmousemove="moveSolarGlow(event,this)" onclick="openA11yModal()">
+                  <div class="solar-bento-icon">&#9855;</div>
+                  <strong>Divyangjan &amp; 2G</strong>
+                  <span>High-contrast, dyslexia font, voice input &amp; Lite mode.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="section solar-reveal">
+            <div class="section-head">
+              <h2 class="section-title solar-glow-title">&#9889; Powerful Study Features</h2>
+              <span class="section-sub">Interactive Visuals</span>
+            </div>
+            <div class="solar-alt-stack">
+              <div class="solar-alt-row">
+                <div class="solar-alt-copy">
+                  <span class="solar-alt-kicker">360&deg; Concept Radar</span>
+                  <h3>Every Formula, Diagram &amp; PYQ Protected Offline</h3>
+                  <p>Study without buffering or paywalls. Open crisp A4 sheets with two-finger pinch zoom, bookmark exam pages, and sync progress to your cloud profile.</p>
+                  <button class="solar-btn-orange" onclick="switchTab('pyqs')">Open 8-8-8 PYQ Bank &rarr;</button>
+                </div>
+                <div class="solar-alt-visual">
+                  <div class="solar-radar-box">
+                    <div class="solar-radar-ring r1"></div>
+                    <div class="solar-radar-ring r2"></div>
+                    <div class="solar-radar-ring r3"></div>
+                    <div class="solar-radar-core">&#128737;&#65039;</div>
+                    <span class="solar-radar-tag" style="top:14px;left:16px;">Maths</span>
+                    <span class="solar-radar-tag" style="top:18px;right:16px;">Physics</span>
+                    <span class="solar-radar-tag" style="bottom:14px;left:18px;">Chemistry</span>
+                    <span class="solar-radar-tag" style="bottom:14px;right:18px;">Biology</span>
+                  </div>
                 </div>
               </div>
 
-              <div class="ed-bento-dock">
-                ${renderFeaturedCourseCard()}
-                <div class="ed-stats-glass">
-                  <div><strong>1,000+</strong><span>Chapter MCQs</span></div>
-                  <div><strong>27+</strong><span>Free PDFs</span></div>
-                  <div><strong>200+</strong><span>Subtopics</span></div>
+              <div class="solar-alt-row flip">
+                <div class="solar-alt-copy">
+                  <span class="solar-alt-kicker">Active Recall Telemetry</span>
+                  <h3>Watch Your Exam Readiness Climb Daily</h3>
+                  <p>Combine 3D Flip Flashcards, 60-second Formula Blitz rounds, and Pomodoro focus sprints to lock in high-weightage board topics before exam week.</p>
+                  <button class="solar-btn-ghost" onclick="switchTab('braingym')">Enter Brain Gym &rarr;</button>
                 </div>
-                <div class="ed-dark-glass" onclick="switchTab('braingym')">
-                  <div class="ed-dark-top">
-                    <div class="ed-dark-badge">&#9889;</div>
-                    <div class="ed-dark-arrow">&#8599;</div>
-                  </div>
-                  <div>
-                    <h4>Bring Your Goals To Life</h4>
-                    <p>Flip 3D flashcards, race the 60s Formula Blitz &amp; track your ${CURRENT_STREAK}-day streak.</p>
+                <div class="solar-alt-visual">
+                  <div class="solar-area-box">
+                    <div class="solar-area-head">
+                      <strong>Weekly Mastery Growth</strong>
+                      <span>+${Math.max(12, stats.pct + 18)}% Score Velocity</span>
+                    </div>
+                    <svg class="solar-area-svg" viewBox="0 0 280 110" preserveAspectRatio="none">
+                      <defs>
+                        <linearGradient id="solarAreaFill" x1="0" y1="0" x2="0" y2="1">
+                          <stop offset="0%" stop-color="#ff5e1a" stop-opacity="0.48"/>
+                          <stop offset="100%" stop-color="#ff5e1a" stop-opacity="0.0"/>
+                        </linearGradient>
+                      </defs>
+                      <path d="M0,92 C35,84 55,66 95,68 C135,70 165,36 205,40 C235,43 255,18 280,12 L280,110 L0,110 Z" fill="url(#solarAreaFill)"/>
+                      <path d="M0,92 C35,84 55,66 95,68 C135,70 165,36 205,40 C235,43 255,18 280,12" fill="none" stroke="#ff7a29" stroke-width="2.6" stroke-linecap="round"/>
+                      <circle class="solar-pulse-dot" cx="272" cy="14" r="5" fill="#ffb07c" stroke="#ff5e1a" stroke-width="2"/>
+                    </svg>
                   </div>
                 </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="section solar-reveal">
+            <div class="section-head">
+              <h2 class="section-title solar-glow-title">&#127891; Free Learning Plans (Zero Paywall)</h2>
+              <span class="section-sub">Always &#8377;0 for Students</span>
+            </div>
+            <div class="solar-tiers-grid">
+              <div class="solar-tier-card">
+                <div>
+                  <div class="solar-price">&#8377;0 <small>/ Forever</small></div>
+                  <h3 style="margin:4px 0 4px;">Foundation (Class 8 &amp; 9)</h3>
+                  <p class="summary-text">Build rock-solid concepts in Maths, Science &amp; Civics.</p>
+                  <ul class="solar-checks">
+                    <li>1.1&ndash;5.8 Structured Notes + TTS</li>
+                    <li>400 Chapter-Wise Exam MCQs</li>
+                    <li>Master Formula Sheet PDFs</li>
+                  </ul>
+                </div>
+                <button class="solar-btn-ghost" style="width:100%;" onclick="setFilterClass('class-8'); switchTab('notes','summaries');">Start Class 8 &amp; 9</button>
+              </div>
+              <div class="solar-tier-card featured">
+                <div>
+                  <div class="solar-price">&#8377;0 <small>/ Board Mastery</small></div>
+                  <h3 style="margin:4px 0 4px;">Class 10 Board Pack</h3>
+                  <p class="summary-text">Complete SSC &amp; CBSE Board preparation with PYQ keys.</p>
+                  <ul class="solar-checks">
+                    <li>Full 11-Page Board Notes &amp; Diagrams</li>
+                    <li>Subject-Wise 8-8-8 PYQ Banks</li>
+                    <li>AI Study Studio + 3D Brain Gym</li>
+                  </ul>
+                </div>
+                <button class="solar-btn-orange" style="width:100%;" onclick="setFilterClass('class-10'); switchTab('notes','summaries');">Open Class 10 Board</button>
+              </div>
+              <div class="solar-tier-card">
+                <div>
+                  <div class="solar-price">&#8377;0 <small>/ Entrance Ready</small></div>
+                  <h3 style="margin:4px 0 4px;">Class 11 &amp; 12 Science</h3>
+                  <p class="summary-text">HSC, CBSE, MHT-CET, JEE &amp; NEET core revision.</p>
+                  <ul class="solar-checks">
+                    <li>Calculus, Matrices, Physics &amp; Chem</li>
+                    <li>400 Entrance-Style MCQs</li>
+                    <li>60-Second Formula Blitz Arena</li>
+                  </ul>
+                </div>
+                <button class="solar-btn-ghost" style="width:100%;" onclick="setFilterClass('class-12'); switchTab('notes','summaries');">Start Class 11 &amp; 12</button>
               </div>
             </div>
           </div>
@@ -2744,23 +3758,35 @@
             <div class="web-photo-grid">
               <div class="web-photo-card" onclick="switchTab('notes','summaries')">
                 <img src="https://images.unsplash.com/photo-1519974719765-e6559eac2575?auto=format&fit=crop&w=700&q=75" alt="Focused student study desk" loading="lazy" onerror="this.style.display='none'" />
+                <span class="web-photo-arrow">&#8599;</span>
                 <div class="web-photo-overlay">
-                  <strong>Focused Self-Study</strong>
-                  <span>Classes 8&ndash;12 Notes &amp; Formulae</span>
+                  <div class="web-photo-caption">
+                    <strong>Focused Self-Study</strong>
+                    <span>Classes 8&ndash;12 Notes &amp; Formulae</span>
+                    <small>Read 1.1&ndash;5.8 summaries with TTS audio.</small>
+                  </div>
                 </div>
               </div>
               <div class="web-photo-card" onclick="switchTab('pyqs')">
                 <img src="https://images.unsplash.com/photo-1528208079124-a2387f039c99?auto=format&fit=crop&w=700&q=75" alt="Digital free library shelves" loading="lazy" onerror="this.style.display='none'" />
+                <span class="web-photo-arrow">&#8599;</span>
                 <div class="web-photo-overlay">
-                  <strong>Zero-Cost Library</strong>
-                  <span>27 Free PDFs &amp; Govt Portals</span>
+                  <div class="web-photo-caption">
+                    <strong>Zero-Cost Library</strong>
+                    <span>27 Free PDFs &amp; Govt Portals</span>
+                    <small>Pinch-to-zoom board PYQs &amp; formula sheets.</small>
+                  </div>
                 </div>
               </div>
               <div class="web-photo-card" onclick="switchTab('braingym')">
                 <img src="https://images.unsplash.com/photo-1643451533573-ee364ba6e330?auto=format&fit=crop&w=700&q=75" alt="Exam preparation books" loading="lazy" onerror="this.style.display='none'" />
+                <span class="web-photo-arrow">&#8599;</span>
                 <div class="web-photo-overlay">
-                  <strong>Exam Mastery</strong>
-                  <span>1,000 MCQs &amp; 3D Flashcards</span>
+                  <div class="web-photo-caption">
+                    <strong>Exam Mastery</strong>
+                    <span>1,000 MCQs &amp; 3D Flashcards</span>
+                    <small>Beat the 60s Formula Blitz &amp; track streaks.</small>
+                  </div>
                 </div>
               </div>
             </div>
@@ -2793,7 +3819,33 @@
                   </div>`;
               }).join('')}
             </div>
+          </div>
+
+          <div class="section solar-reveal">
+            <div class="solar-cta-banner">
+              <div>
+                <span class="solar-badge-pill" style="margin-bottom:8px;display:inline-block;">START NOW &bull; FREE FOREVER</span>
+                <h3>Ready to Master Your Next Exam?</h3>
+                <p>Type any topic or doubt below to jump straight into edubridge AI Tutor, or launch your class pack in one tap.</p>
+                <div class="solar-cta-form">
+                  <input id="bottomCtaTopic" type="text" placeholder="e.g., Ohm's Law, Quadratic Formula, DNA..." onkeydown="if(event.key==='Enter') launchBottomCta()" />
+                  <button class="solar-btn-orange" onclick="launchBottomCta()">Ask AI Tutor &rarr;</button>
+                </div>
+              </div>
+              <div class="solar-cta-preview" aria-hidden="true">
+                <div class="solar-cta-dots"><i></i><i></i><i></i></div>
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+                  <strong style="font-size:0.78rem;color:#fff;">edubridge Cloud</strong>
+                  <span style="font-size:0.65rem;color:#ff7a29;font-weight:800;">LIVE &bull; ${stats.pct}%</span>
+                </div>
+                <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;">
+                  <div style="background:#16161f;border-radius:10px;padding:8px;"><small style="color:#94a3b8;font-size:0.6rem;display:block;">MCQs</small><strong style="color:#fff;font-size:0.9rem;">1,000</strong></div>
+                  <div style="background:#16161f;border-radius:10px;padding:8px;"><small style="color:#94a3b8;font-size:0.6rem;display:block;">Streak</small><strong style="color:#ff7a29;font-size:0.9rem;">${CURRENT_STREAK} Days</strong></div>
+                </div>
+              </div>
+            </div>
           </div>`;
+        requestAnimationFrame(() => { startKnowledgeHelix(); initSolarReveals(); });
       }
 
       // ==================== 2. NOTES TAB (1. Summaries 1.1–5.8 | 2. Formulae + Separate Formula PDFs) ====================
@@ -4510,6 +5562,125 @@ Master Formula: ${mod.formulaSummary}
             </div>
           </div>
         </div>`;
+    }
+
+
+    // ================= 3D ROTATING EDUCATIONAL KNOWLEDGE HELIX (INSPIRED BY VIDEO 1) =================
+    let helixRafId = null;
+    function startKnowledgeHelix() {
+      if (helixRafId) { cancelAnimationFrame(helixRafId); helixRafId = null; }
+      const canvas = document.getElementById('knowledgeHelixCanvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const rect = canvas.getBoundingClientRect();
+      const W = Math.max(260, rect.width || 320);
+      const H = Math.max(200, rect.height || 220);
+      canvas.width = W * dpr;
+      canvas.height = H * dpr;
+      ctx.scale(dpr, dpr);
+
+      const symbols = ['E=mc²', 'π', 'Σ', '∫', 'Δ', 'H₂O', 'Ω', 'θ', 'F=ma', 'AI', '√x', '100%'];
+      const isLite = document.body.classList.contains('lite-mode');
+      let angle = 0;
+
+      function drawFrame() {
+        ctx.clearRect(0, 0, W, H);
+        ctx.save();
+        // Diagonal tilt like video_1.mp4
+        ctx.translate(W * 0.5, H * 0.5);
+        ctx.rotate(-0.32);
+
+        const rungs = 12;
+        const span = Math.min(W, H) * 1.12;
+        const radius = Math.min(W, H) * 0.24;
+        const nodes = [];
+
+        for (let i = 0; i < rungs; i++) {
+          const t = (i / (rungs - 1)) - 0.5;
+          const y = t * span;
+          const phase = angle + i * 0.52;
+          const x1 = Math.cos(phase) * radius;
+          const z1 = Math.sin(phase);
+          const x2 = Math.cos(phase + Math.PI) * radius;
+          const z2 = Math.sin(phase + Math.PI);
+
+          // Connecting knowledge rung
+          ctx.beginPath();
+          ctx.moveTo(x1, y);
+          ctx.lineTo(x2, y);
+          ctx.strokeStyle = `rgba(255, 138, 61, ${0.18 + Math.abs(z1) * 0.25})`;
+          ctx.lineWidth = 1.4;
+          ctx.stroke();
+
+          nodes.push({ x: x1, y, z: z1, color: '#ff5e1a', sym: symbols[i % symbols.length] });
+          nodes.push({ x: x2, y, z: z2, color: '#f8fafc', sym: '' });
+        }
+
+        // Sort back-to-front for true 3D depth
+        nodes.sort((a, b) => a.z - b.z);
+        for (const n of nodes) {
+          const scale = 0.62 + (n.z + 1) * 0.32;
+          const r = (n.sym ? 6.5 : 4.5) * scale;
+          const alpha = 0.32 + (n.z + 1) * 0.34;
+
+          ctx.beginPath();
+          ctx.arc(n.x, n.y, r, 0, Math.PI * 2);
+          ctx.fillStyle = n.color === '#ff5e1a' ? `rgba(255, 94, 26, ${alpha})` : `rgba(248, 250, 252, ${alpha})`;
+          ctx.shadowColor = n.color === '#ff5e1a' ? 'rgba(255, 94, 26, 0.85)' : 'rgba(255, 255, 255, 0.5)';
+          ctx.shadowBlur = 12 * scale;
+          ctx.fill();
+          ctx.shadowBlur = 0;
+
+          if (n.sym && n.z > -0.25) {
+            ctx.font = `800 ${Math.round(9 * scale)}px "Plus Jakarta Sans", sans-serif`;
+            ctx.fillStyle = `rgba(255, 237, 213, ${Math.min(1, alpha + 0.15)})`;
+            ctx.fillText(n.sym, n.x + r + 5, n.y + 3);
+          }
+        }
+        ctx.restore();
+
+        if (!isLite) {
+          angle += 0.022;
+          helixRafId = requestAnimationFrame(drawFrame);
+        }
+      }
+      drawFrame();
+    }
+
+
+    // ================= VIDEO 2 INTERACTIVE HELPERS (SCROLL REVEAL, CURSOR GLOW, BOTTOM CTA) =================
+    function moveSolarGlow(ev, el) {
+      if (!el || document.body.classList.contains('lite-mode')) return;
+      const rect = el.getBoundingClientRect();
+      el.style.setProperty('--gx', (ev.clientX - rect.left).toFixed(0) + 'px');
+      el.style.setProperty('--gy', (ev.clientY - rect.top).toFixed(0) + 'px');
+    }
+
+    function initSolarReveals() {
+      const els = document.querySelectorAll('.solar-reveal');
+      if (!els.length) return;
+      if (document.body.classList.contains('lite-mode') || !('IntersectionObserver' in window)) {
+        els.forEach(el => el.classList.add('is-visible'));
+        return;
+      }
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08 });
+      els.forEach(el => io.observe(el));
+    }
+
+    function launchBottomCta() {
+      const val = (document.getElementById('bottomCtaTopic') && document.getElementById('bottomCtaTopic').value || '').trim();
+      switchTab('tutor');
+      if (val) {
+        setTimeout(() => askDoubtQuick(val), 80);
+      }
     }
 
     function moveLiquidGlow(ev) {
