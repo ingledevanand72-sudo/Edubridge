@@ -4,8 +4,8 @@
   "description": "Free inclusive learning platform for Classes 8 to 12 with NCERT & State Board notes, 1,000 MCQs, formula sheets, PYQs, AI Study Studio, and Brain Gym.",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#070709",
-  "theme_color": "#070709",
+  "background_color": "#edf3f0",
+  "theme_color": "#edf3f0",
   "orientation": "portrait-primary",
   "icons": [
     {

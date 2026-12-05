@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#070709" />
+  <meta name="theme-color" content="#edf3f0" />
   <title>edubridge — Free Inclusive Learning App (Classes 8–12)</title>
   <link rel="manifest" href="manifest.json" />
   <link rel="icon" type="image/png" href="icon-192.png" />
@@ -2765,6 +2765,568 @@
     body.high-contrast .solar-horizon-arc { display: none !important; }
     body.high-contrast .solar-glow-title { background: none !important; -webkit-text-fill-color: #ffeb3b !important; color: #ffeb3b !important; }
 
+
+    /* ================= EDUBRIDGE NEUMORPHISM + GREEN LIGHT THEME (SMOOTH EFFECTS) ================= */
+    :root {
+      --bg: #edf3f0;
+      --neu-surface: #edf3f0;
+      --neu-light: #ffffff;
+      --neu-shadow: #cbd8d2;
+      --neu-out: 8px 8px 18px #cbd8d2, -8px -8px 18px #ffffff;
+      --neu-out-sm: 4px 4px 10px #cbd8d2, -4px -4px 10px #ffffff;
+      --neu-in: inset 4px 4px 9px #cbd8d2, inset -4px -4px 9px #ffffff;
+      --green-main: #10b981;
+      --green-deep: #059669;
+      --green-lime: #84cc16;
+      --green-glow: rgba(16, 185, 129, 0.28);
+      --lime-glow: rgba(163, 230, 53, 0.34);
+      --card: #edf3f0;
+      --dark: #10b981;
+      --dark-soft: #e2ece7;
+      --lime: #84cc16;
+      --lime-dark: #15803d;
+      --indigo: #059669;
+      --teal: #0f766e;
+      --text: #16231e;
+      --muted: #52665e;
+      --border: rgba(255, 255, 255, 0.82);
+      --radius: 22px;
+      --shadow: 8px 8px 18px #cbd8d2, -8px -8px 18px #ffffff;
+      --smooth: cubic-bezier(0.22, 1, 0.36, 1);
+      --base-font: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background:
+        radial-gradient(ellipse 70% 35% at 50% 0%, rgba(16, 185, 129, 0.14), transparent 65%),
+        radial-gradient(circle at 85% 20%, rgba(163, 230, 53, 0.14), transparent 45%),
+        #edf3f0 !important;
+      color: #16231e !important;
+      transition: background 0.4s var(--smooth), color 0.3s ease;
+    }
+    .app-shell { background: transparent !important; }
+
+    /* Smooth global micro-interactions */
+    button, a, .card, .solar-bento-card, .solar-tier-card, .solar-kpi, .eduhub-tile, .pdf-list-row, .module-row {
+      transition: transform 0.32s var(--smooth), box-shadow 0.32s var(--smooth), border-color 0.28s ease, background 0.28s ease, color 0.22s ease !important;
+    }
+
+    @keyframes ebGreenBreathe {
+      0%, 100% { box-shadow: 0 0 18px rgba(16, 185, 129, 0.35), 4px 4px 10px #cbd8d2, -4px -4px 10px #ffffff; }
+      50% { box-shadow: 0 0 30px rgba(132, 204, 22, 0.55), 5px 5px 12px #cbd8d2, -5px -5px 12px #ffffff; }
+    }
+
+    /* Top Neumorphic Header with Subtle Green Light */
+    .hero-header {
+      background: #edf3f0 !important;
+      border: 1.5px solid rgba(255, 255, 255, 0.85) !important;
+      border-radius: 24px !important;
+      box-shadow: var(--neu-out), 0 0 28px rgba(16, 185, 129, 0.08) !important;
+      backdrop-filter: none !important;
+      -webkit-backdrop-filter: none !important;
+    }
+    .brand-icon {
+      background: linear-gradient(135deg, #10b981, #059669) !important;
+      color: #ecfdf5 !important;
+      border: 1.5px solid rgba(163, 230, 53, 0.65) !important;
+      box-shadow: 0 0 16px rgba(16, 185, 129, 0.38), 3px 3px 8px #cbd8d2, -3px -3px 8px #ffffff !important;
+      font-weight: 900 !important;
+      font-family: var(--base-font) !important;
+      font-style: normal !important;
+    }
+    .brand h1 { color: #16231e !important; letter-spacing: 0.4px; }
+    .brand small { color: #52665e !important; }
+
+    .menu-btn, .mic-btn {
+      background: #edf3f0 !important;
+      color: #16231e !important;
+      border: 1px solid rgba(255, 255, 255, 0.85) !important;
+      box-shadow: var(--neu-out-sm) !important;
+    }
+    .menu-btn:hover, .mic-btn:hover { color: #059669 !important; box-shadow: var(--neu-out-sm), 0 0 12px rgba(16, 185, 129, 0.22) !important; }
+    .menu-btn:active, .mic-btn:active { box-shadow: var(--neu-in) !important; transform: scale(0.96); }
+
+    .a11y-btn {
+      background: linear-gradient(135deg, #10b981, #059669) !important;
+      color: #ffffff !important;
+      border: none !important;
+      box-shadow: 4px 4px 10px rgba(16, 185, 129, 0.32), -3px -3px 8px #ffffff !important;
+    }
+    .lang-pill {
+      background: #edf3f0 !important;
+      border: none !important;
+      box-shadow: var(--neu-in) !important;
+      padding: 3px !important;
+    }
+    .lang-btn { color: #52665e !important; }
+    .lang-btn.active {
+      background: linear-gradient(135deg, #10b981, #059669) !important;
+      color: #ffffff !important;
+      box-shadow: 0 2px 8px rgba(16, 185, 129, 0.35) !important;
+    }
+    .search-box input {
+      background: #edf3f0 !important;
+      border: 1px solid rgba(255, 255, 255, 0.72) !important;
+      box-shadow: var(--neu-in) !important;
+      color: #16231e !important;
+    }
+    .search-box input::placeholder { color: #6b7f76 !important; }
+    .search-box input:focus {
+      border-color: #10b981 !important;
+      box-shadow: var(--neu-in), 0 0 0 3px rgba(16, 185, 129, 0.16) !important;
+      background: #f3f8f5 !important;
+    }
+
+    /* Desktop Pill Nav & Left Neumorphic Rail */
+    .desktop-pill-nav {
+      background: #edf3f0 !important;
+      border: 1px solid rgba(255, 255, 255, 0.75) !important;
+      box-shadow: var(--neu-in) !important;
+    }
+    .dp-link { color: #52665e !important; }
+    .dp-link:hover { color: #059669 !important; background: rgba(16, 185, 129, 0.08) !important; }
+    .dp-link.active {
+      background: linear-gradient(135deg, #10b981, #059669) !important;
+      color: #ffffff !important;
+      box-shadow: 0 4px 14px rgba(16, 185, 129, 0.38) !important;
+    }
+    .desktop-glass-rail {
+      background: #edf3f0 !important;
+      border: 1.5px solid rgba(255, 255, 255, 0.85) !important;
+      box-shadow: var(--neu-out) !important;
+      backdrop-filter: none !important;
+    }
+    .rail-btn {
+      color: #52665e !important;
+      background: #edf3f0 !important;
+      box-shadow: var(--neu-out-sm) !important;
+    }
+    .rail-btn:hover { color: #059669 !important; transform: translateY(-2px); }
+    .rail-btn.active {
+      background: linear-gradient(135deg, #10b981, #059669) !important;
+      color: #ffffff !important;
+      box-shadow: 0 0 16px rgba(16, 185, 129, 0.45), 3px 3px 8px #cbd8d2, -3px -3px 8px #ffffff !important;
+    }
+    .rail-sep { background: #cbd8d2 !important; }
+
+    /* ================= HERO + 3D KNOWLEDGE HELIX (NEUMORPHIC + GREEN AMBIENT LIGHT) ================= */
+    .solar-hero {
+      background:
+        radial-gradient(circle at 50% 105%, rgba(16, 185, 129, 0.22), rgba(163, 230, 53, 0.1) 42%, transparent 68%),
+        #edf3f0 !important;
+      border: 1.5px solid rgba(255, 255, 255, 0.88) !important;
+      box-shadow: 10px 10px 24px #cbd8d2, -10px -10px 24px #ffffff, 0 0 36px rgba(16, 185, 129, 0.12) !important;
+    }
+    .solar-badge-row {
+      background: #edf3f0 !important;
+      border: none !important;
+      box-shadow: var(--neu-in) !important;
+      color: #263d34 !important;
+    }
+    .solar-badge-pill {
+      background: linear-gradient(135deg, #10b981, #84cc16) !important;
+      color: #ffffff !important;
+      box-shadow: 0 0 12px rgba(16, 185, 129, 0.4) !important;
+    }
+    .solar-hero h2 { color: #16231e !important; }
+    .solar-hero h2 span {
+      background: linear-gradient(95deg, #047857 0%, #10b981 52%, #65a30d 100%) !important;
+      -webkit-background-clip: text !important;
+      -webkit-text-fill-color: transparent !important;
+    }
+    .solar-hero p { color: #52665e !important; }
+
+    .solar-btn-orange {
+      background: linear-gradient(135deg, #10b981, #059669) !important;
+      color: #ffffff !important;
+      box-shadow: 5px 5px 14px rgba(16, 185, 129, 0.35), -4px -4px 10px #ffffff, 0 0 18px rgba(16, 185, 129, 0.25) !important;
+    }
+    .solar-btn-orange:hover {
+      transform: translateY(-2px);
+      box-shadow: 7px 7px 18px rgba(16, 185, 129, 0.46), -5px -5px 12px #ffffff, 0 0 26px rgba(132, 204, 22, 0.35) !important;
+    }
+    .solar-btn-ghost {
+      background: #edf3f0 !important;
+      color: #16231e !important;
+      border: 1px solid rgba(255, 255, 255, 0.85) !important;
+      box-shadow: var(--neu-out-sm) !important;
+    }
+    .solar-btn-ghost:hover {
+      color: #059669 !important;
+      transform: translateY(-2px);
+      box-shadow: var(--neu-out-sm), 0 0 16px rgba(16, 185, 129, 0.2) !important;
+    }
+    .solar-btn-ghost:active { box-shadow: var(--neu-in) !important; transform: scale(0.97); }
+
+    .helix-stage {
+      background: radial-gradient(circle at 50% 50%, rgba(16, 185, 129, 0.1), #edf3f0 70%);
+      border-radius: 22px;
+      box-shadow: var(--neu-in);
+    }
+    .helix-caption {
+      background: #edf3f0 !important;
+      color: #059669 !important;
+      border: 1px solid rgba(16, 185, 129, 0.28) !important;
+      box-shadow: var(--neu-out-sm), 0 0 10px rgba(16, 185, 129, 0.16) !important;
+    }
+    .solar-horizon-arc {
+      border-top: 2px solid rgba(16, 185, 129, 0.65) !important;
+      background: radial-gradient(ellipse at top, rgba(16, 185, 129, 0.32), rgba(163, 230, 53, 0.14) 45%, transparent 72%) !important;
+      box-shadow: 0 -12px 34px rgba(16, 185, 129, 0.28) !important;
+    }
+
+    /* ================= INFINITE MARQUEE (SOFT GREEN LIGHT DOTS) ================= */
+    .solar-marquee-wrap {
+      background: #edf3f0 !important;
+      border: 1px solid rgba(255, 255, 255, 0.8) !important;
+      box-shadow: var(--neu-in) !important;
+    }
+    .solar-marquee-item {
+      background: #edf3f0 !important;
+      color: #2c4037 !important;
+      border: 1px solid rgba(255, 255, 255, 0.88) !important;
+      box-shadow: var(--neu-out-sm) !important;
+    }
+    .solar-marquee-item i {
+      background: #10b981 !important;
+      box-shadow: 0 0 8px rgba(16, 185, 129, 0.75) !important;
+    }
+    .solar-marquee-item:nth-child(2n) i {
+      background: #84cc16 !important;
+      box-shadow: 0 0 8px rgba(132, 204, 22, 0.75) !important;
+    }
+
+    /* ================= LIVE STUDY DASHBOARD + GREEN SPARKLINES + BAR CHART ================= */
+    .solar-dash-win {
+      background: #edf3f0 !important;
+      border: 1.5px solid rgba(255, 255, 255, 0.85) !important;
+      box-shadow: var(--neu-out) !important;
+    }
+    .solar-kpi {
+      background: #edf3f0 !important;
+      border: 1px solid rgba(255, 255, 255, 0.85) !important;
+      box-shadow: var(--neu-out-sm) !important;
+    }
+    .solar-kpi:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--neu-out-sm), 0 0 18px rgba(16, 185, 129, 0.18) !important;
+    }
+    .solar-kpi small { color: #52665e !important; }
+    .solar-kpi strong { color: #16231e !important; }
+    .solar-kpi span.up { color: #059669 !important; }
+    .solar-kpi .solar-spark polyline { stroke: #10b981 !important; }
+    .solar-kpi:nth-child(even) .solar-spark polyline { stroke: #65a30d !important; }
+
+    .solar-chart-box {
+      background: #edf3f0 !important;
+      border: none !important;
+      box-shadow: var(--neu-in) !important;
+    }
+    .solar-chart-box strong { color: #16231e !important; }
+    .solar-chart-box span { color: #059669 !important; }
+    .solar-bar-fill {
+      background: linear-gradient(180deg, #84cc16 0%, #10b981 55%, #059669 100%) !important;
+      box-shadow: 0 0 14px rgba(16, 185, 129, 0.34), 3px 3px 8px rgba(16, 185, 129, 0.24) !important;
+    }
+    .solar-bar-col span { color: #52665e !important; }
+
+    /* ================= BENTO SPOTLIGHT (GREEN LIGHT BEAM) + RADAR + AREA CHART ================= */
+    .solar-glow-title {
+      background: linear-gradient(95deg, #16231e 12%, #059669 62%, #65a30d 100%) !important;
+      -webkit-background-clip: text !important;
+      -webkit-text-fill-color: transparent !important;
+    }
+    .solar-bento-stage {
+      background: #edf3f0 !important;
+      border: 1.5px solid rgba(255, 255, 255, 0.88) !important;
+      box-shadow: var(--neu-out) !important;
+    }
+    .solar-spotlight-cone {
+      background: conic-gradient(from 152deg at 50% 0%, transparent 0deg, rgba(16, 185, 129, 0.24) 24deg, rgba(163, 230, 53, 0.32) 28deg, rgba(16, 185, 129, 0.24) 32deg, transparent 56deg) !important;
+    }
+    .solar-bento-hub {
+      background: #edf3f0 !important;
+      border: 2px solid #10b981 !important;
+      color: #059669 !important;
+      animation: ebGreenBreathe 4s ease-in-out infinite;
+    }
+    .solar-bento-card {
+      background: #edf3f0 !important;
+      border: 1px solid rgba(255, 255, 255, 0.88) !important;
+      box-shadow: var(--neu-out-sm) !important;
+    }
+    .solar-bento-card::before {
+      background: radial-gradient(170px circle at var(--gx, 50%) var(--gy, 50%), rgba(16, 185, 129, 0.22), rgba(163, 230, 53, 0.1) 45%, transparent 72%) !important;
+    }
+    .solar-bento-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(16, 185, 129, 0.5) !important;
+      box-shadow: var(--neu-out), 0 0 22px rgba(16, 185, 129, 0.18) !important;
+    }
+    .solar-bento-icon {
+      background: #edf3f0 !important;
+      border: none !important;
+      box-shadow: var(--neu-in) !important;
+    }
+    .solar-bento-card strong { color: #16231e !important; }
+    .solar-bento-card span { color: #52665e !important; }
+
+    .solar-alt-row {
+      background: #edf3f0 !important;
+      border: 1.5px solid rgba(255, 255, 255, 0.88) !important;
+      box-shadow: var(--neu-out) !important;
+    }
+    .solar-alt-kicker { color: #059669 !important; }
+    .solar-alt-copy h3 { color: #16231e !important; }
+    .solar-alt-copy p { color: #52665e !important; }
+
+    .solar-radar-box {
+      background: radial-gradient(circle at 50% 50%, rgba(16, 185, 129, 0.14), #edf3f0 70%) !important;
+      border: none !important;
+      box-shadow: var(--neu-in) !important;
+    }
+    .solar-radar-ring { border-color: rgba(16, 185, 129, 0.42) !important; }
+    .solar-radar-core {
+      background: linear-gradient(135deg, #10b981, #84cc16) !important;
+      box-shadow: 0 0 26px rgba(16, 185, 129, 0.55) !important;
+    }
+    .solar-radar-tag {
+      background: #edf3f0 !important;
+      color: #16231e !important;
+      border: 1px solid rgba(16, 185, 129, 0.3) !important;
+      box-shadow: var(--neu-out-sm) !important;
+    }
+
+    .solar-area-box {
+      background: #edf3f0 !important;
+      border: none !important;
+      box-shadow: var(--neu-in) !important;
+    }
+    .solar-area-head strong { color: #16231e !important; }
+    .solar-area-head span {
+      background: rgba(16, 185, 129, 0.14) !important;
+      color: #059669 !important;
+    }
+    #solarAreaFill stop:first-child { stop-color: #10b981; stop-opacity: 0.42; }
+    #solarAreaFill stop:last-child { stop-color: #84cc16; stop-opacity: 0.0; }
+    .solar-area-svg path:nth-of-type(2) { stroke: #10b981 !important; }
+    .solar-pulse-dot { fill: #a3e635 !important; stroke: #059669 !important; }
+
+    /* ================= FREE TIER CARDS (NEUMORPHIC + GREEN GLOW FEATURED) ================= */
+    .solar-tier-card {
+      background: #edf3f0 !important;
+      border: 1px solid rgba(255, 255, 255, 0.88) !important;
+      box-shadow: var(--neu-out) !important;
+    }
+    .solar-tier-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--neu-out), 0 0 24px rgba(16, 185, 129, 0.16) !important;
+    }
+    .solar-tier-card.featured {
+      background: radial-gradient(circle at 50% 0%, rgba(163, 230, 53, 0.18), transparent 55%), #edf3f0 !important;
+      border: 2px solid #10b981 !important;
+      box-shadow: 10px 10px 24px #cbd8d2, -10px -10px 24px #ffffff, 0 0 28px rgba(16, 185, 129, 0.22) !important;
+    }
+    .solar-price { color: #16231e !important; }
+    .solar-price small { color: #059669 !important; }
+    .solar-checks { color: #2c4037 !important; }
+    .solar-checks li::before { color: #10b981 !important; }
+
+    /* ================= BOTTOM CTA SPLIT BANNER (NEUMORPHIC GREEN LIGHT) ================= */
+    .solar-cta-banner {
+      background:
+        radial-gradient(circle at 86% 50%, rgba(16, 185, 129, 0.24), rgba(163, 230, 53, 0.12) 45%, transparent 72%),
+        #edf3f0 !important;
+      border: 1.5px solid rgba(16, 185, 129, 0.42) !important;
+      box-shadow: var(--neu-out), 0 0 32px rgba(16, 185, 129, 0.14) !important;
+    }
+    .solar-cta-banner h3 { color: #16231e !important; }
+    .solar-cta-banner p { color: #52665e !important; }
+    .solar-cta-form input {
+      background: #edf3f0 !important;
+      border: 1px solid rgba(255, 255, 255, 0.85) !important;
+      box-shadow: var(--neu-in) !important;
+      color: #16231e !important;
+    }
+    .solar-cta-preview {
+      background: #edf3f0 !important;
+      border: 1px solid rgba(255, 255, 255, 0.88) !important;
+      box-shadow: var(--neu-out-sm), 0 0 18px rgba(16, 185, 129, 0.16) !important;
+    }
+    .solar-cta-preview strong { color: #16231e !important; }
+    .solar-cta-preview > div:last-child > div {
+      background: #edf3f0 !important;
+      box-shadow: var(--neu-in) !important;
+    }
+    .solar-cta-dots i:nth-child(1) { background: #10b981 !important; }
+    .solar-cta-dots i:nth-child(2) { background: #84cc16 !important; }
+    .solar-cta-dots i:nth-child(3) { background: #0f766e !important; }
+
+    /* ================= HARMONIZE ALL CARDS, MODALS, NAV, HUD & TIMELINE ================= */
+    .card, .pdf-list-row, .module-row, .mcq-arena, .studio-output-card, .footer-legal, .drawer-panel, .modal-sheet,
+    .continue-card, .install-banner, .launch-card, .stats-strip {
+      background: #edf3f0 !important;
+      color: #16231e !important;
+      border: 1px solid rgba(255, 255, 255, 0.85) !important;
+      box-shadow: var(--neu-out-sm) !important;
+    }
+    .card:hover, .continue-card:hover, .launch-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--neu-out), 0 0 18px rgba(16, 185, 129, 0.14) !important;
+    }
+    .continue-title, .install-banner strong, .launch-card strong, .card h3, .section-title, .pdf-list-title { color: #16231e !important; }
+    .continue-meta, .install-banner span, .launch-card span, .summary-text, .section-sub, .pdf-list-meta { color: #52665e !important; }
+    .continue-tag, .stats-strip strong { color: #059669 !important; }
+
+    .sub-pill, .st-chip, .chip, .btn-light, .mini-act, .mcq-opt, .qdot, .studio-act-btn {
+      background: #edf3f0 !important;
+      color: #2c4037 !important;
+      border: 1px solid rgba(255, 255, 255, 0.85) !important;
+      box-shadow: var(--neu-out-sm) !important;
+    }
+    .chip:hover, .btn-light:hover, .mini-act:hover, .mcq-opt:hover {
+      color: #059669 !important;
+      border-color: rgba(16, 185, 129, 0.35) !important;
+    }
+    .chip.active, .btn-dark, .mini-act.dark, .play-pill, .install-btn-sm, .seg-btn.active {
+      background: linear-gradient(135deg, #10b981, #059669) !important;
+      color: #ffffff !important;
+      border: none !important;
+      box-shadow: 4px 4px 10px rgba(16, 185, 129, 0.34), -3px -3px 8px #ffffff !important;
+    }
+    .btn-dark span.hl, .seg-btn.active small { color: #d9f99d !important; }
+    .btn-indigo {
+      background: linear-gradient(135deg, #0f766e, #10b981) !important;
+      color: #ffffff !important;
+      box-shadow: 4px 4px 10px rgba(15, 118, 110, 0.3), -3px -3px 8px #ffffff !important;
+    }
+    .btn-olive {
+      background: #edf3f0 !important;
+      color: #059669 !important;
+      border: 1px solid rgba(16, 185, 129, 0.32) !important;
+      box-shadow: var(--neu-out-sm) !important;
+    }
+    .segment-bar, .gym-tabs {
+      background: #edf3f0 !important;
+      border: none !important;
+      box-shadow: var(--neu-in) !important;
+    }
+    .seg-btn { color: #52665e !important; }
+    .formula-item, .kp-box, .studio-body, .st-eq, .st-ex {
+      background: #edf3f0 !important;
+      color: #16231e !important;
+      border: none !important;
+      box-shadow: var(--neu-in) !important;
+    }
+    .formula-item .fexpr {
+      background: #f6fbf8 !important;
+      color: #047857 !important;
+      border: 1px solid #cde5d8 !important;
+    }
+    .formula-item .fname, .kp-box strong { color: #059669 !important; }
+    .exam-tip-box {
+      background: #ecfdf5 !important;
+      border: 1px solid #6ee7b7 !important;
+      color: #065f46 !important;
+      box-shadow: var(--neu-out-sm) !important;
+    }
+    .form-group input, .form-group select, .chat-input-bar input {
+      background: #edf3f0 !important;
+      color: #16231e !important;
+      border: 1px solid rgba(255, 255, 255, 0.8) !important;
+      box-shadow: var(--neu-in) !important;
+    }
+    .drawer-head {
+      background: linear-gradient(135deg, #065f46, #10b981) !important;
+      color: #ffffff !important;
+    }
+    .drawer-item:hover, .drawer-item.active {
+      background: #edf3f0 !important;
+      color: #059669 !important;
+      box-shadow: var(--neu-in) !important;
+    }
+    .module-row.done {
+      background: #edf3f0 !important;
+      border: 1.5px solid #10b981 !important;
+      box-shadow: var(--neu-out-sm), 0 0 12px rgba(16, 185, 129, 0.16) !important;
+    }
+    .module-row.done .check-circle {
+      background: #10b981 !important;
+      border-color: #10b981 !important;
+      color: #ffffff !important;
+    }
+    .bottom-nav {
+      background: #edf3f0 !important;
+      border: 1.5px solid rgba(255, 255, 255, 0.88) !important;
+      box-shadow: 0 10px 26px rgba(148, 175, 163, 0.45), -4px -4px 12px #ffffff !important;
+    }
+    .nav-btn { color: #52665e !important; }
+    .nav-btn.active {
+      background: linear-gradient(135deg, #10b981, #059669) !important;
+      color: #ffffff !important;
+      box-shadow: 0 4px 12px rgba(16, 185, 129, 0.42) !important;
+    }
+
+    /* Orbital HUD, Pearl Timeline & Studio Horizon in Green Neumorphism */
+    .hud-card, .pearl-timeline, .horizon-hero {
+      background: #edf3f0 !important;
+      color: #16231e !important;
+      border: 1.5px solid rgba(255, 255, 255, 0.88) !important;
+      box-shadow: var(--neu-out) !important;
+    }
+    .hud-tab, .pearl-step {
+      background: #edf3f0 !important;
+      color: #2c4037 !important;
+      border: 1px solid rgba(255, 255, 255, 0.85) !important;
+      box-shadow: var(--neu-out-sm) !important;
+    }
+    .hud-tab.active, .pearl-step.active {
+      background: #edf3f0 !important;
+      border: 1.5px solid #10b981 !important;
+      box-shadow: var(--neu-in), 0 0 14px rgba(16, 185, 129, 0.18) !important;
+      color: #16231e !important;
+    }
+    .hud-tab span.val, .hud-dial-center strong, .pearl-step.active strong { color: #059669 !important; }
+    .pearl-step strong { color: #16231e !important; }
+    .pearl-step span { color: #52665e !important; }
+    .pearl-beam { background: linear-gradient(180deg, #a3e635, #10b981, #0f766e) !important; }
+    .pearl-orb {
+      background: radial-gradient(circle at 35% 30%, #ffffff 0%, #bef264 45%, #10b981 100%) !important;
+      box-shadow: 0 0 18px rgba(16, 185, 129, 0.78) !important;
+    }
+    .horizon-title, .horizon-kicker { color: #16231e !important; }
+    .horizon-hero p { color: #52665e !important; }
+    .horizon-arc {
+      border-top: 2px solid rgba(16, 185, 129, 0.7) !important;
+      background: radial-gradient(ellipse at top, rgba(16, 185, 129, 0.28), rgba(163, 230, 53, 0.14) 45%, transparent 72%) !important;
+      box-shadow: 0 -10px 28px rgba(16, 185, 129, 0.25) !important;
+    }
+    .web-photo-arrow {
+      background: #edf3f0 !important;
+      color: #059669 !important;
+      border: 1px solid rgba(255, 255, 255, 0.9) !important;
+    }
+    .web-photo-card:hover .web-photo-arrow {
+      background: #10b981 !important;
+      color: #ffffff !important;
+    }
+    .web-photo-caption {
+      background: rgba(237, 243, 240, 0.9) !important;
+      color: #16231e !important;
+      border: 1px solid rgba(255, 255, 255, 0.92) !important;
+    }
+    .web-photo-caption strong { color: #16231e !important; }
+    .web-photo-caption span { color: #059669 !important; }
+    .web-photo-caption small { color: #52665e !important; }
+    .eduhub-tile.t-green { background: linear-gradient(135deg, #10b981, #059669) !important; box-shadow: 5px 5px 14px rgba(16,185,129,0.28), -4px -4px 10px #ffffff !important; }
+    .eduhub-tile.t-blue  { background: linear-gradient(135deg, #0d9488, #0f766e) !important; box-shadow: 5px 5px 14px rgba(15,118,110,0.28), -4px -4px 10px #ffffff !important; }
+    .eduhub-tile.t-amber { background: linear-gradient(135deg, #65a30d, #4d7c0f) !important; box-shadow: 5px 5px 14px rgba(101,163,13,0.28), -4px -4px 10px #ffffff !important; }
+    .eduhub-tile.t-red   { background: linear-gradient(135deg, #047857, #065f46) !important; box-shadow: 5px 5px 14px rgba(6,95,70,0.28), -4px -4px 10px #ffffff !important; }
+
+    /* Respect 2G Lite & High Contrast */
+    body.lite-mode .solar-bento-hub { animation: none !important; }
   </style>
 </head>
 <body>
@@ -5605,36 +6167,39 @@ Master Formula: ${mod.formulaSummary}
           const x2 = Math.cos(phase + Math.PI) * radius;
           const z2 = Math.sin(phase + Math.PI);
 
-          // Connecting knowledge rung
+          // Connecting knowledge rung (Google soft slate)
+          const gPalette = ['16,185,129', '132,204,22', '5,150,105', '20,184,166'];
+          const c1 = gPalette[i % 4];
+          const c2 = gPalette[(i + 2) % 4];
           ctx.beginPath();
           ctx.moveTo(x1, y);
           ctx.lineTo(x2, y);
-          ctx.strokeStyle = `rgba(255, 138, 61, ${0.18 + Math.abs(z1) * 0.25})`;
-          ctx.lineWidth = 1.4;
+          ctx.strokeStyle = `rgba(95, 99, 104, ${0.18 + Math.abs(z1) * 0.24})`;
+          ctx.lineWidth = 1.5;
           ctx.stroke();
 
-          nodes.push({ x: x1, y, z: z1, color: '#ff5e1a', sym: symbols[i % symbols.length] });
-          nodes.push({ x: x2, y, z: z2, color: '#f8fafc', sym: '' });
+          nodes.push({ x: x1, y, z: z1, rgb: c1, sym: symbols[i % symbols.length] });
+          nodes.push({ x: x2, y, z: z2, rgb: c2, sym: '' });
         }
 
         // Sort back-to-front for true 3D depth
         nodes.sort((a, b) => a.z - b.z);
         for (const n of nodes) {
           const scale = 0.62 + (n.z + 1) * 0.32;
-          const r = (n.sym ? 6.5 : 4.5) * scale;
-          const alpha = 0.32 + (n.z + 1) * 0.34;
+          const r = (n.sym ? 6.8 : 4.8) * scale;
+          const alpha = 0.45 + (n.z + 1) * 0.27;
 
           ctx.beginPath();
           ctx.arc(n.x, n.y, r, 0, Math.PI * 2);
-          ctx.fillStyle = n.color === '#ff5e1a' ? `rgba(255, 94, 26, ${alpha})` : `rgba(248, 250, 252, ${alpha})`;
-          ctx.shadowColor = n.color === '#ff5e1a' ? 'rgba(255, 94, 26, 0.85)' : 'rgba(255, 255, 255, 0.5)';
-          ctx.shadowBlur = 12 * scale;
+          ctx.fillStyle = `rgba(${n.rgb}, ${alpha})`;
+          ctx.shadowColor = `rgba(${n.rgb}, 0.45)`;
+          ctx.shadowBlur = 10 * scale;
           ctx.fill();
           ctx.shadowBlur = 0;
 
           if (n.sym && n.z > -0.25) {
             ctx.font = `800 ${Math.round(9 * scale)}px "Plus Jakarta Sans", sans-serif`;
-            ctx.fillStyle = `rgba(255, 237, 213, ${Math.min(1, alpha + 0.15)})`;
+            ctx.fillStyle = `rgba(32, 33, 36, ${Math.min(1, alpha + 0.12)})`;
             ctx.fillText(n.sym, n.x + r + 5, n.y + 3);
           }
         }
