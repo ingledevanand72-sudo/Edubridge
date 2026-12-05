@@ -605,6 +605,236 @@
       }
     }
 
+
+    /* ================= COOL WEBSITE ANIMATIONS & MICRO-INTERACTIONS ================= */
+    @keyframes ebFadeUp {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes ebFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    @keyframes ebGradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+    @keyframes ebPulseGlow {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(79, 70, 229, 0.35); }
+      50% { box-shadow: 0 0 0 10px rgba(79, 70, 229, 0); }
+    }
+    .hero-header {
+      background: linear-gradient(135deg, #ede9fe, #dbeafe, #e0f2fe, #f5f3ff);
+      background-size: 240% 240%;
+      animation: ebGradientShift 12s ease infinite;
+    }
+    .section {
+      animation: ebFadeUp 0.38s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+    .card, .eduhub-tile, .continue-card, .progress-card, .pdf-list-row {
+      transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+    .card:hover, .continue-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 26px rgba(17, 24, 39, 0.09);
+    }
+    .eduhub-tile:hover {
+      transform: translateY(-4px) scale(1.015);
+      box-shadow: 0 12px 24px rgba(17, 24, 39, 0.16);
+    }
+    .eduhub-tile:active, .btn-dark:active, .btn-indigo:active, .btn-olive:active, .btn-light:active {
+      transform: scale(0.96);
+    }
+    .brand-icon {
+      animation: ebFloat 4s ease-in-out infinite;
+    }
+    .pulse-cta {
+      animation: ebPulseGlow 2.4s infinite;
+    }
+
+    /* Quick Launch Feature Strip on Home */
+    .feature-launch-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .launch-card {
+      border: 1px solid rgba(79, 70, 229, 0.18);
+      border-radius: 18px;
+      padding: 13px 13px;
+      background: linear-gradient(135deg, #ffffff 0%, #f5f3ff 100%);
+      text-align: left;
+      cursor: pointer;
+      box-shadow: var(--shadow);
+      transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s ease;
+    }
+    .launch-card.gym {
+      border-color: rgba(16, 185, 129, 0.25);
+      background: linear-gradient(135deg, #ffffff 0%, #ecfdf5 100%);
+    }
+    .launch-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 24px rgba(79, 70, 229, 0.12);
+    }
+    .launch-card strong { display: block; font-size: 0.9rem; color: var(--text); margin-bottom: 2px; }
+    .launch-card span { font-size: 0.72rem; color: var(--muted); font-weight: 600; }
+
+    /* ================= AI STUDY STUDIO ================= */
+    .studio-output-card {
+      background: var(--card);
+      border: 1.5px solid #c7d2fe;
+      border-radius: 20px;
+      padding: 16px;
+      box-shadow: 0 10px 28px rgba(79, 70, 229, 0.08);
+      animation: ebFadeUp 0.35s ease both;
+      margin-top: 12px;
+    }
+    .studio-badges {
+      display: flex;
+      gap: 7px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+    .studio-badge-green {
+      background: #dcfce7;
+      color: #166534;
+      border: 1px solid #86efac;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.7rem;
+      font-weight: 800;
+    }
+    .studio-badge-model {
+      background: #f1f5f9;
+      color: #334155;
+      border: 1px solid #cbd5e1;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.7rem;
+      font-weight: 700;
+    }
+    .studio-actions {
+      display: flex;
+      gap: 7px;
+      flex-wrap: wrap;
+      margin: 10px 0 12px;
+    }
+    .studio-act-btn {
+      border: 1px solid var(--border);
+      background: #f8fafc;
+      color: var(--text);
+      border-radius: 11px;
+      padding: 8px 12px;
+      font-size: 0.76rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+    .studio-act-btn.primary {
+      background: #4338ca;
+      color: #ffffff;
+      border-color: #4338ca;
+    }
+    .studio-act-btn:active { transform: scale(0.95); }
+    .studio-body {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 14px;
+      font-size: 0.85rem;
+      line-height: 1.65;
+      color: var(--text);
+    }
+
+    /* ================= BRAIN GYM (3D FLIP FLASHCARDS, FORMULA BLITZ, POMODORO) ================= */
+    .gym-tabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      background: #e5e7eb;
+      padding: 4px;
+      border-radius: 15px;
+      gap: 4px;
+      margin-bottom: 12px;
+    }
+    .flip-scene {
+      perspective: 1000px;
+      width: 100%;
+      height: 230px;
+      cursor: pointer;
+      margin: 10px 0 14px;
+    }
+    .flip-card {
+      width: 100%;
+      height: 100%;
+      position: relative;
+      transform-style: preserve-3d;
+      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .flip-card.flipped {
+      transform: rotateY(180deg);
+    }
+    .flip-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      border-radius: 20px;
+      padding: 20px 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      box-shadow: 0 10px 26px rgba(17, 24, 39, 0.08);
+    }
+    .flip-front {
+      background: linear-gradient(145deg, #111318, #1e293b);
+      color: #ffffff;
+      border: 1px solid rgba(163, 230, 53, 0.35);
+    }
+    .flip-back {
+      background: linear-gradient(145deg, #ffffff, #eef2ff);
+      color: #111827;
+      border: 2px solid #6366f1;
+      transform: rotateY(180deg);
+      overflow-y: auto;
+    }
+    .pomo-ring {
+      width: 164px;
+      height: 164px;
+      margin: 10px auto 14px;
+      position: relative;
+    }
+    .pomo-time {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      font-weight: 900;
+      color: var(--text);
+    }
+    .pomo-time small { font-size: 0.72rem; color: var(--muted); font-weight: 700; }
+
+    /* Respect 2G Lite Mode & Reduced Motion */
+    body.lite-mode *, body.lite-mode .hero-header, body.lite-mode .brand-icon, body.lite-mode .pulse-cta {
+      animation: none !important;
+      transition: none !important;
+      transform: none !important;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
   </style>
 </head>
 <body>
@@ -638,6 +868,8 @@
       <button class="drawer-item" onclick="navFromDrawer('notes','formulae')"><span>&#9889;</span> <span data-i18n="drawerFormula">Formula Sheet PDFs</span></button>
       <button class="drawer-item" onclick="navFromDrawer('pyqs')"><span>&#128221;</span> <span data-i18n="drawerPyqs">Subject PYQ PDFs (8-8-8)</span></button>
       <button class="drawer-item" onclick="navFromDrawer('mcq')"><span>&#127919;</span> <span data-i18n="drawerMcq">40-MCQ Practice Tests (1,000 Qs)</span></button>
+      <button class="drawer-item" onclick="navFromDrawer('studio')"><span>&#10024;</span> <span>AI Study Studio (Generate)</span></button>
+      <button class="drawer-item" onclick="navFromDrawer('braingym')"><span>&#9889;</span> <span>Brain Gym (Flashcards &amp; Blitz)</span></button>
       <div class="drawer-sep"></div>
       <button class="drawer-item" onclick="navFromDrawer('videos')"><span>&#9654;&#65039;</span> <span data-i18n="drawerVideos">YouTube Reference Videos</span></button>
       <button class="drawer-item" onclick="navFromDrawer('tutor')"><span>&#129302;</span> <span data-i18n="drawerTutor">AI Doubt Solver (Offline + Live)</span></button>
@@ -1277,6 +1509,23 @@
           </div>
 
           <div class="section">
+            <div class="section-head">
+              <h2 class="section-title">&#10024; Interactive Study Lab</h2>
+              <span class="section-sub">New AI &amp; Brain Tools</span>
+            </div>
+            <div class="feature-launch-grid">
+              <button class="launch-card" onclick="switchTab('studio')">
+                <strong>&#10024; AI Study Studio</strong>
+                <span>Generate Revision Sheets, Viva Q&amp;A &amp; Audio</span>
+              </button>
+              <button class="launch-card gym" onclick="switchTab('braingym')">
+                <strong>&#9889; Brain Gym</strong>
+                <span>3D Flashcards, 60s Formula Blitz &amp; Pomodoro</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="section">
             <div class="continue-card" onclick="openPdfViewer('${lastDocType}', '${lastId}', ${lastPage})">
               <div>
                 <div class="continue-tag">&#9654; ${t('continueRead')}</div>
@@ -1625,6 +1874,200 @@
                   <div style="font-size:0.8rem;color:var(--muted);">${g.def}</div>
                 </div>`).join('')}
             </div>
+          </div>`;
+      }
+
+      // ==================== 8B. AI STUDY STUDIO (GENERATE + READ ALOUD + COPY + FOCUS READER + SAVE) ====================
+      else if (currentTab === 'studio') {
+        const savedReports = getSavedReports();
+        const selCls = CATALOG.find(c => c.id === studioClassId) || CATALOG[2];
+        const selMod = selCls.modules.find(m => m.id === studioModId) || selCls.modules[0];
+        studioModId = selMod.id;
+
+        container.innerHTML = `
+          <div class="section">
+            <div class="section-head">
+              <h2 class="section-title">&#10024; AI Study Studio</h2>
+              <span class="section-sub">Instant Custom Guides</span>
+            </div>
+            <div class="card">
+              <div class="form-group">
+                <label>1. Choose Class</label>
+                <select onchange="studioClassId=this.value; studioModId=null; renderCurrentTab();">
+                  ${CATALOG.map(c => `<option value="${c.id}" ${c.id===selCls.id?'selected':''}>Class ${c.classNum} — ${c.title}</option>`).join('')}
+                </select>
+              </div>
+              <div class="form-group">
+                <label>2. Choose Chapter / Topic</label>
+                <select onchange="studioModId=this.value;">
+                  ${selCls.modules.map(m => `<option value="${m.id}" ${m.id===selMod.id?'selected':''}>Ch ${m.num}: ${m.title} (${m.subject})</option>`).join('')}
+                </select>
+              </div>
+              <div class="form-group">
+                <label>3. Choose Output Format</label>
+                <select id="studioFormatSel" onchange="studioFormat=this.value;">
+                  <option value="revision" ${studioFormat==='revision'?'selected':''}>5-Minute Smart Revision Sheet</option>
+                  <option value="viva" ${studioFormat==='viva'?'selected':''}>Viva &amp; Oral Exam Q&amp;A (With Answers)</option>
+                  <option value="formulas" ${studioFormat==='formulas'?'selected':''}>Formula, Units &amp; Exam-Tricks Cheat Sheet</option>
+                  <option value="quiz" ${studioFormat==='quiz'?'selected':''}>Rapid 5-Question Practice Quiz</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>Optional Custom Focus (e.g., "Explain simply for beginners")</label>
+                <input id="studioCustomPrompt" type="text" placeholder="Optional: add a focus or leave blank..." />
+              </div>
+              <div class="btn-row">
+                <button class="btn-indigo pulse-cta" onclick="generateStudioContent()">&#10024; Generate Content</button>
+                <button class="btn-light" onclick="clearStudioContent()">&#128465; Clear</button>
+              </div>
+            </div>
+
+            ${studioOutput ? `
+              <div class="studio-output-card">
+                <div class="studio-badges">
+                  <span class="studio-badge-green">&#10024; ${studioOutput.sourceLabel}</span>
+                  <span class="studio-badge-model">${studioOutput.engineBadge}</span>
+                </div>
+                <h3 style="margin:4px 0 8px;font-size:1.05rem;">${studioOutput.title}</h3>
+                <div class="studio-actions">
+                  <button class="studio-act-btn primary" onclick="speakText(studioOutput.plainText)">&#128266; Read Aloud</button>
+                  <button class="studio-act-btn" id="studioCopyBtn" onclick="copyStudioOutput()">&#128203; Copy</button>
+                  <button class="studio-act-btn" onclick="openStudioFocusReader()">&#128214; Open in Read</button>
+                  <button class="studio-act-btn" onclick="saveStudioReport()">&#128190; Save Report</button>
+                  <button class="studio-act-btn" onclick="stopTts()">&#9209; Stop Audio</button>
+                </div>
+                <div class="studio-body">${studioOutput.html}</div>
+              </div>` : ''}
+
+            ${savedReports.length ? `
+              <div class="section-head" style="margin-top:16px;">
+                <h3 class="section-title">&#128193; Saved Study Reports (${savedReports.length})</h3>
+              </div>
+              <div class="cards-grid">
+                ${savedReports.map((r, i) => `
+                  <div class="card">
+                    <div class="badges-line">
+                      <span class="badge" style="background:#eef2ff;color:#3730a3;">${r.date}</span>
+                      <button class="mini-act" onclick="deleteSavedReport(${i})">Delete</button>
+                    </div>
+                    <h3 style="font-size:0.9rem;">${r.title}</h3>
+                    <div class="btn-row">
+                      <button class="btn-dark" onclick="loadSavedReport(${i})">Open Report</button>
+                      <button class="btn-light" onclick="downloadReportTxt(${i})">&#8681; .TXT</button>
+                    </div>
+                  </div>`).join('')}
+              </div>` : ''}
+          </div>`;
+      }
+
+      // ==================== 8C. BRAIN GYM (3D FLIP FLASHCARDS + 60s FORMULA BLITZ + POMODORO) ====================
+      else if (currentTab === 'braingym') {
+        const selCls = CATALOG.find(c => c.id === gymClassId) || CATALOG[2];
+        const allCards = selCls.modules.flatMap(m => m.subtopics.map(s => ({ ...s, modTitle: m.title, subject: m.subject })));
+        if (gymCardIdx >= allCards.length) gymCardIdx = 0;
+        const curCard = allCards[gymCardIdx];
+        const bestBlitz = parseInt(localStorage.getItem('eb_blitz_best') || '0', 10);
+        const pomoSessions = parseInt(localStorage.getItem('eb_pomo_count') || '0', 10);
+
+        let gymBody = '';
+        if (gymMode === 'flashcards') {
+          gymBody = `
+            <div class="card">
+              <div class="badges-line">
+                <span class="badge" style="background:${selCls.accent};color:${selCls.accentText};">Class ${selCls.classNum} &bull; Card ${gymCardIdx + 1} / ${allCards.length}</span>
+                <span class="sub-pill">${curCard.subject}</span>
+              </div>
+              <div class="flip-scene" onclick="flipGymCard()">
+                <div class="flip-card ${gymCardFlipped ? 'flipped' : ''}" id="gymFlipCard">
+                  <div class="flip-face flip-front">
+                    <span class="stat-chip lime" style="margin-bottom:10px;">${curCard.code} &bull; ${curCard.modTitle}</span>
+                    <div style="font-size:1.1rem;font-weight:900;line-height:1.35;">${curCard.title}</div>
+                    <div style="font-size:0.74rem;color:#9ca3af;margin-top:14px;">&#128070; Tap card to flip &amp; reveal answer</div>
+                  </div>
+                  <div class="flip-face flip-back">
+                    <div style="font-size:0.84rem;font-weight:700;margin-bottom:8px;">${curCard.definition}</div>
+                    <div style="background:#eef2ff;border-left:3px solid #4f46e5;padding:6px 10px;border-radius:8px;font-size:0.8rem;font-weight:800;width:100%;margin-bottom:6px;">${curCard.formula}</div>
+                    <div style="font-size:0.76rem;color:#475569;"><strong>Example:</strong> ${curCard.example}</div>
+                  </div>
+                </div>
+              </div>
+              <div class="btn-row-3">
+                <button class="btn-light" onclick="gymCardIdx=(gymCardIdx-1+${allCards.length})%${allCards.length}; gymCardFlipped=false; renderCurrentTab();">&larr; Prev</button>
+                <button class="btn-dark" onclick="speakText('${curCard.title.replace(/'/g,'')}. ${curCard.definition.replace(/<[^>]+>/g,'').replace(/'/g,'')}')">&#128266; Speak</button>
+                <button class="btn-indigo" onclick="gymCardIdx=(gymCardIdx+1)%${allCards.length}; gymCardFlipped=false; renderCurrentTab();">Next &rarr;</button>
+              </div>
+            </div>`;
+        } else if (gymMode === 'blitz') {
+          if (!blitzState || !blitzState.running) {
+            gymBody = `
+              <div class="card" style="text-align:center;padding:24px 16px;">
+                <div style="font-size:2.4rem;margin-bottom:6px;">&#9889;</div>
+                <h3 style="font-size:1.1rem;margin-bottom:6px;">60-Second Formula &amp; Concept Blitz</h3>
+                <p class="summary-text">Match as many Class ${selCls.classNum} formulas and rules to their topics as you can in 60 seconds. Build combos for bonus points!</p>
+                <div style="margin:12px 0;">
+                  <span class="badge" style="background:#fef3c7;color:#92400e;font-size:0.8rem;padding:6px 14px;">&#127942; Personal Best: ${bestBlitz} pts</span>
+                </div>
+                ${blitzState && blitzState.finished ? `<div class="exam-tip-box" style="margin-bottom:12px;"><strong>Last Run:</strong> ${blitzState.score} points (${blitzState.correct} correct answers)!</div>` : ''}
+                <button class="btn-indigo pulse-cta" style="width:100%;max-width:280px;" onclick="startFormulaBlitz()">&#9654; Start 60s Blitz</button>
+              </div>`;
+          } else {
+            const qObj = blitzState.currentQ;
+            gymBody = `
+              <div class="card">
+                <div class="badges-line">
+                  <span class="badge" style="background:#fee2e2;color:#b91c1c;font-size:0.82rem;">&#9201; ${blitzState.timeLeft}s</span>
+                  <span class="badge" style="background:#dcfce7;color:#166534;font-size:0.82rem;">Score: ${blitzState.score}</span>
+                  <span class="sub-pill">&#128293; ${blitzState.combo}x Combo</span>
+                </div>
+                <div style="font-size:0.74rem;color:var(--muted);margin-bottom:6px;font-weight:700;">Which topic matches this formula / rule?</div>
+                <div style="background:#111318;color:#a3e635;padding:14px;border-radius:14px;font-family:Georgia,serif;font-size:0.95rem;font-weight:800;text-align:center;margin-bottom:12px;">${qObj.prompt}</div>
+                <div>
+                  ${qObj.options.map((opt, idx) => `<button class="mcq-opt" onclick="answerFormulaBlitz(${idx})">${opt}</button>`).join('')}
+                </div>
+                <button class="btn-light" style="width:100%;margin-top:6px;" onclick="stopFormulaBlitz()">Quit Round</button>
+              </div>`;
+          }
+        } else {
+          const mins = String(Math.floor(pomoLeft / 60)).padStart(2, '0');
+          const secs = String(pomoLeft % 60).padStart(2, '0');
+          const totalSecs = pomoIsBreak ? 300 : 1500;
+          const dashOff = 440 - (440 * (totalSecs - pomoLeft) / totalSecs);
+          gymBody = `
+            <div class="card" style="text-align:center;">
+              <span class="badge" style="background:${pomoIsBreak?'#dcfce7':'#eef2ff'};color:${pomoIsBreak?'#166534':'#3730a3'};">${pomoIsBreak ? '&#9749; 5-Min Recharge Break' : '&#127919; 25-Min Deep Focus Sprint'}</span>
+              <div class="pomo-ring">
+                <svg width="164" height="164" viewBox="0 0 164 164">
+                  <circle cx="82" cy="82" r="70" fill="none" stroke="#e5e7eb" stroke-width="10"/>
+                  <circle cx="82" cy="82" r="70" fill="none" stroke="${pomoIsBreak ? '#16a34a' : '#4f46e5'}" stroke-width="10"
+                    stroke-linecap="round" stroke-dasharray="440" stroke-dashoffset="${dashOff}" transform="rotate(-90 82 82)"/>
+                </svg>
+                <div class="pomo-time">${mins}:${secs}<small>${pomoRunning ? 'Focusing...' : 'Ready'}</small></div>
+              </div>
+              <div class="btn-row-3">
+                <button class="btn-indigo" onclick="togglePomodoro()">${pomoRunning ? '&#9208; Pause' : '&#9654; Start'}</button>
+                <button class="btn-light" onclick="resetPomodoro(false)">25m Study</button>
+                <button class="btn-light" onclick="resetPomodoro(true)">5m Break</button>
+              </div>
+              <div style="margin-top:12px;font-size:0.78rem;color:var(--muted);font-weight:700;">&#127942; Completed Focus Sprints: <strong>${pomoSessions}</strong></div>
+            </div>`;
+        }
+
+        container.innerHTML = `
+          <div class="section">
+            <div class="section-head">
+              <h2 class="section-title">&#9889; Brain Gym</h2>
+              <span class="section-sub">Active Recall &amp; Focus</span>
+            </div>
+            <div class="gym-tabs">
+              <button class="seg-btn ${gymMode==='flashcards'?'active':''}" onclick="gymMode='flashcards'; renderCurrentTab();">&#127183; 3D Cards</button>
+              <button class="seg-btn ${gymMode==='blitz'?'active':''}" onclick="gymMode='blitz'; renderCurrentTab();">&#9889; 60s Blitz</button>
+              <button class="seg-btn ${gymMode==='pomodoro'?'active':''}" onclick="gymMode='pomodoro'; renderCurrentTab();">&#9201; Focus Timer</button>
+            </div>
+            ${gymMode !== 'pomodoro' ? `
+              <div class="chips-row" style="margin-bottom:8px;">
+                ${CATALOG.map(c => `<button class="chip ${gymClassId===c.id?'active':''}" onclick="gymClassId='${c.id}'; gymCardIdx=0; gymCardFlipped=false; stopFormulaBlitz(); renderCurrentTab();">Class ${c.classNum}</button>`).join('')}
+              </div>` : ''}
+            ${gymBody}
           </div>`;
       }
 
@@ -2453,6 +2896,289 @@
       if (!confirm('Reset all completed modules, MCQ scores, and bookmarks?')) return;
       localStorage.removeItem('eb_done_mods'); localStorage.removeItem('eb_bookmarks'); localStorage.removeItem('eb_mcq_scores');
       syncUserUi(); renderCurrentTab();
+    }
+
+    // ================= AI STUDY STUDIO ENGINE (OFFLINE + GEMINI LIVE) =================
+    let studioClassId = 'class-10';
+    let studioModId = null;
+    let studioFormat = 'revision';
+    let studioOutput = null;
+
+    function getSavedReports() { try { return JSON.parse(localStorage.getItem('eb_saved_reports') || '[]'); } catch { return []; } }
+    function saveReportsList(arr) { localStorage.setItem('eb_saved_reports', JSON.stringify(arr)); }
+
+    function buildOfflineStudioPack(cls, mod, fmt) {
+      let title = '', htmlOut = '', plain = '';
+      if (fmt === 'viva') {
+        title = `Viva & Oral Exam Q&A: ${mod.title} (Class ${cls.classNum})`;
+        htmlOut = `<p style="margin-top:0;"><strong>Quick Viva Prep for ${mod.subject}:</strong> Practice speaking these 5 answers aloud.</p>` +
+          mod.subtopics.slice(0, 5).map((s, i) => `
+            <div style="margin-bottom:10px;padding-bottom:8px;border-bottom:1px solid #e2e8f0;">
+              <div style="font-weight:800;color:#312e81;">Q${i+1}. What is ${s.title}?</div>
+              <div><strong>Ans:</strong> ${s.definition} <em>(${s.formula})</em></div>
+            </div>`).join('') +
+          `<div class="exam-tip-box"><strong>Examiner Tip:</strong> ${mod.examTip}</div>`;
+        plain = `${title}
+
+` + mod.subtopics.slice(0, 5).map((s, i) => `Q${i+1}. What is ${s.title}?
+Ans: ${s.definition} (${s.formula})`).join('
+
+');
+      } else if (fmt === 'formulas') {
+        title = `Formula & Exam-Tricks Sheet: ${mod.title} (Class ${cls.classNum})`;
+        htmlOut = mod.subtopics.map(s => `
+          <div style="margin-bottom:8px;background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:8px 10px;">
+            <div style="font-size:0.74rem;font-weight:800;color:#4338ca;">${s.code} ${s.title}</div>
+            <div style="font-family:Georgia,serif;font-weight:700;margin:3px 0;">${s.formula}</div>
+            <div style="font-size:0.76rem;color:#475569;">Use: ${s.example}</div>
+          </div>`).join('') +
+          `<div class="exam-tip-box"><strong>High-Score Alert:</strong> ${mod.examTip}</div>`;
+        plain = `${title}
+
+` + mod.subtopics.map(s => `${s.code} ${s.title}: ${s.formula} | Example: ${s.example}`).join('
+');
+      } else if (fmt === 'quiz') {
+        title = `Rapid 5-Question Warmup Quiz: ${mod.title}`;
+        htmlOut = `<p style="margin-top:0;">Try answering each question before checking the key below!</p><ol style="padding-left:18px;">` +
+          mod.subtopics.slice(0, 5).map(s => `<li style="margin-bottom:7px;">State the rule/formula and one example for <strong>${s.title}</strong>.</li>`).join('') +
+          `</ol><div class="kp-box"><strong>Quick Answer Key</strong><ul>` +
+          mod.subtopics.slice(0, 5).map((s, i) => `<li><strong>#${i+1}:</strong> ${s.formula} — ${s.example}</li>`).join('') +
+          `</ul></div>`;
+        plain = `${title}
+
+` + mod.subtopics.slice(0, 5).map((s, i) => `${i+1}. ${s.title} -> ${s.formula} (${s.example})`).join('
+');
+      } else {
+        title = `5-Minute Smart Revision: ${mod.title} (Class ${cls.classNum})`;
+        htmlOut = `<p style="margin-top:0;"><strong>Master Formula:</strong> <code>${mod.formulaSummary}</code></p>` +
+          mod.subtopics.map(s => `<div style="margin-bottom:8px;"><strong>${s.code} ${s.title}:</strong> ${s.definition}</div>`).join('') +
+          `<div class="exam-tip-box"><strong>Exam Tip:</strong> ${mod.examTip}</div>`;
+        plain = `${title}
+Master Formula: ${mod.formulaSummary}
+
+` + mod.subtopics.map(s => `${s.code} ${s.title}: ${s.definition}`).join('
+');
+      }
+      return { title, html: htmlOut, plainText: plain.replace(/<[^>]+>/g, ''), sourceLabel: 'Written by edubridge Studio', engineBadge: 'Instant Offline Engine' };
+    }
+
+    async function generateStudioContent() {
+      const cls = CATALOG.find(c => c.id === studioClassId) || CATALOG[2];
+      const mod = cls.modules.find(m => m.id === studioModId) || cls.modules[0];
+      const fmt = (document.getElementById('studioFormatSel') && document.getElementById('studioFormatSel').value) || studioFormat;
+      const custom = (document.getElementById('studioCustomPrompt') && document.getElementById('studioCustomPrompt').value || '').trim();
+      studioFormat = fmt;
+
+      const offlinePack = buildOfflineStudioPack(cls, mod, fmt);
+      const key = localStorage.getItem('eb_gemini_key') || '';
+      if (key && navigator.onLine) {
+        studioOutput = { ...offlinePack, html: '<div style="padding:18px;text-align:center;">&#10024; Generating custom guide with Gemini AI...</div>', sourceLabel: 'Written by Gemini', engineBadge: 'gemini-2.0-flash' };
+        renderCurrentTab();
+        try {
+          const prompt = `Create a concise, friendly ${fmt} study guide for Indian Class ${cls.classNum} ${mod.subject} chapter "${mod.title}". ${custom ? 'Extra instruction: ' + custom : ''} Keep it crisp with bullet points and formulas.`;
+          const resp = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${encodeURIComponent(key)}`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }] })
+          });
+          const data = await resp.json();
+          const ans = data && data.candidates && data.candidates[0] && data.candidates[0].content.parts[0].text;
+          if (ans) {
+            studioOutput = {
+              title: offlinePack.title,
+              html: ans.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>').replace(/
+/g, '<br/>'),
+              plainText: ans,
+              sourceLabel: 'Written by Gemini',
+              engineBadge: 'gemini-2.0-flash'
+            };
+          } else { studioOutput = offlinePack; }
+        } catch { studioOutput = offlinePack; }
+      } else {
+        studioOutput = offlinePack;
+      }
+      renderCurrentTab();
+    }
+
+    function clearStudioContent() {
+      stopTts();
+      studioOutput = null;
+      renderCurrentTab();
+    }
+
+    async function copyStudioOutput() {
+      if (!studioOutput) return;
+      try {
+        await navigator.clipboard.writeText(studioOutput.plainText);
+        const btn = document.getElementById('studioCopyBtn');
+        if (btn) { btn.innerHTML = '&#9989; Copied!'; setTimeout(() => { btn.innerHTML = '&#128203; Copy'; }, 1600); }
+      } catch { alert('Copy failed on this browser.'); }
+    }
+
+    function openStudioFocusReader() {
+      if (!studioOutput) return;
+      document.getElementById('noteSheet').innerHTML = `
+        <div class="modal-head">
+          <div><span class="badge" style="background:#dcfce7;color:#166534;">FOCUS READER</span><h3 style="margin:4px 0 0;font-size:1rem;">${studioOutput.title}</h3></div>
+          <button class="chip" onclick="stopTts(); closeModal('noteModal');">&times; Close</button>
+        </div>
+        <div class="tts-bar">
+          <button class="tts-btn tts-play" onclick="speakText(studioOutput.plainText)">&#128266; Read Aloud</button>
+          <button class="tts-btn tts-pause" onclick="pauseTts()">&#9208; Pause/Resume</button>
+          <button class="tts-btn tts-stop" onclick="stopTts()">&#9209; Stop</button>
+        </div>
+        <div class="modal-body" style="font-family:Georgia,serif;font-size:0.95rem;line-height:1.75;">${studioOutput.html}</div>`;
+      document.getElementById('noteModal').classList.add('open');
+    }
+
+    function saveStudioReport() {
+      if (!studioOutput) return;
+      const list = getSavedReports();
+      list.unshift({
+        title: studioOutput.title,
+        html: studioOutput.html,
+        plainText: studioOutput.plainText,
+        date: new Date().toLocaleDateString('en-IN', { day: 'numeric', month: 'short' })
+      });
+      saveReportsList(list.slice(0, 15));
+      launchConfetti();
+      renderCurrentTab();
+    }
+    function loadSavedReport(i) {
+      const r = getSavedReports()[i];
+      if (!r) return;
+      studioOutput = { title: r.title, html: r.html, plainText: r.plainText, sourceLabel: 'Saved Study Report', engineBadge: r.date };
+      renderCurrentTab();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+    function deleteSavedReport(i) {
+      const list = getSavedReports(); list.splice(i, 1); saveReportsList(list); renderCurrentTab();
+    }
+    function downloadReportTxt(i) {
+      const r = getSavedReports()[i];
+      if (!r) return;
+      const blob = new Blob([r.title + '
+
+' + r.plainText], { type: 'text/plain;charset=utf-8' });
+      const a = document.createElement('a'); a.href = URL.createObjectURL(blob);
+      a.download = r.title.replace(/[^a-z0-9]+/gi, '-').toLowerCase() + '.txt'; a.click();
+    }
+
+    // ================= BRAIN GYM ENGINE (3D FLASHCARDS, 60s BLITZ, POMODORO, CONFETTI) =================
+    let gymMode = 'flashcards';
+    let gymClassId = 'class-10';
+    let gymCardIdx = 0;
+    let gymCardFlipped = false;
+    let blitzState = null;
+    let blitzTimer = null;
+
+    let pomoLeft = 1500;
+    let pomoRunning = false;
+    let pomoIsBreak = false;
+    let pomoInterval = null;
+
+    function flipGymCard() {
+      gymCardFlipped = !gymCardFlipped;
+      const el = document.getElementById('gymFlipCard');
+      if (el) el.classList.toggle('flipped', gymCardFlipped);
+    }
+
+    function makeBlitzQuestion(cls) {
+      const pool = cls.modules.flatMap(m => m.subtopics.map(s => ({ prompt: s.formula || s.definition, title: `${s.title} (${m.subject})` })));
+      const target = pool[Math.floor(Math.random() * pool.length)];
+      const distractors = pool.filter(x => x.title !== target.title).sort(() => Math.random() - 0.5).slice(0, 3);
+      const allOpts = [target, ...distractors].sort(() => Math.random() - 0.5);
+      return { prompt: target.prompt, options: allOpts.map(o => o.title), ansIdx: allOpts.findIndex(o => o.title === target.title) };
+    }
+
+    function startFormulaBlitz() {
+      stopFormulaBlitz();
+      const cls = CATALOG.find(c => c.id === gymClassId) || CATALOG[2];
+      blitzState = { running: true, finished: false, timeLeft: 60, score: 0, combo: 0, correct: 0, currentQ: makeBlitzQuestion(cls) };
+      renderCurrentTab();
+      blitzTimer = setInterval(() => {
+        if (!blitzState || !blitzState.running) return;
+        blitzState.timeLeft--;
+        if (blitzState.timeLeft <= 0) {
+          blitzState.running = false;
+          blitzState.finished = true;
+          clearInterval(blitzTimer);
+          const prevBest = parseInt(localStorage.getItem('eb_blitz_best') || '0', 10);
+          if (blitzState.score > prevBest) {
+            localStorage.setItem('eb_blitz_best', String(blitzState.score));
+            launchConfetti();
+          }
+        }
+        if (currentTab === 'braingym' && gymMode === 'blitz') renderCurrentTab();
+      }, 1000);
+    }
+
+    function answerFormulaBlitz(idx) {
+      if (!blitzState || !blitzState.running) return;
+      const cls = CATALOG.find(c => c.id === gymClassId) || CATALOG[2];
+      if (idx === blitzState.currentQ.ansIdx) {
+        blitzState.combo++;
+        blitzState.correct++;
+        blitzState.score += 10 + (blitzState.combo * 2);
+      } else {
+        blitzState.combo = 0;
+      }
+      blitzState.currentQ = makeBlitzQuestion(cls);
+      renderCurrentTab();
+    }
+
+    function stopFormulaBlitz() {
+      if (blitzTimer) clearInterval(blitzTimer);
+      if (blitzState) blitzState.running = false;
+    }
+
+    function togglePomodoro() {
+      if (pomoRunning) {
+        clearInterval(pomoInterval);
+        pomoRunning = false;
+      } else {
+        pomoRunning = true;
+        pomoInterval = setInterval(() => {
+          pomoLeft--;
+          if (pomoLeft <= 0) {
+            clearInterval(pomoInterval);
+            pomoRunning = false;
+            if (!pomoIsBreak) {
+              const prev = parseInt(localStorage.getItem('eb_pomo_count') || '0', 10);
+              localStorage.setItem('eb_pomo_count', String(prev + 1));
+              launchConfetti();
+              speakText('Focus sprint complete! Great job, take a 5 minute break.');
+            }
+            pomoIsBreak = !pomoIsBreak;
+            pomoLeft = pomoIsBreak ? 300 : 1500;
+          }
+          if (currentTab === 'braingym' && gymMode === 'pomodoro') renderCurrentTab();
+        }, 1000);
+      }
+      renderCurrentTab();
+    }
+
+    function resetPomodoro(isBreak) {
+      clearInterval(pomoInterval);
+      pomoRunning = false;
+      pomoIsBreak = isBreak;
+      pomoLeft = isBreak ? 300 : 1500;
+      renderCurrentTab();
+    }
+
+    function launchConfetti() {
+      if (document.body.classList.contains('lite-mode')) return;
+      const colors = ['#a3e635', '#4f46e5', '#f59e0b', '#ec4899', '#06b6d4'];
+      for (let i = 0; i < 28; i++) {
+        const d = document.createElement('div');
+        d.style.cssText = `position:fixed;top:-10px;left:${Math.random()*100}vw;width:9px;height:9px;border-radius:2px;background:${colors[i%colors.length]};z-index:999;pointer-events:none;transition:transform 1.3s ease-out, opacity 1.3s ease-out;`;
+        document.body.appendChild(d);
+        requestAnimationFrame(() => {
+          d.style.transform = `translate(${(Math.random()-0.5)*160}px, ${70+Math.random()*30}vh) rotate(${Math.random()*540}deg)`;
+          d.style.opacity = '0';
+        });
+        setTimeout(() => d.remove(), 1400);
+      }
     }
 
     if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
