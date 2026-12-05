@@ -2921,9 +2921,7 @@
         plain = `${title}
 
 ` + mod.subtopics.slice(0, 5).map((s, i) => `Q${i+1}. What is ${s.title}?
-Ans: ${s.definition} (${s.formula})`).join('
-
-');
+Ans: ${s.definition} (${s.formula})`).join('\n\n');
       } else if (fmt === 'formulas') {
         title = `Formula & Exam-Tricks Sheet: ${mod.title} (Class ${cls.classNum})`;
         htmlOut = mod.subtopics.map(s => `
@@ -2935,8 +2933,7 @@ Ans: ${s.definition} (${s.formula})`).join('
           `<div class="exam-tip-box"><strong>High-Score Alert:</strong> ${mod.examTip}</div>`;
         plain = `${title}
 
-` + mod.subtopics.map(s => `${s.code} ${s.title}: ${s.formula} | Example: ${s.example}`).join('
-');
+` + mod.subtopics.map(s => `${s.code} ${s.title}: ${s.formula} | Example: ${s.example}`).join('\n');
       } else if (fmt === 'quiz') {
         title = `Rapid 5-Question Warmup Quiz: ${mod.title}`;
         htmlOut = `<p style="margin-top:0;">Try answering each question before checking the key below!</p><ol style="padding-left:18px;">` +
@@ -2946,8 +2943,7 @@ Ans: ${s.definition} (${s.formula})`).join('
           `</ul></div>`;
         plain = `${title}
 
-` + mod.subtopics.slice(0, 5).map((s, i) => `${i+1}. ${s.title} -> ${s.formula} (${s.example})`).join('
-');
+` + mod.subtopics.slice(0, 5).map((s, i) => `${i+1}. ${s.title} -> ${s.formula} (${s.example})`).join('\n');
       } else {
         title = `5-Minute Smart Revision: ${mod.title} (Class ${cls.classNum})`;
         htmlOut = `<p style="margin-top:0;"><strong>Master Formula:</strong> <code>${mod.formulaSummary}</code></p>` +
@@ -2956,8 +2952,7 @@ Ans: ${s.definition} (${s.formula})`).join('
         plain = `${title}
 Master Formula: ${mod.formulaSummary}
 
-` + mod.subtopics.map(s => `${s.code} ${s.title}: ${s.definition}`).join('
-');
+` + mod.subtopics.map(s => `${s.code} ${s.title}: ${s.definition}`).join('\n');
       }
       return { title, html: htmlOut, plainText: plain.replace(/<[^>]+>/g, ''), sourceLabel: 'Written by edubridge Studio', engineBadge: 'Instant Offline Engine' };
     }
@@ -2986,8 +2981,7 @@ Master Formula: ${mod.formulaSummary}
           if (ans) {
             studioOutput = {
               title: offlinePack.title,
-              html: ans.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>').replace(/
-/g, '<br/>'),
+              html: ans.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>').replace(/\n/g, '<br/>'),
               plainText: ans,
               sourceLabel: 'Written by Gemini',
               engineBadge: 'gemini-2.0-flash'
@@ -3057,9 +3051,7 @@ Master Formula: ${mod.formulaSummary}
     function downloadReportTxt(i) {
       const r = getSavedReports()[i];
       if (!r) return;
-      const blob = new Blob([r.title + '
-
-' + r.plainText], { type: 'text/plain;charset=utf-8' });
+      const blob = new Blob([r.title + '\n\n' + r.plainText], { type: 'text/plain;charset=utf-8' });
       const a = document.createElement('a'); a.href = URL.createObjectURL(blob);
       a.download = r.title.replace(/[^a-z0-9]+/gi, '-').toLowerCase() + '.txt'; a.click();
     }
