@@ -8,6 +8,9 @@
   <link rel="manifest" href="manifest.json" />
   <link rel="icon" type="image/png" href="icon-192.png" />
   <link rel="apple-touch-icon" href="icon-192.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
   <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
   <style>
     :root {
@@ -1373,6 +1376,564 @@
       animation: none !important;
     }
 
+
+    /* ================= EDITORIAL GLASSMORPHIC TEMPLATE (MOBILE & DESKTOP) ================= */
+    :root {
+      --bg: #efeae2;
+      --card: rgba(255, 253, 249, 0.86);
+      --dark: #1d1c1a;
+      --dark-soft: #2b2926;
+      --lime: #d8c3a5;
+      --lime-dark: #6b4f35;
+      --indigo: #7c5636;
+      --teal: #5a4634;
+      --text: #1c1a17;
+      --muted: #665f56;
+      --border: rgba(28, 26, 23, 0.1);
+      --radius: 22px;
+      --shadow: 0 10px 30px rgba(28, 26, 23, 0.065);
+      --base-font: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --serif-font: "Playfair Display", Georgia, "Times New Roman", serif;
+    }
+    body {
+      background:
+        radial-gradient(circle at 12% 10%, rgba(255, 252, 245, 0.85), transparent 45%),
+        radial-gradient(circle at 88% 15%, rgba(214, 195, 168, 0.35), transparent 50%),
+        linear-gradient(160deg, #f3efe8 0%, #e9e3d8 100%);
+      background-attachment: fixed;
+    }
+
+    /* Floating Top Glass Header */
+    .hero-header {
+      background: rgba(255, 253, 249, 0.72) !important;
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.78);
+      border-radius: 24px;
+      margin: 10px 12px 6px;
+      padding: 12px 14px;
+      box-shadow: 0 10px 30px rgba(28, 26, 23, 0.06);
+      animation: none !important;
+    }
+    .brand-icon {
+      background: #1d1c1a;
+      color: #f6efe4;
+      font-family: var(--serif-font);
+      font-style: italic;
+      font-size: 16px;
+      border-radius: 12px;
+    }
+    .brand h1 {
+      font-weight: 800;
+      letter-spacing: 1.6px;
+      text-transform: uppercase;
+      font-size: 0.92rem;
+    }
+    .menu-btn, .mic-btn {
+      background: rgba(255, 255, 255, 0.88);
+      border: 1px solid rgba(28, 26, 23, 0.1);
+      border-radius: 999px;
+    }
+    .a11y-btn {
+      background: #1d1c1a;
+      color: #f6efe4;
+      border-radius: 999px;
+    }
+    .lang-pill {
+      background: rgba(255, 255, 255, 0.82);
+      border: 1px solid rgba(28, 26, 23, 0.1);
+    }
+    .lang-btn.active {
+      background: #1d1c1a;
+      color: #f6efe4;
+    }
+    .search-box input {
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.88);
+      border: 1px solid rgba(28, 26, 23, 0.1);
+    }
+
+    /* Desktop Centered Pill Nav inside Top Bar */
+    .desktop-pill-nav {
+      display: none;
+      align-items: center;
+      gap: 4px;
+      background: rgba(255, 255, 255, 0.78);
+      border: 1px solid rgba(255, 255, 255, 0.9);
+      padding: 5px;
+      border-radius: 999px;
+      box-shadow: 0 6px 20px rgba(28, 26, 23, 0.05);
+    }
+    .dp-link {
+      border: none;
+      background: transparent;
+      color: #4b463f;
+      padding: 8px 15px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+    .dp-link:hover { color: #1d1c1a; background: rgba(28, 26, 23, 0.05); }
+    .dp-link.active {
+      background: #1d1c1a;
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(28, 26, 23, 0.22);
+    }
+
+    /* Desktop Floating Left Glass Icon Rail (Like 29959.jpg) */
+    .desktop-glass-rail {
+      display: none;
+    }
+
+    /* Full-Bleed Editorial Hero Stage (Template 29959.jpg) */
+    .ed-hero-stage {
+      position: relative;
+      border-radius: 28px;
+      overflow: hidden;
+      padding: 22px 18px 18px;
+      background:
+        radial-gradient(circle at 82% 24%, rgba(255, 248, 236, 0.92), transparent 52%),
+        radial-gradient(circle at 15% 80%, rgba(164, 126, 86, 0.28), transparent 55%),
+        linear-gradient(135deg, #f6f2eb 0%, #e5dcd0 48%, #c9bca9 100%);
+      border: 1px solid rgba(255, 255, 255, 0.78);
+      box-shadow: 0 20px 48px rgba(28, 26, 23, 0.12);
+      isolation: isolate;
+      margin-bottom: 6px;
+    }
+    .ed-hero-bg-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.34;
+      mix-blend-mode: multiply;
+      pointer-events: none;
+      z-index: 0;
+      transition: transform 0.8s ease;
+    }
+    .ed-hero-stage:hover .ed-hero-bg-img {
+      transform: scale(1.03);
+    }
+    .ed-hero-sheen {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(320px circle at var(--lx, 75%) var(--ly, 35%), rgba(255, 250, 240, 0.55), transparent 65%),
+        linear-gradient(180deg, rgba(246, 242, 235, 0.82) 0%, rgba(246, 242, 235, 0.35) 52%, rgba(28, 26, 23, 0.22) 100%);
+      pointer-events: none;
+      z-index: 1;
+    }
+    .ed-hero-top {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .ed-eyebrow {
+      font-size: 0.64rem;
+      font-weight: 800;
+      letter-spacing: 2.2px;
+      text-transform: uppercase;
+      color: #6b5b49;
+      margin-bottom: 8px;
+    }
+    .ed-headline {
+      font-family: var(--serif-font);
+      font-size: 2.15rem;
+      line-height: 1.08;
+      font-weight: 500;
+      color: #1c1a17;
+      margin: 0 0 10px;
+      letter-spacing: -0.5px;
+    }
+    .ed-headline span.accent {
+      color: #8c6239;
+      font-style: italic;
+    }
+    .ed-sub {
+      font-size: 0.8rem;
+      color: #464038;
+      max-width: 340px;
+      margin: 0 0 16px;
+      line-height: 1.5;
+    }
+    .ed-cta-bar {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .ed-pill-dark {
+      background: #1d1c1a;
+      color: #ffffff;
+      border: none;
+      border-radius: 999px;
+      padding: 10px 18px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 8px 20px rgba(28, 26, 23, 0.2);
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+    .ed-pill-dark:hover { transform: translateY(-2px); background: #2f2d29; }
+    .ed-pill-play {
+      background: rgba(255, 255, 255, 0.75);
+      backdrop-filter: blur(10px);
+      color: #1c1a17;
+      border: 1px solid rgba(28, 26, 23, 0.14);
+      border-radius: 999px;
+      padding: 7px 14px 7px 8px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+    .ed-pill-play:hover { transform: translateY(-2px); background: #ffffff; }
+    .ed-play-circle {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: #1d1c1a;
+      color: #ffffff;
+      display: grid;
+      place-items: center;
+      font-size: 10px;
+    }
+    .ed-side-tags {
+      display: none;
+      text-align: right;
+      font-size: 0.64rem;
+      font-weight: 800;
+      letter-spacing: 1.4px;
+      line-height: 1.7;
+      color: #5b5247;
+      border-left: 1px solid rgba(28, 26, 23, 0.18);
+      padding-left: 12px;
+      text-transform: uppercase;
+    }
+
+    /* Bottom 3-Card Bento Dock inside the Hero (Featured Carousel + Stats Glass + Dark Vision Card) */
+    .ed-bento-dock {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    .ed-featured-card {
+      background: rgba(255, 253, 249, 0.82);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(255, 255, 255, 0.9);
+      border-radius: 22px;
+      padding: 12px;
+      display: grid;
+      grid-template-columns: 92px 1fr;
+      gap: 12px;
+      align-items: center;
+      box-shadow: 0 12px 28px rgba(28, 26, 23, 0.08);
+    }
+    .ed-feat-thumb {
+      width: 92px;
+      height: 98px;
+      border-radius: 16px;
+      background: linear-gradient(145deg, #2b2620, #7c5636);
+      color: #f6efe4;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 9px;
+      position: relative;
+      overflow: hidden;
+    }
+    .ed-feat-thumb img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.48;
+    }
+    .ed-feat-thumb span {
+      position: relative;
+      z-index: 1;
+      font-size: 0.56rem;
+      font-weight: 800;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      background: rgba(28, 26, 23, 0.65);
+      padding: 2px 6px;
+      border-radius: 999px;
+      align-self: flex-start;
+    }
+    .ed-feat-thumb strong {
+      position: relative;
+      z-index: 1;
+      font-family: var(--serif-font);
+      font-size: 1.15rem;
+      line-height: 1;
+    }
+    .ed-feat-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.68rem;
+      color: #7c5636;
+      font-weight: 800;
+      margin-bottom: 3px;
+    }
+    .ed-feat-title {
+      font-family: var(--serif-font);
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: #1c1a17;
+      margin: 0 0 4px;
+    }
+    .ed-feat-desc {
+      font-size: 0.72rem;
+      color: #5b5349;
+      margin: 0 0 8px;
+      line-height: 1.38;
+    }
+    .ed-feat-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .ed-feat-arrows {
+      display: flex;
+      gap: 5px;
+    }
+    .ed-arrow-btn {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      border: 1px solid rgba(28, 26, 23, 0.16);
+      background: #ffffff;
+      color: #1c1a17;
+      font-size: 13px;
+      font-weight: 800;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+    }
+    .ed-arrow-btn.dark {
+      background: #1d1c1a;
+      color: #ffffff;
+      border-color: #1d1c1a;
+    }
+
+    .ed-stats-glass {
+      background: rgba(255, 253, 249, 0.76);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(255, 255, 255, 0.85);
+      border-radius: 22px;
+      padding: 14px 12px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      align-items: center;
+      text-align: center;
+    }
+    .ed-stats-glass strong {
+      display: block;
+      font-family: var(--serif-font);
+      font-size: 1.25rem;
+      color: #1c1a17;
+      line-height: 1.1;
+    }
+    .ed-stats-glass span {
+      font-size: 0.66rem;
+      color: #5b5349;
+      font-weight: 700;
+    }
+
+    .ed-dark-glass {
+      background: rgba(29, 28, 26, 0.86);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 22px;
+      padding: 14px 15px;
+      color: #f6efe4;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      cursor: pointer;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+    .ed-dark-glass:hover { transform: translateY(-3px); background: rgba(29, 28, 26, 0.94); }
+    .ed-dark-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+    .ed-dark-badge {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #d8c3a5, #8c6239);
+      color: #1d1c1a;
+      font-weight: 900;
+      font-size: 14px;
+      display: grid;
+      place-items: center;
+    }
+    .ed-dark-arrow {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: #ffffff;
+      color: #1d1c1a;
+      display: grid;
+      place-items: center;
+      font-weight: 900;
+      font-size: 14px;
+    }
+    .ed-dark-glass h4 {
+      font-family: var(--serif-font);
+      margin: 0 0 3px;
+      font-size: 1.02rem;
+      font-weight: 600;
+      color: #ffffff;
+    }
+    .ed-dark-glass p {
+      margin: 0;
+      font-size: 0.71rem;
+      color: #cfc6b8;
+      line-height: 1.4;
+    }
+
+    /* Harmonize Cards, Tiles & Bottom Nav with Editorial Glass Palette */
+    .card {
+      background: rgba(255, 253, 249, 0.84);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.85);
+    }
+    .btn-dark { background: #1d1c1a; color: #f6efe4; }
+    .btn-dark span.hl { color: #d8c3a5; }
+    .btn-indigo { background: #7c5636; color: #ffffff; }
+    .btn-olive { background: #4a5743; color: #ffffff; }
+    .bottom-nav {
+      background: rgba(29, 28, 26, 0.92);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+    .nav-btn.active {
+      background: #f3ede2;
+      color: #1d1c1a;
+    }
+    .install-banner {
+      background: rgba(255, 253, 249, 0.82);
+      border: 1px solid rgba(124, 86, 54, 0.25);
+    }
+    .install-banner strong { color: #1c1a17; }
+    .install-banner span { color: #665f56; }
+    .install-btn-sm { background: #1d1c1a; color: #f6efe4; border-radius: 999px; }
+
+    /* ================= DESKTOP LAYOUT (>= 860px) MATCHING 29959.JPG ================= */
+    @media (min-width: 860px) {
+      body {
+        padding-left: 96px !important;
+        padding-bottom: 40px;
+      }
+      .app-shell {
+        max-width: 1220px;
+        padding: 16px 28px 28px;
+      }
+      /* Hide bulky 270px sidebar on desktop; show sleek floating glass icon rail like 29959.jpg */
+      .drawer-panel {
+        transform: translateX(-105%) !important;
+      }
+      .drawer-panel.open {
+        transform: translateX(0) !important;
+      }
+      .drawer-overlay.open {
+        display: block !important;
+      }
+      .desktop-pill-nav {
+        display: flex;
+      }
+      .desktop-glass-rail {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        position: fixed;
+        left: 20px;
+        top: 50%;
+        transform: translateY(-50%);
+        z-index: 60;
+        background: rgba(255, 253, 249, 0.72);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+        border: 1px solid rgba(255, 255, 255, 0.88);
+        border-radius: 999px;
+        padding: 12px 9px;
+        box-shadow: 0 16px 36px rgba(28, 26, 23, 0.1);
+      }
+      .rail-btn {
+        width: 42px;
+        height: 42px;
+        border-radius: 50%;
+        border: none;
+        background: transparent;
+        color: #4b463f;
+        font-size: 17px;
+        cursor: pointer;
+        display: grid;
+        place-items: center;
+        transition: all 0.2s ease;
+        position: relative;
+      }
+      .rail-btn:hover { background: rgba(28, 26, 23, 0.08); color: #1d1c1a; transform: scale(1.06); }
+      .rail-btn.active { background: #1d1c1a; color: #f6efe4; box-shadow: 0 6px 14px rgba(28, 26, 23, 0.25); }
+      .rail-sep { width: 24px; height: 1px; background: rgba(28, 26, 23, 0.12); margin: 2px 0; }
+      .ed-hero-stage {
+        padding: 36px 34px 28px;
+      }
+      .ed-headline {
+        font-size: 3.35rem;
+      }
+      .ed-side-tags {
+        display: block;
+      }
+      .ed-bento-dock {
+        grid-template-columns: 1.45fr 1.1fr 0.85fr;
+        gap: 14px;
+        margin-top: 26px;
+      }
+    }
+
+    /* High Contrast & 2G Lite Mode Overrides */
+    body.high-contrast .ed-hero-stage, body.high-contrast .ed-featured-card,
+    body.high-contrast .ed-stats-glass, body.high-contrast .ed-dark-glass,
+    body.high-contrast .desktop-glass-rail, body.high-contrast .desktop-pill-nav {
+      background: #000 !important;
+      color: #fff !important;
+      border: 2px solid #ffeb3b !important;
+    }
+    body.high-contrast .ed-headline, body.high-contrast .ed-headline span.accent,
+    body.high-contrast .ed-feat-title, body.high-contrast .ed-stats-glass strong {
+      color: #ffeb3b !important;
+    }
+    body.high-contrast .ed-hero-bg-img, body.high-contrast .ed-hero-sheen { display: none !important; }
+
   </style>
 </head>
 <body>
@@ -1419,6 +1980,20 @@
       <button class="drawer-item" onclick="closeDrawer(); openLegalModal();"><span>&#9878;&#65039;</span> <span>Copyright &amp; Fair-Use Disclaimer</span></button>
     </div>
   </aside>
+  <!-- FLOATING DESKTOP LEFT GLASS ICON RAIL (TEMPLATE 29959.JPG) -->
+  <aside class="desktop-glass-rail" aria-label="Quick Desktop Navigation">
+    <button class="rail-btn active" data-rail="home" onclick="switchTab('home')" title="Home Dashboard">&#127968;</button>
+    <button class="rail-btn" data-rail="notes" onclick="switchTab('notes','summaries')" title="Study Notes (1.1–5.8)">&#128214;</button>
+    <button class="rail-btn" data-rail="pyqs" onclick="switchTab('pyqs')" title="Subject PYQ PDFs">&#128221;</button>
+    <button class="rail-btn" data-rail="mcq" onclick="switchTab('mcq')" title="40-MCQ Practice Tests">&#127919;</button>
+    <button class="rail-btn" data-rail="studio" onclick="switchTab('studio')" title="AI Study Studio">&#10024;</button>
+    <button class="rail-btn" data-rail="braingym" onclick="switchTab('braingym')" title="Brain Gym">&#9889;</button>
+    <button class="rail-btn" data-rail="tutor" onclick="switchTab('tutor')" title="AI Doubt Solver">&#129302;</button>
+    <div class="rail-sep"></div>
+    <button class="rail-btn" onclick="openDrawer()" title="More: Videos, Govt Portals, Glossary">&#9776;</button>
+    <button class="rail-btn" onclick="triggerInstallApp()" title="Install App">&#128242;</button>
+  </aside>
+
 
   <div class="app-shell">
     <div id="mainView">
@@ -1434,6 +2009,14 @@
               </div>
             </div>
           </div>
+          <nav class="desktop-pill-nav" aria-label="Desktop Navigation">
+            <button class="dp-link active" data-dp="home" onclick="switchTab('home')">Home</button>
+            <button class="dp-link" data-dp="notes" onclick="switchTab('notes','summaries')">Notes</button>
+            <button class="dp-link" data-dp="pyqs" onclick="switchTab('pyqs')">PYQs</button>
+            <button class="dp-link" data-dp="mcq" onclick="switchTab('mcq')">40 MCQs</button>
+            <button class="dp-link" data-dp="studio" onclick="switchTab('studio')">AI Studio</button>
+            <button class="dp-link" data-dp="braingym" onclick="switchTab('braingym')">Brain Gym</button>
+          </nav>
           <div class="right-tools">
             <button class="a11y-btn" onclick="openA11yModal()" title="Divyangjan Accessibility & 2G Lite Mode" aria-label="Accessibility settings">&#9855;</button>
             <div class="lang-pill">
@@ -1959,6 +2542,8 @@
       document.getElementById('detailView').classList.add('hidden');
       document.getElementById('mainView').classList.remove('hidden');
       document.querySelectorAll('.nav-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === tab));
+      document.querySelectorAll('.dp-link').forEach(b => b.classList.toggle('active', b.dataset.dp === tab));
+      document.querySelectorAll('.rail-btn[data-rail]').forEach(b => b.classList.toggle('active', b.dataset.rail === tab));
       renderCurrentTab();
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
@@ -2003,36 +2588,44 @@
 
         container.innerHTML = `
           <div class="section">
-            <div class="liquid-hero" id="liquidHero" onmousemove="moveLiquidGlow(event)" ontouchmove="moveLiquidGlow(event)" onclick="pulseLiquidHero(this)">
-              <div class="liquid-hero-grid">
+            <div class="ed-hero-stage" id="liquidHero" onmousemove="moveLiquidGlow(event)" ontouchmove="moveLiquidGlow(event)">
+              ${canShowWebPhotos() ? `<img class="ed-hero-bg-img" src="https://images.unsplash.com/photo-1519974719765-e6559eac2575?auto=format&fit=crop&w=1400&q=75" alt="" aria-hidden="true" onerror="this.style.display='none'" />` : ''}
+              <div class="ed-hero-sheen" aria-hidden="true"></div>
+              <div class="ed-hero-top">
                 <div>
-                  <div class="liquid-pill"><span class="liquid-dot"></span> Liquid Knowledge Engine</div>
-                  <h2>Learn Without Limits.</h2>
-                  <p>Classes 8&ndash;12 notes, 1,000 MCQs, AI Studio &amp; Brain Gym &mdash; synced live to cloud &amp; 100% free.</p>
-                  <div class="liquid-cta-row">
-                    <button class="liquid-btn lime" onclick="event.stopPropagation(); switchTab('studio');">&#10024; AI Studio</button>
-                    <button class="liquid-btn" onclick="event.stopPropagation(); switchTab('braingym');">&#9889; Brain Gym</button>
+                  <div class="ed-eyebrow">NCERT &mdash; STATE BOARD &mdash; CLASSES 8 TO 12</div>
+                  <h2 class="ed-headline">Learning<br/>That <span class="accent">Inspires</span></h2>
+                  <p class="ed-sub">Free, inclusive study notes, 1,000 chapter MCQs, AI Study Studio &amp; Brain Gym crafted for every Indian student.</p>
+                  <div class="ed-cta-bar">
+                    <button class="ed-pill-dark" onclick="switchTab('notes','summaries')">Explore Notes <span>&rarr;</span></button>
+                    <button class="ed-pill-play" onclick="switchTab('studio')"><span class="ed-play-circle">&#9654;</span> AI Study Studio</button>
                   </div>
                 </div>
-                <div class="liquid-orb-stage" aria-hidden="true">
-                  <div class="liquid-ring r2"></div>
-                  <div class="liquid-ring"></div>
-                  <div class="liquid-blob b1"></div>
-                  <div class="liquid-blob b2"></div>
-                  <div class="liquid-core-badge">eb</div>
+                <div class="ed-side-tags" aria-hidden="true">
+                  FREE FOREVER<br/>
+                  OFFLINE READY<br/>
+                  DIVYANGJAN<br/>
+                  CLOUD SYNC
                 </div>
               </div>
-              <div class="liquid-waves" aria-hidden="true">
-                <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
-                  <path d="M0,60 C150,110 300,10 450,60 C600,110 750,10 900,60 C1050,110 1150,30 1200,60 L1200,120 L0,120 Z" fill="url(#ebWaveGrad)"/>
-                  <defs>
-                    <linearGradient id="ebWaveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-                      <stop offset="0%" stop-color="#a3e635" stop-opacity="0.55"/>
-                      <stop offset="50%" stop-color="#06b6d4" stop-opacity="0.55"/>
-                      <stop offset="100%" stop-color="#6366f1" stop-opacity="0.55"/>
-                    </linearGradient>
-                  </defs>
-                </svg>
+
+              <div class="ed-bento-dock">
+                ${renderFeaturedCourseCard()}
+                <div class="ed-stats-glass">
+                  <div><strong>1,000+</strong><span>Chapter MCQs</span></div>
+                  <div><strong>27+</strong><span>Free PDFs</span></div>
+                  <div><strong>200+</strong><span>Subtopics</span></div>
+                </div>
+                <div class="ed-dark-glass" onclick="switchTab('braingym')">
+                  <div class="ed-dark-top">
+                    <div class="ed-dark-badge">&#9889;</div>
+                    <div class="ed-dark-arrow">&#8599;</div>
+                  </div>
+                  <div>
+                    <h4>Bring Your Goals To Life</h4>
+                    <p>Flip 3D flashcards, race the 60s Formula Blitz &amp; track your ${CURRENT_STREAK}-day streak.</p>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
@@ -3880,6 +4473,43 @@ Master Formula: ${mod.formulaSummary}
     function setPearlStep(idx) {
       pearlStepIdx = idx;
       renderCurrentTab();
+    }
+
+    // ================= EDITORIAL FEATURED COURSE CAROUSEL (01/05) =================
+    let featuredCourseIdx = 2; // Default to Class 10 Board
+    function stepFeaturedCourse(delta) {
+      featuredCourseIdx = (featuredCourseIdx + delta + CATALOG.length) % CATALOG.length;
+      renderCurrentTab();
+    }
+    function renderFeaturedCourseCard() {
+      const c = CATALOG[featuredCourseIdx] || CATALOG[2];
+      const numStr = String(featuredCourseIdx + 1).padStart(2, '0') + ' / 0' + CATALOG.length;
+      const thumbImg = canShowWebPhotos()
+        ? `<img src="https://images.unsplash.com/photo-1528208079124-a2387f039c99?auto=format&fit=crop&w=400&q=70" alt="" aria-hidden="true" onerror="this.style.display='none'" />`
+        : '';
+      return `
+        <div class="ed-featured-card">
+          <div class="ed-feat-thumb">
+            ${thumbImg}
+            <span>Featured</span>
+            <strong>Cl. ${c.classNum}</strong>
+          </div>
+          <div style="min-width:0;">
+            <div class="ed-feat-meta">
+              <span>${c.badge}</span>
+              <span>${numStr}</span>
+            </div>
+            <h4 class="ed-feat-title">${c.title}</h4>
+            <p class="ed-feat-desc">${c.subjects.join(' · ')} &bull; ${c.notesPages}p Notes &amp; 200 MCQs</p>
+            <div class="ed-feat-foot">
+              <button class="mini-act dark" onclick="openClassDetail('${c.id}')">View Pack &rarr;</button>
+              <div class="ed-feat-arrows">
+                <button class="ed-arrow-btn" onclick="stepFeaturedCourse(-1)" aria-label="Previous class">&larr;</button>
+                <button class="ed-arrow-btn dark" onclick="stepFeaturedCourse(1)" aria-label="Next class">&rarr;</button>
+              </div>
+            </div>
+          </div>
+        </div>`;
     }
 
     function moveLiquidGlow(ev) {
