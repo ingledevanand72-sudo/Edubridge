@@ -1,52 +1,53 @@
-const CACHE_NAME = 'edubridge-v14';
-const ASSETS = [
+const CACHE_NAME = 'edubridge-v17';
+const CORE_ASSETS = [
   './',
   './index.html',
-  './notes-data.json',
-  './mcq-bank.json',
-  './manifest.json',
-  './icon-192.png',
-  './icon-512.png',
-  './notes/class-8-notes.pdf',
-  './notes/class-9-notes.pdf',
-  './notes/class-10-notes.pdf',
-  './notes/class-11-notes.pdf',
-  './notes/class-12-notes.pdf',
-  './formulas/class-8-formulas.pdf',
-  './formulas/class-9-formulas.pdf',
-  './formulas/class-10-formulas.pdf',
-  './formulas/class-11-formulas.pdf',
-  './formulas/class-12-formulas.pdf',
-  './pyqs/class-8-maths-pyq.pdf',
-  './pyqs/class-8-science-pyq.pdf',
-  './pyqs/class-8-social-pyq.pdf',
-  './pyqs/class-9-maths-pyq.pdf',
-  './pyqs/class-9-physics-pyq.pdf',
-  './pyqs/class-9-chemistry-pyq.pdf',
-  './pyqs/class-10-maths-pyq.pdf',
-  './pyqs/class-10-physics-pyq.pdf',
-  './pyqs/class-10-biology-pyq.pdf',
-  './pyqs/class-10-chemistry-pyq.pdf',
-  './pyqs/class-11-maths-pyq.pdf',
-  './pyqs/class-11-physics-pyq.pdf',
-  './pyqs/class-11-chemistry-pyq.pdf',
-  './pyqs/class-12-maths-pyq.pdf',
-  './pyqs/class-12-physics-pyq.pdf',
-  './pyqs/class-12-biology-pyq.pdf',
-  './pyqs/class-12-chemistry-pyq.pdf'
+  './manifest.json'
 ];
 
 self.addEventListener('install', (e) => {
   self.skipWaiting();
-  e.waitUntil(caches.open(CACHE_NAME).then((cache) => cache.addAll(ASSETS)));
+  e.waitUntil(
+    caches.open(CACHE_NAME).then((cache) =>
+      Promise.all(CORE_ASSETS.map((url) => cache.add(url).catch(() => {})))
+    )
+  );
 });
 
 self.addEventListener('activate', (e) => {
   e.waitUntil(
-    caches.keys().then((keys) => Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k))))
+    caches.keys()
+      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k))))
+      .then(() => self.clients.claim())
   );
 });
 
 self.addEventListener('fetch', (e) => {
-  e.respondWith(caches.match(e.request).then((cached) => cached || fetch(e.request)));
+  const req = e.request;
+  if (req.method !== 'GET') return;
+
+  // Network-First for HTML pages so updates on Vercel appear immediately
+  if (req.mode === 'navigate' || (req.headers.get('accept') || '').includes('text/html')) {
+    e.respondWith(
+      fetch(req)
+        .then((res) => {
+          const copy = res.clone();
+          caches.open(CACHE_NAME).then((c) => c.put(req, copy)).catch(() => {});
+          return res;
+        })
+        .catch(() => caches.match(req).then((c) => c || caches.match('./index.html')))
+    );
+    return;
+  }
+
+  // Cache-First with network fallback for PDFs, JSON, icons
+  e.respondWith(
+    caches.match(req).then((cached) => cached || fetch(req).then((res) => {
+      if (res && res.ok) {
+        const copy = res.clone();
+        caches.open(CACHE_NAME).then((c) => c.put(req, copy)).catch(() => {});
+      }
+      return res;
+    }))
+  );
 });
