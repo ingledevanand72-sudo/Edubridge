@@ -3327,6 +3327,91 @@
 
     /* Respect 2G Lite & High Contrast */
     body.lite-mode .solar-bento-hub { animation: none !important; }
+
+    /* ================= AI TUTOR CHAT UI (GREEN-WHITE NEUMORPHISM + TYPING ANIMATION) ================= */
+    .tutor-context-bar {
+      display: grid;
+      grid-template-columns: 1fr 1.35fr;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .tutor-context-bar select {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 14px;
+      border: 1px solid rgba(255, 255, 255, 0.82);
+      background: #edf3f0 !important;
+      color: #16231e !important;
+      font-size: 0.78rem;
+      font-weight: 700;
+      box-shadow: inset 4px 4px 9px #cbd8d2, inset -4px -4px 9px #ffffff;
+      outline: none;
+    }
+    .tutor-shell {
+      background: #edf3f0;
+      border: 1.5px solid rgba(255, 255, 255, 0.88);
+      border-radius: 22px;
+      padding: 14px;
+      box-shadow: 8px 8px 18px #cbd8d2, -8px -8px 18px #ffffff;
+      margin-bottom: 12px;
+    }
+    .chat-box {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 12px;
+      min-height: 220px;
+      max-height: 48vh;
+      overflow-y: auto;
+      padding: 8px 4px;
+    }
+    .msg.user {
+      align-self: flex-end;
+      background: linear-gradient(135deg, #10b981, #059669) !important;
+      color: #ffffff !important;
+      border: none !important;
+      box-shadow: 4px 4px 10px rgba(16, 185, 129, 0.3), -3px -3px 8px #ffffff;
+    }
+    .msg.bot {
+      align-self: flex-start;
+      background: #ffffff !important;
+      color: #16231e !important;
+      border: 1px solid rgba(16, 185, 129, 0.22) !important;
+      box-shadow: 4px 4px 10px #cbd8d2, -4px -4px 10px #ffffff;
+    }
+    .msg.bot ul { margin: 6px 0; padding-left: 18px; }
+    .msg.bot li { margin-bottom: 4px; }
+    .msg.bot .ai-heading {
+      display: block;
+      font-weight: 800;
+      color: #059669;
+      margin: 6px 0 3px;
+    }
+    .typing-bubble {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      color: #059669;
+    }
+    .typing-dots {
+      display: inline-flex;
+      gap: 4px;
+    }
+    .typing-dots span {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #10b981;
+      animation: ebTypingBounce 1.2s infinite ease-in-out;
+    }
+    .typing-dots span:nth-child(2) { animation-delay: 0.2s; }
+    .typing-dots span:nth-child(3) { animation-delay: 0.4s; }
+    @keyframes ebTypingBounce {
+      0%, 80%, 100% { transform: scale(0.6); opacity: 0.4; }
+      40% { transform: scale(1.15); opacity: 1; }
+    }
+
   </style>
 </head>
 <body>
@@ -4588,37 +4673,41 @@
           </div>`;
       }
 
-      // ==================== 5. AI DOUBT SOLVER TAB (OFFLINE SMART ENGINE + OPTIONAL GEMINI API) ====================
+      // ==================== 5. AI DOUBT SOLVER TAB (VERCEL /api/chat + GEMINI NEON) ====================
       else if (currentTab === 'tutor') {
-        const savedKey = localStorage.getItem('eb_gemini_key') || '';
+        const selCls = CATALOG.find(c => c.id === tutorClassId) || CATALOG[2];
+        const selMod = selCls.modules.find(m => m.id === tutorChapterId) || selCls.modules[0];
+        tutorChapterId = selMod.id;
+
         container.innerHTML = `
           <div class="section">
             <div class="section-head">
-              <h2 class="section-title">${t('tutorHead')}</h2>
-              <button class="mini-act" onclick="toggleApiKeyBox()">&#128273; ${savedKey ? 'API Key Connected' : 'Optional Gemini Key'}</button>
+              <h2 class="section-title">&#129302; ${t('tutorHead')}</h2>
+              <span class="badge" style="background:#ecfdf5;color:#059669;border:1px solid #6ee7b7;">Hinglish + मराठी</span>
             </div>
-            <div id="apiKeyBox" class="card hidden" style="margin-bottom:10px;">
-              <div class="form-group" style="margin-bottom:7px;">
-                <label>Optional Personal Gemini API Key (Saved locally in your browser only)</label>
-                <input id="geminiKeyInput" type="password" value="${savedKey}" placeholder="Paste AIza... key (or leave empty for 100% Free Offline AI)" />
+
+            <div class="tutor-context-bar">
+              <select aria-label="Select Class" onchange="tutorClassId=this.value; tutorChapterId=null; renderCurrentTab();">
+                ${CATALOG.map(c => `<option value="${c.id}" ${c.id===selCls.id?'selected':''}>Class ${c.classNum}</option>`).join('')}
+              </select>
+              <select aria-label="Select Chapter" onchange="tutorChapterId=this.value;">
+                ${selCls.modules.map(m => `<option value="${m.id}" ${m.id===selMod.id?'selected':''}>${m.title} (${m.subject})</option>`).join('')}
+              </select>
+            </div>
+
+            <div class="chips-row" style="margin-bottom:10px;">
+              <button class="chip" onclick="askDoubtQuick('Explain this chapter')">&#128214; Explain this chapter</button>
+              <button class="chip" onclick="askDoubtQuick('Give me 5 MCQs')">&#127919; Give me 5 MCQs</button>
+              <button class="chip" onclick="askDoubtQuick('Make it easy')">&#10024; Make it easy</button>
+            </div>
+
+            <div class="tutor-shell">
+              <div class="chat-box" id="chatBox"></div>
+              <div class="chat-input-bar">
+                <input id="doubtInput" type="text" placeholder="Vichara kontahi doubt (Class 8–12)..." onkeydown="if(event.key==='Enter') sendDoubt()" />
+                <button class="mic-btn" onclick="startVoiceInput('doubtInput')" title="Speak your doubt" aria-label="Voice input">&#127908;</button>
+                <button id="tutorSendBtn" class="btn-dark" style="padding:0 16px;" onclick="sendDoubt()">Send</button>
               </div>
-              <div class="btn-row">
-                <button class="btn-dark" onclick="saveGeminiKey()">Save Key</button>
-                <button class="btn-light" onclick="localStorage.removeItem('eb_gemini_key'); toggleApiKeyBox(); renderCurrentTab();">Use Free Offline Mode</button>
-              </div>
-            </div>
-            <div class="chips-row" style="margin-bottom:8px;">
-              <button class="chip" onclick="askDoubtQuick('Explain Ohm law and parallel resistance')">Ohm's Law?</button>
-              <button class="chip" onclick="askDoubtQuick('What is discriminant in quadratic equations')">Discriminant?</button>
-              <button class="chip" onclick="askDoubtQuick('Explain Carnot engine efficiency thermodynamics')">Carnot Engine?</button>
-              <button class="chip" onclick="askDoubtQuick('What are Fundamental Rights Article 32')">Article 32?</button>
-              <button class="chip" onclick="askDoubtQuick('Explain Mendel law of segregation and DNA')">Mendel &amp; DNA?</button>
-            </div>
-            <div class="chat-box" id="chatBox"></div>
-            <div class="chat-input-bar">
-              <input id="doubtInput" type="text" placeholder="Ask any Class 8–12 doubt (Maths, Physics, Chem, Bio, Civics)..." onkeydown="if(event.key==='Enter') sendDoubt()" />
-              <button class="mic-btn" onclick="startVoiceInput('doubtInput')" title="Speak your doubt">&#127908;</button>
-              <button class="btn-dark" style="padding:0 14px;" onclick="sendDoubt()">Ask</button>
             </div>
           </div>`;
         renderChatMessages();
@@ -5071,89 +5160,129 @@
       renderCurrentTab();
     }
 
-    // ================= AI DOUBT SOLVER (OFFLINE KNOWLEDGE ENGINE + OPTIONAL GEMINI) =================
+    // ================= AI DOUBT SOLVER (SECURE VERCEL /api/chat -> GEMINI NEON) =================
+    let tutorClassId = 'class-10';
+    let tutorChapterId = null;
+    let tutorBusy = false;
+
     let chatMessages = [
-      { role: 'bot', text: "Namaste! I am the edubridge AI Doubt Solver. Ask any Class 8–12 question from Maths, Physics, Chemistry, Biology, or Civics — I work 100% offline & free, and also support voice input!" }
+      {
+        role: 'bot',
+        text: "<strong>Namaskar! Mi tumcha edubridge AI Teacher ahe.</strong><br/>Vichara kontahi Class 8&ndash;12 doubt &mdash; me step-by-step, simple Hinglish + Marathi madhe 1 chhota example deun samjavto!",
+        plain: "Namaskar! Mi tumcha edubridge AI Teacher ahe. Vichara kontahi Class 8 to 12 doubt."
+      }
     ];
 
-    function toggleApiKeyBox() {
-      const box = document.getElementById('apiKeyBox');
-      if (box) box.classList.toggle('hidden');
+    function formatTutorMarkdown(rawText) {
+      const safe = (rawText || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;');
+
+      const lines = safe.split(/\r?\n/);
+      let out = [];
+      let inList = false;
+
+      for (let line of lines) {
+        let trimmed = line.trim();
+        if (!trimmed) {
+          if (inList) { out.push('</ul>'); inList = false; }
+          continue;
+        }
+        // Headings (### or ## or **Heading:**)
+        if (/^#{1,3}\s+/.test(trimmed)) {
+          if (inList) { out.push('</ul>'); inList = false; }
+          const h = trimmed.replace(/^#{1,3}\s+/, '').replace(/\*\*(.*?)\*\*/g, '$1');
+          out.push(`<span class="ai-heading">${h}</span>`);
+          continue;
+        }
+        // Bullet points (* or - or •)
+        if (/^(\*|-|•)\s+/.test(trimmed)) {
+          if (!inList) { out.push('<ul>'); inList = true; }
+          const item = trimmed
+            .replace(/^(\*|-|•)\s+/, '')
+            .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
+            .replace(/`([^`]+)`/g, '<code>$1</code>');
+          out.push(`<li>${item}</li>`);
+          continue;
+        }
+        if (inList) { out.push('</ul>'); inList = false; }
+        const formatted = trimmed
+          .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
+          .replace(/`([^`]+)`/g, '<code>$1</code>');
+        out.push(`<div style="margin-bottom:5px;">${formatted}</div>`);
+      }
+      if (inList) out.push('</ul>');
+      return out.join('');
     }
-    function saveGeminiKey() {
-      const val = (document.getElementById('geminiKeyInput').value || '').trim();
-      if (val) localStorage.setItem('eb_gemini_key', val);
-      toggleApiKeyBox(); renderCurrentTab();
-    }
+
     function askDoubtQuick(text) {
       const el = document.getElementById('doubtInput');
       if (el) { el.value = text; sendDoubt(); }
     }
+
     function renderChatMessages() {
       const box = document.getElementById('chatBox');
       if (!box) return;
       box.innerHTML = chatMessages.map((m, idx) => `
         <div class="msg ${m.role}">
           <div>${m.text}</div>
-          ${m.role === 'bot' ? `<button class="mini-act" style="margin-top:6px;" onclick="speakText(chatMessages[${idx}].plain || chatMessages[${idx}].text.replace(/<[^>]+>/g,' '))">&#128266; Listen</button>` : ''}
+          ${m.role === 'bot' && !m.typing ? `<button class="mini-act" style="margin-top:6px;" onclick="speakText(chatMessages[${idx}].plain || chatMessages[${idx}].text.replace(/<[^>]+>/g,' '))">&#128266; Listen</button>` : ''}
         </div>`).join('');
       box.scrollTop = box.scrollHeight;
     }
 
-    function solveOfflineDoubt(query) {
-      const words = query.toLowerCase().replace(/[^a-z0-9\s]/g, ' ').split(/\s+/).filter(w => w.length > 2);
-      let best = null, bestScore = 0;
-      CATALOG.forEach(c => {
-        c.modules.forEach(m => {
-          m.subtopics.forEach(s => {
-            const hay = `${c.title} class ${c.classNum} ${m.subject} ${m.title} ${s.code} ${s.title} ${s.definition} ${s.formula} ${s.example} ${s.bullets.join(' ')}`.toLowerCase();
-            let sc = 0;
-            words.forEach(w => { if (hay.includes(w)) sc += (s.title.toLowerCase().includes(w) ? 4 : 1); });
-            if (sc > bestScore) { bestScore = sc; best = { cls: c, mod: m, sub: s }; }
-          });
-        });
-      });
-      if (best && bestScore >= 2) {
-        const { cls, mod, sub } = best;
-        return `<strong>Class ${cls.classNum} ${mod.subject} — ${sub.code} ${sub.title}</strong><br/>` +
-               `<strong>Definition:</strong> ${sub.definition}<br/>` +
-               `<strong>Formula / Rule:</strong> <code>${sub.formula}</code><br/>` +
-               `<strong>Key Point:</strong> ${sub.bullets[0]}<br/>` +
-               `<strong>Example:</strong> ${sub.example}<br/>` +
-               `<span style="font-size:0.72rem;color:var(--indigo);font-weight:700;">Tip: Open Module ${mod.num} in Notes (${mod.codeRange}) or practice its 40 MCQs!</span>`;
-      }
-      return `I searched all 200 offline topics (Classes 8–12) for "<em>${query}</em>". Try including a chapter keyword like <strong>Rational Numbers, Pressure, Cell, Constitution, Polynomials, Gravitation, Quadratic, Electricity, Life Processes, Trigonometry, Thermodynamics, Calculus, Matrices, Electrostatics, Genetics, or Electrochemistry</strong> — or connect an optional Gemini API key above for open-ended questions!`;
-    }
-
     async function sendDoubt() {
+      if (tutorBusy) return;
       const el = document.getElementById('doubtInput');
-      const q = (el && el.value || '').trim();
-      if (!q) return;
+      const sendBtn = document.getElementById('tutorSendBtn');
+      const question = (el && el.value || '').trim();
+      if (!question) return;
+
+      const selCls = CATALOG.find(c => c.id === tutorClassId) || CATALOG[2];
+      const selMod = selCls.modules.find(m => m.id === tutorChapterId) || selCls.modules[0];
+      const className = `Class ${selCls.classNum}`;
+      const chapter = `${selMod.title} (${selMod.subject})`;
+
       el.value = '';
-      chatMessages.push({ role: 'user', text: q });
+      tutorBusy = true;
+      if (sendBtn) sendBtn.disabled = true;
+
+      chatMessages.push({
+        role: 'user',
+        text: question.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      });
+      chatMessages.push({
+        role: 'bot',
+        typing: true,
+        text: '<span class="typing-bubble">AI vichar kartoy... <span class="typing-dots"><span></span><span></span><span></span></span></span>'
+      });
       renderChatMessages();
 
-      const key = localStorage.getItem('eb_gemini_key') || '';
-      if (key && navigator.onLine) {
-        chatMessages.push({ role: 'bot', text: 'Thinking with Gemini AI...' });
-        renderChatMessages();
-        try {
-          const resp = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${encodeURIComponent(key)}`, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ contents: [{ parts: [{ text: `You are edubridge, a kind tutor for Indian Classes 8–12 students. Explain simply in clear steps: ${q}` }] }] })
-          });
-          const data = await resp.json();
-          const ans = data && data.candidates && data.candidates[0] && data.candidates[0].content.parts[0].text;
-          chatMessages.pop();
-          chatMessages.push({ role: 'bot', text: ans ? ans.replace(/\n/g, '<br/>') : solveOfflineDoubt(q) });
-        } catch {
-          chatMessages.pop();
-          chatMessages.push({ role: 'bot', text: solveOfflineDoubt(q) });
-        }
-        renderChatMessages();
-      } else {
-        chatMessages.push({ role: 'bot', text: solveOfflineDoubt(q) });
+      try {
+        const resp = await fetch('/api/chat', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ question, className, chapter })
+        });
+        const data = await resp.json();
+        const rawAnswer = (data && data.answer) ? data.answer : 'AI thoda busy ahe, parat try kar.';
+        chatMessages.pop();
+        chatMessages.push({
+          role: 'bot',
+          text: formatTutorMarkdown(rawAnswer),
+          plain: rawAnswer
+        });
+      } catch (err) {
+        chatMessages.pop();
+        chatMessages.push({
+          role: 'bot',
+          text: 'AI thoda busy ahe, parat try kar.',
+          plain: 'AI thoda busy ahe, parat try kar.'
+        });
+      } finally {
+        tutorBusy = false;
+        if (sendBtn) sendBtn.disabled = false;
         renderChatMessages();
       }
     }

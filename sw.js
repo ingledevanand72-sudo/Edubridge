@@ -1,4 +1,4 @@
-const CACHE_NAME = 'edubridge-v22';
+const CACHE_NAME = 'edubridge-v23';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -24,7 +24,7 @@ self.addEventListener('activate', (e) => {
 
 self.addEventListener('fetch', (e) => {
   const req = e.request;
-  if (req.method !== 'GET') return;
+  if (req.method !== 'GET' || new URL(req.url).pathname.startsWith('/api/')) return;
 
   // Network-First for HTML pages so updates on Vercel appear immediately
   if (req.mode === 'navigate' || (req.headers.get('accept') || '').includes('text/html')) {
